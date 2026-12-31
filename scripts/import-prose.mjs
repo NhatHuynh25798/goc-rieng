@@ -48,11 +48,13 @@ finish();
 const slugify = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 fs.mkdirSync(outputDir, { recursive: true });
 const seen = new Set();
+const expectedFiles = new Set();
 for (const [index, entry] of entries.entries()) {
   const slug = slugify(entry.title);
   if (seen.has(slug)) throw new Error(`Trùng slug văn xuôi: ${slug}`);
   seen.add(slug);
   const file = path.join(outputDir, `${slug}.md`);
+  expectedFiles.add(file);
   const digest = createHash('sha256').update(entry.body).digest('hex');
   if (fs.existsSync(file)) {
     const old = fs.readFileSync(file, 'utf8');
@@ -65,5 +67,16 @@ for (const [index, entry] of entries.entries()) {
   const excerpt = entry.body.split('\n').find((line) => line.trim() && !/^#{1,6}\s/.test(line.trim()))?.trim() || '';
   const content = `---\ntitle: ${JSON.stringify(entry.title)}\nproseSlug: ${slug}\nauthor: Huỳnh Trọng Nhật\ncollection: van-xuoi\norder: ${index + 1}\nexcerpt: ${JSON.stringify(excerpt.slice(0, 180))}\nsourceHash: ${digest}\n---\n\n${entry.body}\n`;
   fs.writeFileSync(file, content);
+}
+for (const name of fs.readdirSync(outputDir).filter((entry) => entry.endsWith('.md'))) {
+  const file = path.join(outputDir, name);
+  if (expectedFiles.has(file)) continue;
+  const old = fs.readFileSync(file, 'utf8');
+  const oldDigest = old.match(/^sourceHash: ([a-f0-9]+)$/m)?.[1];
+  const oldBody = old.split('\n---\n\n').slice(1).join('\n---\n\n').trimEnd();
+  if (!oldDigest || oldDigest !== createHash('sha256').update(oldBody).digest('hex')) {
+    throw new Error(`Không xóa bài đã chỉnh sửa thủ công: ${file}`);
+  }
+  fs.unlinkSync(file);
 }
 console.log(`Import thành công ${entries.length} bài văn xuôi: ${entries.map((entry) => entry.title).join(', ')}.`);
