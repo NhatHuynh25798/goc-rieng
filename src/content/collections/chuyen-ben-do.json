@@ -1,0 +1,54 @@
+{
+  "id": "chuyen-ben-do",
+  "title": "Chuyện bến đò",
+  "description": "Một chuyện tình qua những chuyến đò: từ gặp gỡ, mong đợi đến xa cách.",
+  "color": "#687b76",
+  "order": 2,
+  "story": [
+    {
+      "title": "I. Gặp",
+      "introduction": "Bên một bến sông nọ, có chàng trai ngày ngày chèo đò đưa khách. Chuyện bắt đầu cũng bình thường như bao chuyến sang sông khác.",
+      "poemSlugs": [
+        "chuyen-ben-do-01"
+      ]
+    },
+    {
+      "title": "II. Mến",
+      "introduction": "Khách qua sông người đến kẻ đi. Chẳng biết tự bao giờ, giữa những người từng bước xuống con đò ấy, có một người khiến chàng trở nên dễ mến trong mắt nàng.",
+      "poemSlugs": [
+        "chuyen-ben-do-02"
+      ]
+    },
+    {
+      "title": "III. Đợi",
+      "introduction": "Rồi những chuyến sang sông không còn chỉ là chuyện sang sông. Có người đến muộn, có người chịu đợi; con đò vì thế đôi lần chưa vội rời bến.",
+      "poemSlugs": [
+        "chuyen-ben-do-03",
+        "chuyen-ben-do-04"
+      ]
+    },
+    {
+      "title": "IV. Xa",
+      "introduction": "Nhưng đường xa rồi cũng thành xa cách. Người khách chẳng còn thường qua bến cũ; chỉ thỉnh thoảng theo mây gió gửi về một câu hỏi mà năm tháng vẫn chưa làm nàng quên được.",
+      "poemSlugs": [
+        "chuyen-ben-do-05",
+        "chuyen-ben-do-06"
+      ]
+    },
+    {
+      "title": "V. Lỡ",
+      "introduction": "Chẳng rõ câu hỏi ấy có bao giờ đến được bến sông. Chỉ biết rồi một ngày, người khách năm xưa cũng bước lên một chuyến xe — nhưng không phải để trở về.",
+      "poemSlugs": [
+        "chuyen-ben-do-07"
+      ]
+    },
+    {
+      "title": "VI. Trôi",
+      "introduction": "Người đã theo người, nước vẫn theo dòng. Bến cũ rồi cũng trở về với những ngày bình thường: đò lại sang sông, khách lại đến rồi đi. Chỉ có đôi khi một chuyến đò khua nước cũng đủ khiến chuyện cũ dường như lay động.",
+      "poemSlugs": [
+        "chuyen-ben-do-08",
+        "chuyen-ben-do-09"
+      ]
+    }
+  ]
+}
