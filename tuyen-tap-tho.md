@@ -6,161 +6,161 @@ Bản sưu tập từ các cuộc trò chuyện. Tiêu đề lấy theo câu m�
 
 ### 01. Gió đông
 
-Chốc chốc gió đông ghé rồi rời,  
-Thềm xuân phủ kín cánh hoa rơi,  
-Hỏi người dưới nguyệt khi xưa ấy,  
+Chốc chốc gió đông ghé rồi rời,
+Thềm xuân phủ kín cánh hoa rơi,
+Hỏi người dưới nguyệt khi xưa ấy,
 Có thấy trăng già thoáng chơi vơi?
 
 ### 02. Vài lời
 
-Nỗi riêng, riêng những bồi hồi,  
-Vậy nên viết một hai lời thở than:  
-Lòng tôi mang chút bẽ bàng,  
-Liệu tôi, tôi biết tôi bằng ai đâu.  
-Trăm điều suy trước, tính sau,  
-Tự tôi, tôi lại chuốc sầu chính tôi.  
-Lắng tai nghe gió thoảng ngoài,  
-Như là khuyên nhủ đôi lời thấp cao:  
-“Xét thân chưa vững bề nào,  
-Ngẩn ngơ sao lại vướng vào làm chi?  
-Ví như tiếp tục mà đi,  
-Đường xa biết có nên gì cho hay?  
-Thôi thôi khép mối duyên này,  
-Thêm ngày nào cũng dư ngày ấy thôi.”  
-Nhưng khoan, xem thử ý trời,  
-Rủi may ai biết sẽ lời về sau.  
-Mỗi ngày cũng mất chi đâu,  
+Nỗi riêng, riêng những bồi hồi,
+Vậy nên viết một hai lời thở than:
+Lòng tôi mang chút bẽ bàng,
+Liệu tôi, tôi biết tôi bằng ai đâu.
+Trăm điều suy trước, tính sau,
+Tự tôi, tôi lại chuốc sầu chính tôi.
+Lắng tai nghe gió thoảng ngoài,
+Như là khuyên nhủ đôi lời thấp cao:
+“Xét thân chưa vững bề nào,
+Ngẩn ngơ sao lại vướng vào làm chi?
+Ví như tiếp tục mà đi,
+Đường xa biết có nên gì cho hay?
+Thôi thôi khép mối duyên này,
+Thêm ngày nào cũng dư ngày ấy thôi.”
+Nhưng khoan, xem thử ý trời,
+Rủi may ai biết sẽ lời về sau.
+Mỗi ngày cũng mất chi đâu,
 Mười nghìn một vé phép mầu mấy khi.
 
 ### 03. Đèn tín hiệu
 
-Bối rối trông đèn ngỡ mình say,  
-Ba màu cùng sáng lạ lùng thay,  
-Hỏi người hiệu chỉnh xanh, vàng, đỏ?  
+Bối rối trông đèn ngỡ mình say,
+Ba màu cùng sáng lạ lùng thay,
+Hỏi người hiệu chỉnh xanh, vàng, đỏ?
 Đi tiếp hay dừng lại tại đây?
 
 ### 04. Chung tình
 
-Mấy lời còn đó đinh ninh,  
-Xa xôi ai có thấu tình cho chăng?  
-Cớ sao mà lại nghĩ rằng:  
-“Thư song giờ đã có trăng ghé vào.”  
-Lòng riêng vẫn vẹn ngày nào,  
+Mấy lời còn đó đinh ninh,
+Xa xôi ai có thấu tình cho chăng?
+Cớ sao mà lại nghĩ rằng:
+“Thư song giờ đã có trăng ghé vào.”
+Lòng riêng vẫn vẹn ngày nào,
 Thư song vẫn lặng lẽ chờ trăng lên.
 
 ### 05. Than
 
-Phải chăng vận rủi bám theo,  
-Mà gặp đủ chuyện để nghèo xác xơ,  
-Nhìn trông viện phí thẫn thờ,  
-Kiếp phong trần biết bao giờ mới thôi?  
-Xét xem năm cũ vừa rồi,  
-Dẫu tu tâm tính, xa rời thị phi,  
-Mà sao lá số tử vi,  
-Duyên tình trắc trở, phận thì long đong,  
-Đầu tuần sức khoẻ thong dong,  
-Tự dưng cảm thấy ngồi không vững vàng,  
-Đành xin đổi một ngày đàng,  
-Lấy ngày đăng đẳng, thuốc thang bời bời.  
-Chút riêng than thở mấy lời,  
-Phải đâu ra nắng trách trời không râm,  
-Khi yên ổn, lúc thăng trầm,  
+Phải chăng vận rủi bám theo,
+Mà gặp đủ chuyện để nghèo xác xơ,
+Nhìn trông viện phí thẫn thờ,
+Kiếp phong trần biết bao giờ mới thôi?
+Xét xem năm cũ vừa rồi,
+Dẫu tu tâm tính, xa rời thị phi,
+Mà sao lá số tử vi,
+Duyên tình trắc trở, phận thì long đong,
+Đầu tuần sức khoẻ thong dong,
+Tự dưng cảm thấy ngồi không vững vàng,
+Đành xin đổi một ngày đàng,
+Lấy ngày đăng đẳng, thuốc thang bời bời.
+Chút riêng than thở mấy lời,
+Phải đâu ra nắng trách trời không râm,
+Khi yên ổn, lúc thăng trầm,
 Có thường, có biến mới năm vẹn toàn.
 
 ### 06. Rảnh
 
-Cuối tuần được lúc thong dong,  
-Khi nghe hương thoảng, khi mong dáng người,  
-Khi trông mây trắng thảnh thơi,  
-Khi lần giở sách, khi ngồi ngâm thơ,  
-Khi trà sớm, khi đánh cờ,  
-Khi xem hoa nở, khi chờ trăng lên,  
-Khi nhìn mưa xuống ngoài thềm,  
+Cuối tuần được lúc thong dong,
+Khi nghe hương thoảng, khi mong dáng người,
+Khi trông mây trắng thảnh thơi,
+Khi lần giở sách, khi ngồi ngâm thơ,
+Khi trà sớm, khi đánh cờ,
+Khi xem hoa nở, khi chờ trăng lên,
+Khi nhìn mưa xuống ngoài thềm,
 Khi trong chăn ấm êm đềm giấc xuân.
 
 ### 07. Hối lỗi 1
 
-Vì ai lơ đễnh mà ra,  
-Nhiều lần sai sót phiền hà cả team.  
-Dầu rằng cớ sự đã yên,  
-Nghĩ mình cứ thế lặng im khó lòng,  
-Chút riêng chẳng dám dài dòng,  
-Gửi lời tạ lỗi chỉ mong lượng tình,  
-Xét sau, xét trước, xét mình,  
-Xét công, xét tội, xét tình mới thưa:  
-“Cả team nhân ái có thừa,  
+Vì ai lơ đễnh mà ra,
+Nhiều lần sai sót phiền hà cả team.
+Dầu rằng cớ sự đã yên,
+Nghĩ mình cứ thế lặng im khó lòng,
+Chút riêng chẳng dám dài dòng,
+Gửi lời tạ lỗi chỉ mong lượng tình,
+Xét sau, xét trước, xét mình,
+Xét công, xét tội, xét tình mới thưa:
+“Cả team nhân ái có thừa,
 Cho người cẩu thả xin chừa từ nay!”
 
 ### 08. Hối lỗi 2
 
-Cũng là chăm chút tận tình,  
-Cũng là dốc sức hết mình chớ sao.  
-Vậy mà thật lạ làm sao?  
-Lỗi ra rồi lại lỗi vào nối đuôi.  
-Công trình kể biết mấy mươi,  
-Vì tôi sai sót để người hoài công.  
-Rằng người lượng cả bao dong,  
-Giúp tôi cho trót, cho xong mối này.  
+Cũng là chăm chút tận tình,
+Cũng là dốc sức hết mình chớ sao.
+Vậy mà thật lạ làm sao?
+Lỗi ra rồi lại lỗi vào nối đuôi.
+Công trình kể biết mấy mươi,
+Vì tôi sai sót để người hoài công.
+Rằng người lượng cả bao dong,
+Giúp tôi cho trót, cho xong mối này.
 Thương tôi còn trẻ thơ ngây.
 
 ### 09. Tờ mây 1
 
-Gối chân như bức tờ mây,  
-Thổ công cầm bút thuận tay vẽ vời.  
-Vài đường thẳng tắp tuyệt vời,  
-Mượn màu lửa lựu điểm mười bông hoa.  
-Vội đem tác phẩm về nhà,  
-Quấn băng, chườm thuốc gọi là nâng niu.  
-Nỗi riêng tựa sóng dập dìu,  
-Nghĩ trong cái rủi có điều đã may.  
-Ví chăng mà nặng hôm nay,  
-Tấm thân nào được biết ngày hôm mai?  
-Sau này khổ tận cam lai,  
-Bây giờ than trước một vài ba câu:  
-“Đờ mờ vừa tức vừa đau,  
-Đường đông xe chạy, đổ dầu làm chi?  
-Mặt đường ai ngó làm gì?  
-Đen sao trượt phải mà quỳ xuống đây,  
-Để cho đau đớn giờ này,  
-Đợi khi lành lặn bao ngày mới xong?  
-Gác chân xe lại bị cong,  
-Còn gương chiếu hậu đi tong nữa rồi.”  
-Tính ra kể lể mấy lời,  
+Gối chân như bức tờ mây,
+Thổ công cầm bút thuận tay vẽ vời.
+Vài đường thẳng tắp tuyệt vời,
+Mượn màu lửa lựu điểm mười bông hoa.
+Vội đem tác phẩm về nhà,
+Quấn băng, chườm thuốc gọi là nâng niu.
+Nỗi riêng tựa sóng dập dìu,
+Nghĩ trong cái rủi có điều đã may.
+Ví chăng mà nặng hôm nay,
+Tấm thân nào được biết ngày hôm mai?
+Sau này khổ tận cam lai,
+Bây giờ than trước một vài ba câu:
+“Đờ mờ vừa tức vừa đau,
+Đường đông xe chạy, đổ dầu làm chi?
+Mặt đường ai ngó làm gì?
+Đen sao trượt phải mà quỳ xuống đây,
+Để cho đau đớn giờ này,
+Đợi khi lành lặn bao ngày mới xong?
+Gác chân xe lại bị cong,
+Còn gương chiếu hậu đi tong nữa rồi.”
+Tính ra kể lể mấy lời,
 Chút sầu như cũng được vơi vài phần.
 
 ### 10. Ức Tần Nga
 
-Thương ôi nàng Ức Tần Nga,  
-Thanh vân nhẹ bước, xót xa một đời.  
-Chia phôi hết nửa kiếp người,  
-Một mình luống những khóc cười với ai?  
-Ôm lòng đứng giữa hí đài,  
-Đem buồn vui hát đến tai cửu trùng.  
-Sinh ly tử biệt trong tuồng,  
-Tâm can đâu phải nói suông mấy lời,  
-Lấy phần đau nhất mà moi,  
-Khoét ra gào thét cho người đời hay:  
-Khúc đâu say đắm ngất ngây,  
-Cầu hoàng Tư Mã lựa tay nên vần.  
-Khúc đâu ấm áp ân cần,  
-Muôn nhà đèn lửa quây quần bên nhau.  
-Khúc đâu bãi bể nương dâu,  
-Nghe ra muôn oán, nghìn sầu lắm thay!  
-Khúc đâu mà lại vui vầy,  
-Như là khổ tận đến ngày cam lai.  
-Vượt qua tất thảy bi hài,  
-Bằng lòng đến lúc kết vai hạ màn.  
-Tâm tư dường đã nhẹ nhàng,  
+Thương ôi nàng Ức Tần Nga,
+Thanh vân nhẹ bước, xót xa một đời.
+Chia phôi hết nửa kiếp người,
+Một mình luống những khóc cười với ai?
+Ôm lòng đứng giữa hí đài,
+Đem buồn vui hát đến tai cửu trùng.
+Sinh ly tử biệt trong tuồng,
+Tâm can đâu phải nói suông mấy lời,
+Lấy phần đau nhất mà moi,
+Khoét ra gào thét cho người đời hay:
+Khúc đâu say đắm ngất ngây,
+Cầu hoàng Tư Mã lựa tay nên vần.
+Khúc đâu ấm áp ân cần,
+Muôn nhà đèn lửa quây quần bên nhau.
+Khúc đâu bãi bể nương dâu,
+Nghe ra muôn oán, nghìn sầu lắm thay!
+Khúc đâu mà lại vui vầy,
+Như là khổ tận đến ngày cam lai.
+Vượt qua tất thảy bi hài,
+Bằng lòng đến lúc kết vai hạ màn.
+Tâm tư dường đã nhẹ nhàng,
 Làm gương hậu bối Tần Khang kế thừa.
 
 ### 11. Dầu
 
-Mở lọ con con ở túi sau,  
-Gió hương liền quyện lại với nhau,  
-Bạc hà, khuynh diệp, tràm, chanh, quế...  
-Ngỡ giữa mênh mông phép nhiệm mầu.  
-Bên người gia chủ khi đau mỏi,  
-Cạnh khách đường xa lúc say tàu,  
+Mở lọ con con ở túi sau,
+Gió hương liền quyện lại với nhau,
+Bạc hà, khuynh diệp, tràm, chanh, quế...
+Ngỡ giữa mênh mông phép nhiệm mầu.
+Bên người gia chủ khi đau mỏi,
+Cạnh khách đường xa lúc say tàu,
 Gái, trai, già, trẻ ai cũng thích,
 Thoa cả ngày dài lẫn đêm thâu.
 Hương đừng theo gió bay đi đâu,
@@ -170,332 +170,332 @@ Thoáng thấy bên hiên nội nhai trầu.
 
 ### 12. Tiền Duyên
 
-Kiếp này tôi trả nợ tiền duyên,  
-Toan tính trước sau chẳng để phiền,  
-Nào ngờ chữ duyên bay đi mất,  
+Kiếp này tôi trả nợ tiền duyên,
+Toan tính trước sau chẳng để phiền,
+Nào ngờ chữ duyên bay đi mất,
 Còn lại phần tôi mỗi nợ tiền.
 
 ### 13. Tờ mây 2
 
-Chiều hôm gió nhẹ thênh thang,  
-Mây xanh lãng đãng ánh vàng chia đôi,  
-Lòng riêng lai láng bồi hồi,  
-Bút hoa nắn nót một vài câu thơ,  
-Không bây giờ, đến bao giờ?  
+Chiều hôm gió nhẹ thênh thang,
+Mây xanh lãng đãng ánh vàng chia đôi,
+Lòng riêng lai láng bồi hồi,
+Bút hoa nắn nót một vài câu thơ,
+Không bây giờ, đến bao giờ?
 Mấy lời chưa nói đành nhờ thư tay:
 
-Nàng ơi, nàng nhé có hay!  
-Giao chim xanh bức tờ mây gửi nàng,  
-Rằng anh nhung nhớ đến nàng,  
-Ngày tơ tưởng mặt, đêm càng thiết tha,  
-Nhớ ai nét đẹp mặn mà,  
-Nhớ sao giọng nói lời hoa dịu dàng,  
-Nhớ nàng không đến tìm nàng,  
-Tìm nơi kỷ niệm rồi than thở lòng,  
-Như người rơi kiếm xuống sông,  
+Nàng ơi, nàng nhé có hay!
+Giao chim xanh bức tờ mây gửi nàng,
+Rằng anh nhung nhớ đến nàng,
+Ngày tơ tưởng mặt, đêm càng thiết tha,
+Nhớ ai nét đẹp mặn mà,
+Nhớ sao giọng nói lời hoa dịu dàng,
+Nhớ nàng không đến tìm nàng,
+Tìm nơi kỷ niệm rồi than thở lòng,
+Như người rơi kiếm xuống sông,
 Lại đi đánh dấu bên hông thuyền ngồi.
 
-Nàng ơi! Anh có đôi lời,  
-Dưới quê nàng chớ nhận lời người ta,  
-Ai mà hỏi gạn nghi gia,  
-Thì nàng cũng phải một hai khước từ,  
-Bởi anh nặng gánh tương tư,  
-Nên liều gửi bức tâm thư đã đành,  
-Còn thêm mong muốn tấc thành,  
-Lệnh nàng trở lại Sài thành thật mau,  
-Cho đôi loan phượng thấy nhau,  
+Nàng ơi! Anh có đôi lời,
+Dưới quê nàng chớ nhận lời người ta,
+Ai mà hỏi gạn nghi gia,
+Thì nàng cũng phải một hai khước từ,
+Bởi anh nặng gánh tương tư,
+Nên liều gửi bức tâm thư đã đành,
+Còn thêm mong muốn tấc thành,
+Lệnh nàng trở lại Sài thành thật mau,
+Cho đôi loan phượng thấy nhau,
 Cho anh cơ hội ngày sau lấy nàng.
 
 ### 14. Hoa hồng
 
-Gửi em một đóa hoa hồng,  
-Vẫn đang thơm ngát hương nồng chưa phai,  
-Cánh nhung còn đọng sương mai,  
+Gửi em một đóa hoa hồng,
+Vẫn đang thơm ngát hương nồng chưa phai,
+Cánh nhung còn đọng sương mai,
 Chỉ mong khuây khỏa những ai đó buồn.
 
-Em ơi thôi hãy đừng buồn,  
-Mắt tiên mi ngọc lệ tuôn vắn dài,  
-Cũng đừng ủ dột nét hoa,  
+Em ơi thôi hãy đừng buồn,
+Mắt tiên mi ngọc lệ tuôn vắn dài,
+Cũng đừng ủ dột nét hoa,
 Đừng chau nét nguyệt mà phai vẻ hồng.
 
-Bao điều phiền não trong lòng,  
-Thì xin em hãy giãi dòng với anh,  
-Cũng đừng lo nghĩ quẩn quanh,  
+Bao điều phiền não trong lòng,
+Thì xin em hãy giãi dòng với anh,
+Cũng đừng lo nghĩ quẩn quanh,
 Có anh là bạn chân thành tương tri.
 
-Rủi đâu sóng gió bất kì,  
-Anh luôn bên cạnh mỗi khi em cần,  
-Để buồn em sẽ vơi dần,  
+Rủi đâu sóng gió bất kì,
+Anh luôn bên cạnh mỗi khi em cần,
+Để buồn em sẽ vơi dần,
 Một cười hoa nở, thêm xuân những ngày.
 
-Mong sao ta của mai này,  
-Tương lai đầy ắp vận may tốt lành,  
-Được lần gió mát trời thanh,  
-Kiệu hoa, sính lễ, tâm thành kết duyên,  
-Trước là thưa hỏi xuân huyên,  
-Sau là xin phép tổ tiên ông bà,  
-Chúc cho loan phượng đôi ta,  
+Mong sao ta của mai này,
+Tương lai đầy ắp vận may tốt lành,
+Được lần gió mát trời thanh,
+Kiệu hoa, sính lễ, tâm thành kết duyên,
+Trước là thưa hỏi xuân huyên,
+Sau là xin phép tổ tiên ông bà,
+Chúc cho loan phượng đôi ta,
 Muôn chung nghìn tứ mặn mà trăm năm.
 
 ### 15. Tết
 
-Mải mê làm việc đêm ngày,  
-Tháng năm biết đã đổi thay thế nào?  
-Mơn man gió thoảng lay hoa,  
-Mưa phùn chấm lạnh, sương pha giá đồng.  
-Đã chừng xuân đến thay đông,  
-Nghe tim xao xuyến động lòng ninh gia.  
-Đâu đâu nô nức người ta,  
-Việc riêng tạm gác mặn mà đoàn viên,  
-Quây quần bên cạnh xuân huyên,  
-Một giây hạnh phúc, bao tiền cho cân.  
-Người vinh hiển, kẻ phong trần,  
-Bình yên đều chỗ tình thâm là nhà,  
-Hữu tình ta sẽ thấy ta,  
-Nếu khi Tết hẹn về nhà cùng nhau,  
-Buồn vui san sẻ trước sau,  
-Vạn lời thăm hỏi mong cầu tương lai.  
-Lời quê thôi đã dông dài,  
-Mong người tựa cửa hôm mai an lành,  
-Cây xuân, huyên cỏ thắm xanh,  
-Yên lòng trả nghĩa sinh thành cưu mang,  
-Cù lao chín chữ ngút ngàn,  
-Quyết lòng tạc đá, khắc vàng mà ghi.  
-Chúc người chuyên chở văn thi,  
-Trí tâm khang kiện, kiên trì thụ nhân.  
-Chúc cho gia quyến người thân,  
-Nhà nhà phúc lộc, bội phần an nhiên.  
-Chúc cho hàng xóm láng giềng,  
-Trong ngoài hoà thuận, kim tiền ghé thăm.  
-Chúc cho tri kỷ tri âm,  
-Đam mê, hoài bão dần dần đơm hoa.  
-Chúc người đón Tết phương xa,  
+Mải mê làm việc đêm ngày,
+Tháng năm biết đã đổi thay thế nào?
+Mơn man gió thoảng lay hoa,
+Mưa phùn chấm lạnh, sương pha giá đồng.
+Đã chừng xuân đến thay đông,
+Nghe tim xao xuyến động lòng ninh gia.
+Đâu đâu nô nức người ta,
+Việc riêng tạm gác mặn mà đoàn viên,
+Quây quần bên cạnh xuân huyên,
+Một giây hạnh phúc, bao tiền cho cân.
+Người vinh hiển, kẻ phong trần,
+Bình yên đều chỗ tình thâm là nhà,
+Hữu tình ta sẽ thấy ta,
+Nếu khi Tết hẹn về nhà cùng nhau,
+Buồn vui san sẻ trước sau,
+Vạn lời thăm hỏi mong cầu tương lai.
+Lời quê thôi đã dông dài,
+Mong người tựa cửa hôm mai an lành,
+Cây xuân, huyên cỏ thắm xanh,
+Yên lòng trả nghĩa sinh thành cưu mang,
+Cù lao chín chữ ngút ngàn,
+Quyết lòng tạc đá, khắc vàng mà ghi.
+Chúc người chuyên chở văn thi,
+Trí tâm khang kiện, kiên trì thụ nhân.
+Chúc cho gia quyến người thân,
+Nhà nhà phúc lộc, bội phần an nhiên.
+Chúc cho hàng xóm láng giềng,
+Trong ngoài hoà thuận, kim tiền ghé thăm.
+Chúc cho tri kỷ tri âm,
+Đam mê, hoài bão dần dần đơm hoa.
+Chúc người đón Tết phương xa,
 Vững vàng bền chí, vượt qua bộn bề.
 
 ### 16. Tôi hát
 
-Chén quỳnh đưa buổi phân ly,  
-Quyết lòng tạc đá mà ghi thân tình,  
-Sẵn đây có khúc nhạc Quỳnh,  
-Vâng lời đồng nghiệp liều mình một phen,  
-Vừa cất giọng, buổi trời đen,  
-Trăng thanh rạng rỡ, mây thềm tản ra,  
-Khúc đâu da diết, xót xa,  
-Khiến người rơi lệ như là Lệ Rơi.  
-Khúc đâu rộn rã khắp trời,  
+Chén quỳnh đưa buổi phân ly,
+Quyết lòng tạc đá mà ghi thân tình,
+Sẵn đây có khúc nhạc Quỳnh,
+Vâng lời đồng nghiệp liều mình một phen,
+Vừa cất giọng, buổi trời đen,
+Trăng thanh rạng rỡ, mây thềm tản ra,
+Khúc đâu da diết, xót xa,
+Khiến người rơi lệ như là Lệ Rơi.
+Khúc đâu rộn rã khắp trời,
 Như là Lệ Tổ khiến đời thêm vui.
 
 ### 17. Đối đáp
 
-- Cười cười nói nói ngọt ngào,  
+- Cười cười nói nói ngọt ngào,
   Hỏi em quê ở chốn nào tới đây?
 
-- Em sinh ra ở miền Tây,  
-  Mênh mông sông nước, hàng cây, bến thuyền,  
-  Quê em bên tả sông Tiền,  
-  Có sen hồng thắm, có điên điển vàng,  
-  Có trăm con xẻo cắt ngang,  
-  Một vườn sinh thái, một làng đầy hoa.  
-  Chắc là anh đã nhận ra.  
+- Em sinh ra ở miền Tây,
+  Mênh mông sông nước, hàng cây, bến thuyền,
+  Quê em bên tả sông Tiền,
+  Có sen hồng thắm, có điên điển vàng,
+  Có trăm con xẻo cắt ngang,
+  Một vườn sinh thái, một làng đầy hoa.
+  Chắc là anh đã nhận ra.
   Còn anh, quê ở tỉnh nào thế anh?
 
-- Nhà anh ở một cổ thành,  
-  Có con sông Cái uốn quanh phố phường,  
-  Quê anh có tháp trầm hương,  
-  Có trăm hải đảo, có trường hải quân,  
-  Sóng xô bờ cát trắng ngần,  
-  Biển trời xanh biếc, mây vần núi non.  
-  Xa quê, anh tới Sài Gòn,  
-  Chân thành, chất phác, vẫn còn độc thân,  
-  Thấy em niềm nở, ân cần,  
+- Nhà anh ở một cổ thành,
+  Có con sông Cái uốn quanh phố phường,
+  Quê anh có tháp trầm hương,
+  Có trăm hải đảo, có trường hải quân,
+  Sóng xô bờ cát trắng ngần,
+  Biển trời xanh biếc, mây vần núi non.
+  Xa quê, anh tới Sài Gòn,
+  Chân thành, chất phác, vẫn còn độc thân,
+  Thấy em niềm nở, ân cần,
   Cho anh xin được một lần biết tên.
 
 ### 18. Tổng kết năm
 
-Chớp mi đã một năm trời,  
-Nhân đây kiểm lại mấy lời đầu năm:  
-Quyết tâm tiết kiệm tiền trăm,  
-Không trăm triệu cũng trăm ngàn đấy thôi.  
-Quyết tâm mua bốn chỗ ngồi,  
-Cùng là bốn chỗ, đồ chơi khác gì.  
-Vẫn đang lẻ bóng bởi vì,  
-Nửa lo sự nghiệp, nửa thì tương lai,  
-Vội chi tuổi trẻ còn dài,  
-Trời xanh có để riêng ai một mình?  
-Quyết tâm du lịch Ninh Bình,  
-Tây Ninh Bình Thuận, Ninh - Bình chẳng sai.  
-Quyết tâm thu nhập nhân hai,  
-Cũng hai chỉ khác là hai chia mười.  
-Từ đây thôi sẽ không lười,  
-Sang năm phấn đấu gấp mười năm nay,  
-Làm cho nở mặt nở mày,  
-Tin vui hãy đợi ngày này năm sau,  
-Sài Gòn nương nấu bấy lâu,  
-Nắng mưa chẳng sợ, ngán đâu phong trần,  
-Khi lận đận, lúc gian truân,  
+Chớp mi đã một năm trời,
+Nhân đây kiểm lại mấy lời đầu năm:
+Quyết tâm tiết kiệm tiền trăm,
+Không trăm triệu cũng trăm ngàn đấy thôi.
+Quyết tâm mua bốn chỗ ngồi,
+Cùng là bốn chỗ, đồ chơi khác gì.
+Vẫn đang lẻ bóng bởi vì,
+Nửa lo sự nghiệp, nửa thì tương lai,
+Vội chi tuổi trẻ còn dài,
+Trời xanh có để riêng ai một mình?
+Quyết tâm du lịch Ninh Bình,
+Tây Ninh Bình Thuận, Ninh - Bình chẳng sai.
+Quyết tâm thu nhập nhân hai,
+Cũng hai chỉ khác là hai chia mười.
+Từ đây thôi sẽ không lười,
+Sang năm phấn đấu gấp mười năm nay,
+Làm cho nở mặt nở mày,
+Tin vui hãy đợi ngày này năm sau,
+Sài Gòn nương nấu bấy lâu,
+Nắng mưa chẳng sợ, ngán đâu phong trần,
+Khi lận đận, lúc gian truân,
 Mật đông muốn nếm, gai xuân phải nằm.
 
 ### 19. Cháu tôi
 
-Hai má hồng hồng,  
-Đôi mắt tròn xoe,  
-Thông minh, mạnh khỏe,  
+Hai má hồng hồng,
+Đôi mắt tròn xoe,
+Thông minh, mạnh khỏe,
 Như nắng mùa hè.
 
-Như chuông bạc reo,  
-Mỗi khi đùa giỡn,  
-Nhóc con chóng lớn,  
+Như chuông bạc reo,
+Mỗi khi đùa giỡn,
+Nhóc con chóng lớn,
 Cho mẹ mau nhờ.
 
 ### 20. Rủi may
 
-Khánh Hòa, Đồng Tháp xa xôi,  
-Chim trời, cá nước thành đôi thế nào?  
-Tình trường trắc trở lao đao,  
-Liều đem duyên phận ném vào tự nhiên.  
-Mua tờ vé số trước tiên,  
-Mỗi ngày có mất bấy tiền chi đâu?  
-Rủi may ai biết về sau,  
+Khánh Hòa, Đồng Tháp xa xôi,
+Chim trời, cá nước thành đôi thế nào?
+Tình trường trắc trở lao đao,
+Liều đem duyên phận ném vào tự nhiên.
+Mua tờ vé số trước tiên,
+Mỗi ngày có mất bấy tiền chi đâu?
+Rủi may ai biết về sau,
 Vừa hoàn được vốn, còn đâu là lời.
 
 ### 21. Hai mươi chín
 
-Xét theo thứ tự thì xa,  
-Số hai - số chín vậy mà gặp nhau.  
-Xuân thì nào có mấy đâu,  
-Mậu Dần lại phạm Kim lâu Đinh Mùi.  
-Yến anh cũng chẳng là vui,  
+Xét theo thứ tự thì xa,
+Số hai - số chín vậy mà gặp nhau.
+Xuân thì nào có mấy đâu,
+Mậu Dần lại phạm Kim lâu Đinh Mùi.
+Yến anh cũng chẳng là vui,
 Tơ duyên nghĩ phải ngậm ngùi cho qua.
 [...còn tiếp]
 
 ### 22. Hội Quằn
 
-Này em, này chị, này anh,  
-Đều là đồng nghiệp lập thành một băng.  
-Vòng vo chẳng có ai bằng,  
-Hỏi tên mới biết "Hội Quằn" là đây.  
-Bàn đông rồi đến bàn tây,  
-Bàn đêm rồi lại bàn ngày chưa xong.  
-Cuối cùng kết lại đôi dòng,  
+Này em, này chị, này anh,
+Đều là đồng nghiệp lập thành một băng.
+Vòng vo chẳng có ai bằng,
+Hỏi tên mới biết "Hội Quằn" là đây.
+Bàn đông rồi đến bàn tây,
+Bàn đêm rồi lại bàn ngày chưa xong.
+Cuối cùng kết lại đôi dòng,
 Khi nào nắng ấm, trời trong mới làm.
 
 ## II. Chùm thơ con đò công sở, đặt đơn nhóm trên Grab
 
 ### 23.
 
-Tắt nắng làm chi để nắng tàn,  
-Buộc chi gió lại để hương tan,  
-Giữ chi con đò chưa xuất bến,  
+Tắt nắng làm chi để nắng tàn,
+Buộc chi gió lại để hương tan,
+Giữ chi con đò chưa xuất bến,
 Đợi khách đường xa đến vội vàng.
 
 ### 24.
 
-Còn non, còn nước, còn dài,  
-Còn người, còn nhớ chuyến đò hôm nay,  
-Chần chừ trời sẽ tối ngay,  
+Còn non, còn nước, còn dài,
+Còn người, còn nhớ chuyến đò hôm nay,
+Chần chừ trời sẽ tối ngay,
 Đắn đo chi nữa, dưới này có link.
 
 ### 25.
 
-Giếng làng đã vắng màu sen,  
-Vườn xanh, cành biếc đã chen lá vàng,  
-Ngày thu mây tạnh, trời quang,  
+Giếng làng đã vắng màu sen,
+Vườn xanh, cành biếc đã chen lá vàng,
+Ngày thu mây tạnh, trời quang,
 Lên đò đây để mà sang bên này.
 
 ### 26.
 
-Nàng từ bến sông đến,  
-Hẳn biết chuyện bến sông,  
-Chàng lái đò dễ mến,  
+Nàng từ bến sông đến,
+Hẳn biết chuyện bến sông,
+Chàng lái đò dễ mến,
 Có còn đợi khách không?
 
 ### 27.
 
-Sợ nắng làm những ai khan giọng,  
-Nên mở đò, chực bến bên sông,  
-Một lòng chẳng quản mất công,  
+Sợ nắng làm những ai khan giọng,
+Nên mở đò, chực bến bên sông,
+Một lòng chẳng quản mất công,
 Có đường liên kết, chỉ mong rộn ràng.
 
 ### 28.
 
-Nắng mới hàng cau lá biếc xanh,  
-Gió lay hoa bắp sương long lanh,  
-Khách xa nhớ về chơi thôn Vỹ,  
+Nắng mới hàng cau lá biếc xanh,
+Gió lay hoa bắp sương long lanh,
+Khách xa nhớ về chơi thôn Vỹ,
 Có thuyền đang đợi bến trăng thanh.
 
 ### 29.
 
-Gió đùa trên mặt sông,  
-Thoáng nhìn qua bờ đông,  
-Có chàng trai gọi trông:  
+Gió đùa trên mặt sông,
+Thoáng nhìn qua bờ đông,
+Có chàng trai gọi trông:
 “Khách nào lên đò không?”
 
 ### 30.
 
-Đò của tôi rộng lắm,  
-Mời khách đến ghé thăm,  
-Khách nếu không ghé thăm,  
+Đò của tôi rộng lắm,
+Mời khách đến ghé thăm,
+Khách nếu không ghé thăm,
 Chuyển khoản thôi cũng được.
 
 ### 31.
 
-Mây vàng nhắn gửi đến gió đông,  
-Sang lũy tre già, cạnh bến sông,  
-Hỏi chàng lái đò khi xưa ấy,  
+Mây vàng nhắn gửi đến gió đông,
+Sang lũy tre già, cạnh bến sông,
+Hỏi chàng lái đò khi xưa ấy,
 Chàng có còn đang đợi khách không?
 
 ### 32.
 
-Hoa trôi theo nước chảy xuôi dòng,  
-Bờ xanh tiếp một dải mênh mông,  
-Quạnh vắng trời mây thưa cánh nhạn,  
+Hoa trôi theo nước chảy xuôi dòng,
+Bờ xanh tiếp một dải mênh mông,
+Quạnh vắng trời mây thưa cánh nhạn,
 Đò ai đưa khách động lòng sông.
 
 ### 33.
 
-Trời hôm nay bỗng tối sầm,  
-Gió cây trút lá đen rầm ngàn mây,  
-Thủy chung đò vẫn ở đây,  
+Trời hôm nay bỗng tối sầm,
+Gió cây trút lá đen rầm ngàn mây,
+Thủy chung đò vẫn ở đây,
 Mượn link này để mà thay câu hò...
 
 ### 34.
 
-Ở đây có một chuyến đò,  
+Ở đây có một chuyến đò,
 Tiểu thư, công tử, giang hồ gặp nhau.
 
 ### 35.
 
-Chọn đò chớ chọn linh tinh,  
-Lỡ khi tỉnh giấc thấy mình bên Cam,  
-Đò này uy tín ngút ngàn,  
+Chọn đò chớ chọn linh tinh,
+Lỡ khi tỉnh giấc thấy mình bên Cam,
+Đò này uy tín ngút ngàn,
 Yên tâm mà gửi can tràng vào đây.
 
 ### 36.
 
-Kệ chuyện nắng gió, chuyện làn mưa,  
-Vẫn mãi ân cần chuyện đón đưa,  
-Kệ cho mây nước bao lần đổi,  
+Kệ chuyện nắng gió, chuyện làn mưa,
+Vẫn mãi ân cần chuyện đón đưa,
+Kệ cho mây nước bao lần đổi,
 Vẫn con đò cũ, vẫn bến xưa.
 
 ### 37.
 
-Người lên xe hoa,  
-Xuất giá theo chồng,  
-Đò neo trông ra,  
+Người lên xe hoa,
+Xuất giá theo chồng,
+Đò neo trông ra,
 Nước chảy xuôi dòng.
 
 ### 38.
 
-Sông nước mênh mông ngập ánh chiều,  
-Bờ xanh xào xạc gió đìu hiu,  
-Hỏi khách bây giờ đang đâu đấy,  
+Sông nước mênh mông ngập ánh chiều,
+Bờ xanh xào xạc gió đìu hiu,
+Hỏi khách bây giờ đang đâu đấy,
 Mà bỏ con đò bến cô liêu?
 
 ### 39.
 
-Triều lên, nước xuống bấy lâu nay,  
-Chuyến đò chung thủy vẫn ở đây,  
-Ly này đâu phải là ly rượu,  
+Triều lên, nước xuống bấy lâu nay,
+Chuyến đò chung thủy vẫn ở đây,
+Ly này đâu phải là ly rượu,
 Sao có người đang tỉnh đang say?
 
 
@@ -669,11 +669,11 @@ Sự tử tế của chú làm cho tôi thấy phấn khởi lên nhiều. Chỉ
 Chú cũng nói thêm:
  - Sáng đi làm có vội lắm không con, sao mà con không khoá nước? Chú phải khoá lại ngoài này. Nước chảy nhiều lắm đó con.
  - Dạ, tại sáng con mở vòi nhưng hết nước, chắc con quên khoá lại...
-Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường. 
+Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường.
 
 #### 4
 
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm. 
+Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
 Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
 Đó là một quán phở nhỏ được dựng lên tạm bợ từ một chiếc xe đẩy thô sơ, nhưng trông vẫn thừa sức để che chắn thực khách khỏi mưa khỏi gió. Bây giờ quán vẫn chưa đông. Người đứng bán là một phụ nữ trung niên nom đã bước qua tuổi ngũ tuần, dáng hình đầy đặn, gò má hồng hào, chân tóc đã ngả màu. Tôi lại gần quầy gọi:
 - Cô cho con một tô phở bò.
@@ -696,7 +696,7 @@ Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở n
 
 #### 6
 Đèn đỏ làm chững lại một đoàn xe chen chúc nối đuôi nhau.
-Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau. 
+Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau.
 Nhưng nếu lòng đang thanh thản thì sự vật cũng rất đỗi an nhàn: ví dụ như đông đúc và ồn ào sẽ trở thành nhộn nhịp và sôi động; chen chúc và ngột ngạt sẽ trở thành hối hả và gần gũi; đám đông sẽ trở thành cộng đồng; tiếng người ta mắng chửi nhau sẽ được xem như minh chứng cho sự tràn đầy sức sống; và những vỉa hè sẽ đóng vai các trạm dừng chân sau nhiều giờ làm việc đến mệt nhoài. Cũng tuyệt vậy!
 Nhìn sang trái thấy toàn người lạ. Nhìn sau lưng thấy hai người đẹp. Nhìn sang phải, thấy một quán bi-a... Cách một khoảng sân dài, bên trong quán có chàng thanh niên đang vẫy vẫy tay chào. Chưa kịp hiểu tại sao, song tôi đã bất giác vẫy tay chào lại. Nghe đằng sau hai cô gái cười khúc khích, tôi quay lại cười với hai cô rồi nhìn về phía chàng thanh niên kia lần nữa.
 Lúc này đèn vừa chuyển sang xanh, tôi lái xe chậm rãi rồi rẽ phải; hai cô nàng thì đi thẳng, thoáng chốc đã không còn thấy. Tôi trong lòng thầm nghĩ:
@@ -738,18 +738,11 @@ Cử chỉ của nàng xuyên thẳng tim tôi hơn bất cứ lời nào nàng 
 - Anh cũng thích Sài Gòn nhiều lắm.
 Mặt trời dần dần chìm khuất, màu trắng ngả vàng của đám cỏ lau mọc san sát nhau lúc này đã chuyển thành màu xám đen hiu hắt, và mái tóc nàng đã thôi không còn phất phơ trước gió.
 Sài Gòn vốn là vùng đất mà người ta đổ xô nhau đi tìm cơ hội, đối với tôi ban đầu không mang nhiều ý nghĩa. Song càng nhận ra nó được vây quanh bởi những khía cạnh phức tạp đến lạ kỳ, tôi càng cảm mến nó vô cùng.
-Tôi có một mối tình ở Sài Gòn, trước đây thôi, bây giờ tuy vẫn còn rất nồng nàn nhưng tên người từ lâu đã trở nên xa lạ. Tôi gọi đó là Một Mối Tình Không Tên. Một Mối Tình Không Tên ở Sài Gòn thì sẽ dành cho Sài Gòn. 
-Vậy nên, tôi đối với Diên Bình là tình yêu quê hương, còn đối với Sài Gòn, đó là một kiểu tình cảm thương nhớ lạ kỳ, mơ hồ nhưng mãnh liệt, vừa giống mà cũng vừa không giống tình yêu đôi lứa. 
+Tôi có một mối tình ở Sài Gòn, trước đây thôi, bây giờ tuy vẫn còn rất nồng nàn nhưng tên người từ lâu đã trở nên xa lạ. Tôi gọi đó là Một Mối Tình Không Tên. Một Mối Tình Không Tên ở Sài Gòn thì sẽ dành cho Sài Gòn.
+Vậy nên, tôi đối với Diên Bình là tình yêu quê hương, còn đối với Sài Gòn, đó là một kiểu tình cảm thương nhớ lạ kỳ, mơ hồ nhưng mãnh liệt, vừa giống mà cũng vừa không giống tình yêu đôi lứa.
 
 #### 10
-Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm.
-Không khí trong văn phòng có phần đổi khác so với hơn một tiếng trước đây, mơ hồ nhận thấy điều gì đó khó hiểu đã khiến bản thân tôi trở nên mệt mỏi cùng chán nản, và cảm giác hăng say khi làm việc cũng tan biến theo quang cảnh chiều tà. Điều gì đó khó hiểu mà tôi không rõ?
-Có lẽ chỉ là để tìm ra câu trả lời chính xác, tôi làm bộ miễn cưỡng đứng lên, gập máy tính xách tay, chào mọi người rồi đeo ba lô đi về mà chẳng ráng nán lại thêm một phút giây nào.
-Rẽ sang con đường chật chội và đông đúc, đèn đỏ hiện ra trước mắt nhưng tôi lại không cảm thấy phiền hà, vẫn cố gắng tỏ ra vẻ vui tươi cùng thanh lịch chỉ vì có một sự duyên dáng đang đứng kế bên. Khoảnh khắc này bất giác kéo theo hàng loạt ký ức quay về với những lần ngượng ngùng và bối rối khi được ngồi cạnh một bạn nữ xinh xắn trong ngày khai giảng. Tạm gác câu chuyện hồi ức sang bên, sẵn lúc giữa trời trăng già vằng vặc, tôi tiện khéo léo xin cho mình một mối lương duyên. Có lẽ giờ tan tầm không tệ như chúng ta thường nghĩ.
-Sài Gòn với tôi ban đầu chẳng có gì hấp dẫn, song khoảng thời gian sống cùng nhau khiến nhịp đập của con tim lần lần hòa vào chung nhịp sống rộn ràng, rồi một ngày tôi chợt nhận ra tôi đã yêu nàng. Chỉ giản dị thế thôi. 
-Vài lần nghĩ rằng tôi sống ở đây giống như phép lạ, phép lạ đó khiến cho tôi, một gã trai nghèo khổ được ở bên một nữ đại gia xinh đẹp và giàu có, kiêu hãnh nhất bật nhất miền Nam. Dù sao tôi vẫn mong chờ ước muốn đó trở thành sự thật hơn, thay vì chỉ là cách tôi hay nhân hóa Sài Gòn như thế.
-
-
+Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
 #### 11
 Mùa thu đến với Sài Gòn sớm hơn bất cứ nơi nào khác bởi vì rất nhiều hàng bánh nhộn nhịp và sôi động đã xuất hiện từ hơn một tháng trước rồi. Vô vàn các gian hàng dài sặc sỡ, ngập tràn tính truyền thống, trang trí lộng lẫy và có mái che phong cách, không khí lễ hội cũng do đó mà phấn khởi bao trùm lên toàn thành phố, men dọc theo đại lộ Phạm Văn Đồng lộng gió, len lỏi vào trong khắp muôn ngàn con hẻm nhỏ, dạo bước xung quanh những tòa cao ốc chọc trời.
 Dần đến Tết Trung Thu, thành phố dần chia thành hai phe rõ rệt. Một bên là đậu xanh và một bên là thập cẩm. Những người thích ăn cả vẫn còn lừng khừng ở giữa trong lúc một hội khác đang bắt đầu truyền giáo cái triết lý mang tên bánh dẻo. Nhưng giữa tình trạng chia rẽ đó, sự hiện diện của trứng muối chính là lối đi chung của người Sài Gòn hiện tại.
@@ -761,7 +754,7 @@ Chiều nay, tôi chạy xe trên con đường quen thuộc khi phía chân tr�
 Tôi trả lời với một nụ cười thật tươi và ánh mắt chứa đầy sự biết ơn.
 
 #### 12
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm. 
+Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
 Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
 Đó là một quán phở nhỏ được dựng lên tạm bợ từ một chiếc xe đẩy thô sơ, nhưng trông vẫn thừa sức để che chắn thực khách khỏi mưa khỏi gió. Bây giờ quán vẫn chưa đông. Người đứng bán là một phụ nữ trung niên nom đã bước qua tuổi ngũ tuần, dáng hình đầy đặn, gò má hồng hào, chân tóc đã ngả màu. Tôi lại gần quầy gọi:
 - Cô cho con một tô phở bò.
@@ -782,40 +775,6 @@ Thi thoảng tôi không biết mình có thực sự yêu Sài Gòn hay không 
 
 
 
-#### Lười đọc sách
-
-#### Hai số phận
-– Bạn thân mến của tôi ơi, không cần giải thích, tôi không nghe một lời nào đâu.
-Cuốn sách nói với tôi bằng giọng đầy quả quyết.
-– Nhưng...
-Tôi ngập ngừng thì bị cuốn sách ngắt lời:
-– Đừng biện minh. Xin được hỏi, bạn thường làm gì vào buổi tối sau giờ làm việc? Xem phim? Lướt mạng xã hội? Liệu bạn còn khát khao muốn biết điều gì tiếp theo diễn ra trong câu chuyện của tôi không? Về Abel, về William, và về mâu thuẫn giữa hai người đàn ông đó? Tôi dám cam đoan rằng nó sẽ vô cùng thú vị.
-– Có, tôi muốn biết.
-– Tuyệt, hãy chứng minh bằng hành động. Hãy đọc tôi khoảng ba mươi phút trong giờ ăn trưa nếu hôm đó bạn bỏ bữa, và dành ra một tiếng đồng hồ vào mỗi tối. Nếu có thể dành hai tiếng thì càng tốt...
-Cuốn sách đột ngột ngừng nói và nhìn tôi, có lẽ đã trông thấy biểu hiện gì đó trên khuôn mặt:
-– Có vấn đề gì không bạn của tôi?
-– Vâng, tôi sẽ cố gắng.
-– Rất tốt.
-Giọng cuốn sách dịu lại nhưng thâm độc:
-– Chúng ta sẽ bắt đầu từ ngày mai, cho đến khi tôi được lật cẩn thận đến trang cuối cùng. Tôi sẽ hãnh diện thật nhiều vì người sở hữu tôi là một người chăm đọc — thay vì là người để tôi đóng bụi hàng tháng trời mà chẳng buồn dở nổi một trang. Nhớ lấy, đọc tử tế và đừng để tôi thất vọng.
-
-#### Đồi gió hú
-Cuốn sách trầm ngâm nhìn tôi một lúc lâu rồi sau đó hỏi tôi bằng một giọng nói thật là êm dịu nhưng chứa đầy nọc độc:
-- Vậy là anh không muốn biết diễn biến tiếp theo như thế nào?
-- Tôi đã xem một bộ phim cùng tên rồi.
-- Phim? Đó chỉ là một sản phẩm không đầy đủ và không mạch lạc. Anh mua sách về để rồi lại xem phim sao? Thật đáng tiếc.
-Tôi há miệng, thoáng chút hơi bối rối và xấu hổ:
-- Sẽ là một cái kết có hậu chứ?
-Cuốn sách trả lời:
-- Với bộ phim kia thì không, nhưng với tôi thì đúng vậy.
-
-#### Hồng lâu mộng
-Trong bộ óc không chứa quá nhiều toan tính, vài đoạn trích ngẫu nhiên mà tôi đọc thấy hay hay, cũng đủ làm tôi hào hứng rồi lại vung tiền mua sách. Đó là một điều hoàn toàn trái ngược với số dư tài khoản, một tật xấu đáng lẽ không nên tồn tại ở một người có ít tiền.
-Tôi không bao giờ nhớ rõ mình đã đọc đoạn trích đó ở đâu. Song tôi đã mua sách. Ba tháng trôi qua, giờ thì tôi có tất cả 120 hồi, chỉ hoàn thành được 25 hồi. Có điều, tôi hổ thẹn vì lười đọc, lại không thấy hối hận khi mua sách, mà chỉ thấy:
-"Đôi lông mày điểm màu khói lạt, dường như cau mà lại không cau; đôi con mắt chứa chan tình tứ, dường như vui mà lại không vui. Má hơi lũm, có vẻ âu sầu; người hơi mệt, trông càng tha thướt. Lệ rớm rưng rưng, hơi ra nhè nhẹ. Vẻ thư nhàn, hoa rọi mặt hồ; dáng đi đứng, liễu nghiêng trước gió. Tim đọ Tỉ Can hơn một khiếu, bệnh so Tây Tử trội vài phân."
-
-
-
 #### Tản mạn 1
 Trong những tháng năm ngồi trên ghế trường tiểu học, tôi cảm nắng một bạn nữ cùng lớp. Chỉ là một câu chuyện rất đỗi bình thường về sự rung cảm đầu đời của một đứa trẻ thơ nhưng sau đó có một vấn đề xuất hiện và nó khiến tôi lo lắng. Nàng lớn hơn tôi sáu tháng tuổi. Vấn đề đó làm cho tôi lo lắng bởi vì:
 Thứ nhất, bọn con gái lớp tôi khi ấy chỉ toàn thích những đứa lớn tuổi hơn và nếu chúng nó biết bạn nhỏ tháng hơn chúng nó, chúng nó sẽ bắt bạn phải gọi bằng chị, tôi toàn bị như thế suốt.
@@ -831,7 +790,7 @@ Tôi hốt hoảng nhìn quanh. Hai hàng cây bên đường cao vút và vây 
 Tôi chắn chắn đây là một giấc mơ, vì vậy sẽ có cách nào đó để thoát ra. Nhưng lúc này sự mệt mỏi đã thấm sâu vào tận trong xương tủy, nỗi sợ hãi làm chân tôi muốn rụng rời, và cơn đói làm tôi như muốn ngất lịm đi. Sắp sửa bị nuốt trọn bởi bất lực và tuyệt vọng, từ phía xa xăm, tôi nghe thấy một chất giọng êm ái dịu dàng quyện theo một mùi hương nồng nàn, dễ chịu.
 Tự nhiên tôi cảm thấy mình như vừa được giải thoát khỏi xiềng xích gông cùm, toàn thân tràn trề sinh lực, không còn chú ý tới sương mù hay bóng tối, bất kể chúng có vây quanh và dày đặc đến đâu. Tôi đã biết nơi nào là bến đỗ bình yên giúp tôi vượt qua nghịch cảnh, và con đường về nhà đang rộng mở vô cùng. Chạy thật nhanh với trái tim đang nhảy nhót rộn ràng, trước mắt tôi là một ổ bánh mì thơm ngon cùng đôi cánh tay dang. Nó nói với tôi:
 - Lại đây với tớ nào!
-Ôm gọn chiếc bánh mì vào trong lồng ngực và đinh ninh rằng sẽ có một bữa ngon lành thì tôi giật mình thức giấc. Bụng vẫn còn đói meo. 
+Ôm gọn chiếc bánh mì vào trong lồng ngực và đinh ninh rằng sẽ có một bữa ngon lành thì tôi giật mình thức giấc. Bụng vẫn còn đói meo.
 Tôi lại ngủ, cố gắng tiếp tục giấc mơ, nhưng chẳng còn bánh mì nào nữa.
 
 #### Tản mạn 3
@@ -842,13 +801,7 @@ Song không thích mưa cũng không đồng nghĩa với việc tôi ghét nó.
 
 
 #### Tản mạn 4
-Trên chiếc xe trung chuyển ra bến xe miền Đông mới, có hai người đàn ông tuổi trung niên không quen biết đang nói chuyện rôm rả với nhau, kỳ lạ thay, câu chuyện của họ lại khiến mình rất chú tâm, cả vui lây. Nhận ra các khoảnh khắc vui vẻ bình thường như thế vẫn nhan nhản diễn ra, mỗi lúc, mỗi ngày.
-Dạo gần đây trên khuôn mặt mình, trong ánh mắt và giọng nói, trông rành rành hai chữ "lo âu". Là vì năng lực mình vẫn còn chưa đủ, không sao quán xuyến được những việc phải làm, buồn bã chuyện chia tay nơi quen thuộc, lại sợ sệt những thách thức ở môi trường mới đang chờ phía trước. Mình sợ sẽ phải khiến bản thân và nhiều người thất vọng. Ước chi là mình giỏi giang hơn.
-Mình viết những dòng cho tâm trạng cả tháng nay, và còn là khi gặp con bug mà sau hai ngày trời đằng đẵng fix mãi chưa xong, rồi chợt thấy tương lai đang diễn ra đúng với những gì mà chương trình dự báo thời tiết từng đề cập. Sắp tới nhiều mây mù, có mưa và dông gió...
-Không biết tại sao cuộc trò chuyện giữa hai người đàn ông kia đem lại cho mình chút cảm giác an tâm, bỗng không cũng giúp mình có thêm khí thế để tự trấn an. Rồi sẽ ổn cả. 
-Tính toán vĩ đại của định mệnh sẽ luôn sắp xếp mọi chuyện diễn ra theo chiều hướng có lợi cho chúng ta nhất. Còn nếu không tốt đẹp và thuận lợi? Thì đó chính là điều tốt đẹp và thuận lợi nhất có thể. 
-Đành thử cố hết sức vậy thôi.
-
+Bài này đã được xếp riêng thành [Rồi sẽ ổn cả](../roi-se-on-ca/).
 #### Tản mạn 5
 
 Nhiều người thắc mắc tại sao tôi không uống bia, cả trong những bữa tiệc tùng? Đương nhiên là tôi có lý do.
@@ -866,9 +819,108 @@ Nhưng cổ đặt tay nặng lên vai và đè tôi ngồi yên tại chỗ.
 "Ồ, tại sao không nhỉ?"
 Tôi nhìn vợ mình với ánh mắt van lơn, giọng khẩn thiết mong cầu:
 "Anh xin lỗi, xin hãy tha thứ cho anh."
-Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhã và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra. 
+Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhã và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra.
 Đấy là lý do tôi không uống bia, tôi cũng vì bảo vệ cho tương lai của mình thôi.
 
+
+
+
+### Lười đọc sách — Đồi gió hú
+Cuốn sách trầm ngâm nhìn tôi một lúc lâu rồi sau đó hỏi tôi bằng một giọng nói thật là êm dịu nhưng chứa đầy nọc độc:
+\- Vậy là anh không muốn biết diễn biến tiếp theo như thế nào?
+\- Tôi đã xem một bộ phim cùng tên rồi.
+\- Phim? Đó chỉ là một sản phẩm không đầy đủ và không mạch lạc. Anh mua sách về để rồi lại xem phim sao? Thật đáng tiếc.
+Tôi há miệng, thoáng chút hơi bối rối và xấu hổ:
+\- Sẽ là một cái kết có hậu chứ?
+Cuốn sách trả lời:
+\- Với bộ phim kia thì không, nhưng với tôi thì đúng vậy.
+
+### Lười đọc sách — Hai số phận
+– Bạn thân mến của tôi ơi, không cần giải thích, tôi không nghe một lời nào đâu.
+Cuốn sách nói với tôi bằng giọng đầy quả quyết.
+– Nhưng...
+Tôi ngập ngừng thì bị cuốn sách ngắt lời:
+– Đừng biện minh. Xin được hỏi, bạn thường làm gì vào buổi tối sau giờ làm việc? Xem phim? Lướt mạng xã hội? Liệu bạn còn khát khao muốn biết điều gì tiếp theo diễn ra trong câu chuyện của tôi không? Về Abel, về William, và về mâu thuẫn giữa hai người đàn ông đó? Tôi dám cam đoan rằng nó sẽ vô cùng thú vị.
+– Có, tôi muốn biết.
+– Tuyệt, hãy chứng minh bằng hành động. Hãy đọc tôi khoảng ba mươi phút trong giờ ăn trưa nếu hôm đó bạn bỏ bữa, và dành ra một tiếng đồng hồ vào mỗi tối. Nếu có thể dành hai tiếng thì càng tốt...
+Cuốn sách đột ngột ngừng nói và nhìn tôi, có lẽ đã trông thấy biểu hiện gì đó trên khuôn mặt:
+– Có vấn đề gì không bạn của tôi?
+– Vâng, tôi sẽ cố gắng.
+– Rất tốt.
+Giọng cuốn sách dịu lại nhưng thâm độc:
+– Chúng ta sẽ bắt đầu từ ngày mai, cho đến khi tôi được lật cẩn thận đến trang cuối cùng. Tôi sẽ hãnh diện thật nhiều vì người sở hữu tôi là một người chăm đọc — thay vì là người để tôi đóng bụi hàng tháng trời mà chẳng buồn dở nổi một trang. Nhớ lấy, đọc tử tế và đừng để tôi thất vọng.
+
+### Lười đọc sách — Hồng lâu mộng
+Trong bộ óc không chứa quá nhiều toan tính, vài đoạn trích ngẫu nhiên mà tôi đọc thấy hay hay, cũng đủ làm tôi hào hứng rồi lại vung tiền mua sách. Đó là một điều hoàn toàn trái ngược với số dư tài khoản, một tật xấu đáng lẽ không nên tồn tại ở một người có ít tiền.
+Tôi không bao giờ nhớ rõ mình đã đọc đoạn trích đó ở đâu. Song tôi đã mua sách. Ba tháng trôi qua, giờ thì tôi có tất cả 120 hồi, chỉ hoàn thành được 25 hồi. Có điều, tôi hổ thẹn vì lười đọc, lại không thấy hối hận khi mua sách, mà chỉ thấy:
+"Đôi lông mày điểm màu khói lạt, dường như cau mà lại không cau; đôi con mắt chứa chan tình tứ, dường như vui mà lại không vui. Má hơi lũm, có vẻ âu sầu; người hơi mệt, trông càng tha thướt. Lệ rớm rưng rưng, hơi ra nhè nhẹ. Vẻ thư nhàn, hoa rọi mặt hồ; dáng đi đứng, liễu nghiêng trước gió. Tim đọ Tỉ Can hơn một khiếu, bệnh so Tây Tử trội vài phân."
+
+### Tập viết và kể chuyện
+Tôi xem việc viết những thứ ngớ ngẩn và nhạt nhẽo trên trang cá nhân của mình như một cách để tập tành viết lách. Tôi muốn ghi lại những câu chuyện mình gặp phải hàng ngày và nếu tôi viết hay nó sẽ trở nên thật là cuốn hút. Viết rồi sửa, lại viết rồi sửa, dù suốt ngần ấy thời gian vẫn chưa có chút tiến bộ nào nhưng ít nhất là đến giờ tôi vẫn duy trì. Thực ra tôi nghĩ đó cũng là điều cần thiết với tôi, bởi vì…
+
+Bạn đã từng xem phim Big Fish chưa? Nếu chưa, tôi sẽ sơ lược qua nội dung, còn nếu đã xem thì có thể bỏ qua phần tóm tắt.
+
+#### Tóm tắt phim
+
+Big Fish là câu chuyện về Edward Bloom, người đàn ông hay kể cho con trai của mình nghe về những chuyến phiêu lưu phi thường và kỳ diệu mà ông từng trải qua trong cuộc đời. William Bloom, con trai của Edward, dù khi còn nhỏ luôn được say giấc êm đềm bằng các câu chuyện do cha kể vào mỗi tối, nhưng khi lớn lên, càng tiếp xúc với thế giới, anh càng trở nên hờ hững và chán nản với cha mình, càng có nhiều hoài nghi lẫn mâu thuẫn với cha, và càng không còn tin vào bất cứ câu chuyện nào mà cha anh kể nữa. Will cho rằng đó chỉ là các câu chuyện bịa đặt chẳng thể đánh lừa được ai mặc dù không có ai đứng ra phủ nhận, anh xem cha là một kẻ khoa trương thích giả dối và đáng hổ thẹn. Cả hai từ đó dần dần xa cách và mối quan hệ cha con cũng dần dần đi vào ngõ cụt, suốt ba năm trời.
+
+Mãi cho đến khi hay tin Edward đang lâm bệnh nặng, Will mới cùng vợ trở về bên cha, một lần nữa kiên nhẫn lắng nghe các câu chuyện của ông và khám phá ra tất cả chúng không phải do ông thêu dệt nên mà đều được dựa trên chính những thực tế mà ông đã vượt qua, cũng vì đó Will hối hận và thương cha anh nhiều hơn.
+
+Trong giây phút cận kề cái chết, Edward muốn con trai kể về kết thúc của ông, Will đã kể về cái kết ấy bằng một câu chuyện trong trí tưởng tượng của anh, với sự xuất hiện của tất cả các nhân vật trong những câu chuyện mà cha anh đã kể, bằng chất giọng và ngữ điệu giống hệt cha mình, anh say sưa kể như thể đó là câu chuyện của chính cuộc đời anh vậy, như cả hai đã thấu cảm với nhau. Edward sau đó đã ra đi mãn nguyện.
+
+Ở đám tang của cha, vợ chồng Will thật sự ngạc nhiên khi tất cả những nhân vật có trong câu chuyện của Edward đều đến dự, và mỗi người là một phiên bản ít cổ tích hơn. Đến cuối cùng Will nhận ra Edward là một người cha đáng kính như thế nào và hiểu được tình yêu to lớn của ông dành cho anh và cả cuộc đời ông.
+
+Edward chỉ đơn thuần thêm thắt nhiều yếu tố thần kì vào các câu chuyện để khiến chúng thi vị và hấp dẫn hơn, cũng để truyền đạt đến con trai của mình: hãy biết ước mơ và tìm kiếm những khát vọng tốt đẹp, đừng nhìn cuộc sống một cách quá buồn chán và cứng nhắc, dũng cảm sống và yêu thương, hãy luôn luôn giúp đỡ người khác và luôn luôn là người chung thủy.
+
+…
+
+Bản tóm tắt này chưa đủ để chứng minh Big Fish là bộ phim thực sự hay và đáng để xem, nhưng tôi có thể tuyên bố điều đó. Big Fish thực đã ảnh hưởng tới tôi và khiến tôi muốn trở thành người kể chuyện giỏi giang như vậy. Có điều không nhất thiết phải thả phép nhiệm mầu vào những câu chuyện của mình như Edward, tôi nghĩ tôi chỉ cần viết lại chúng thôi. Trong trường hợp có đủ khả năng, tôi sẽ viết luôn tự truyện. Có người nói, tồn tại rất nhiều lý do để một người nên viết một cuốn tự truyện cho riêng mình:
+
+- Như là viết nhật ký mỗi khi rảnh rỗi để lưu giữ cảm xúc, lưu giữ những khoảnh khắc đáng quý, những bài học nhớ đời.
+- Đơn giản vì thích viết.
+- Một cách để kiếm được tiền thông qua nhuận bút nếu xuất bản.
+- Biết đâu chừng các câu chuyện về cuộc đời chúng ta và những gì chúng ta đã trải qua sẽ trở thành niềm cảm hứng hay sự cổ vũ tinh thần cho một người nào đó, cho thế hệ sau này hoặc là cho chính bản thân mình.
+- Hãy tưởng tượng khi chúng ta đang đứng trên lằn ranh giữa hai thế giới, nhìn thấy con cháu của mình đang đứng xung quanh giường nức nở nhưng chúng lại không thực sự biết tí ti gì về người ông hay người bà đáng kính của chúng.
+
+### Rồi sẽ ổn cả
+Trên chiếc xe trung chuyển ra bến xe miền Đông mới, có hai người đàn ông tuổi trung niên không quen biết đang nói chuyện rôm rả với nhau, kỳ lạ thay, câu chuyện của họ lại khiến mình rất chú tâm, cả vui lây. Nhận ra các khoảnh khắc vui vẻ bình thường như thế vẫn nhan nhản diễn ra, mỗi lúc, mỗi ngày.
+Dạo gần đây trên khuôn mặt mình, trong ánh mắt và giọng nói, trông rành rành hai chữ "lo âu". Là vì năng lực mình vẫn còn chưa đủ, không sao quán xuyến được những việc phải làm, buồn bã chuyện chia tay nơi quen thuộc, lại sợ sệt những thách thức ở môi trường mới đang chờ phía trước. Mình sợ sẽ phải khiến bản thân và nhiều người thất vọng. Ước chi là mình giỏi giang hơn.
+Mình viết những dòng cho tâm trạng cả tháng nay, và còn là khi gặp con bug mà sau hai ngày trời đằng đẵng fix mãi chưa xong, rồi chợt thấy tương lai đang diễn ra đúng với những gì mà chương trình dự báo thời tiết từng đề cập. Sắp tới nhiều mây mù, có mưa và dông gió...
+Không biết tại sao cuộc trò chuyện giữa hai người đàn ông kia đem lại cho mình chút cảm giác an tâm, bỗng không cũng giúp mình có thêm khí thế để tự trấn an. Rồi sẽ ổn cả.
+Tính toán vĩ đại của định mệnh sẽ luôn sắp xếp mọi chuyện diễn ra theo chiều hướng có lợi cho chúng ta nhất. Còn nếu không tốt đẹp và thuận lợi? Thì đó chính là điều tốt đẹp và thuận lợi nhất có thể.
+Đành thử cố hết sức vậy thôi.
+
+### Giờ tan tầm
+Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm.
+Không khí trong văn phòng có phần đổi khác so với hơn một tiếng trước đây, mơ hồ nhận thấy điều gì đó khó hiểu đã khiến bản thân tôi trở nên mệt mỏi cùng chán nản, và cảm giác hăng say khi làm việc cũng tan biến theo quang cảnh chiều tà. Điều gì đó khó hiểu mà tôi không rõ?
+Có lẽ chỉ là để tìm ra câu trả lời chính xác, tôi làm bộ miễn cưỡng đứng lên, gập máy tính xách tay, chào mọi người rồi đeo ba lô đi về mà chẳng ráng nán lại thêm một phút giây nào.
+Rẽ sang con đường chật chội và đông đúc, đèn đỏ hiện ra trước mắt nhưng tôi lại không cảm thấy phiền hà, vẫn cố gắng tỏ ra vẻ vui tươi cùng thanh lịch chỉ vì có một sự duyên dáng đang đứng kế bên. Khoảnh khắc này bất giác kéo theo hàng loạt ký ức quay về với những lần ngượng ngùng và bối rối khi được ngồi cạnh một bạn nữ xinh xắn trong ngày khai giảng. Tạm gác câu chuyện hồi ức sang bên, sẵn lúc giữa trời trăng già vằng vặc, tôi tiện khéo léo xin cho mình một mối lương duyên. Có lẽ giờ tan tầm không tệ như chúng ta thường nghĩ.
+Sài Gòn với tôi ban đầu chẳng có gì hấp dẫn, song khoảng thời gian sống cùng nhau khiến nhịp đập của con tim lần lần hòa vào chung nhịp sống rộn ràng, rồi một ngày tôi chợt nhận ra tôi đã yêu nàng. Chỉ giản dị thế thôi.
+Vài lần nghĩ rằng tôi sống ở đây giống như phép lạ, phép lạ đó khiến cho tôi, một gã trai nghèo khổ được ở bên một nữ đại gia xinh đẹp và giàu có, kiêu hãnh nhất bật nhất miền Nam. Dù sao tôi vẫn mong chờ ước muốn đó trở thành sự thật hơn, thay vì chỉ là cách tôi hay nhân hóa Sài Gòn như thế.
+
+### Một chuyến vui chơi
+Đêm xuống làm thành phố trở nên tĩnh lặng, và sự mệt mỏi đã phết lên khung trời một nét mơ hồ. Giữa lung linh ánh sáng quây quanh như một giấc chiêm bao, tôi thả hồn bay về nơi làng mạc yên lành, nơi có những cánh đồng vàng bất tận, nơi có nhiều người quen niềm nở, có bóng mát của cây xanh và tiếng sóng vỗ rì rào. Ôi quê nhà chỉ cách vài trăm cây số, lại cảm thấy xa vời như bị một đại lục can ngăn.
+
+Tại vì sao tôi buồn chán? Là vì Sài Gòn không còn là nơi nhộn nhịp mà tôi đã sống trong từng phút mê say? Là vì nàng thay đổi, hay là vì lòng tôi thay đổi? Hay là vì vốn liếng của tình yêu dành cho nàng đến từ tình yêu kia, giờ thì tình yêu kia mất đi nên tình yêu dành cho nàng cũng đi theo mất? Không, tất cả đều không phải. Tôi yêu chính Sài Gòn, tôi yêu thành phố này nhất đời. Chỉ là do dạo gần đây tôi làm việc rất nhiều, đời sống đã trống vắng đi những cuộc vui chơi. Vậy nên tôi cần phải vui chơi, vậy nên tôi cần một chuyến vui chơi.
+
+Thế còn công việc thì sao? Bây giờ vẫn còn thật lâu cho đến khi trời sáng, thôi hãy tạm quên công việc cùng với nỗi mệt nhoài. Ngày mai tôi sẽ nghĩ cách để giải quyết nó sau, ngày mai tôi sẽ giỏi giang hơn, ngày mai dù sao cũng là một ngày rất khác.
+
+### Đứng lên tại đó
+Tôi sẽ xem sai sót hôm nay là kinh nghiệm quý báu cho những ngày sắp tới ở tương lai.
+
+Thỉnh thoảng tôi mơ thấy mình gặp gỡ vài người nhưng lại không nhìn được rõ ràng nhân dạng, chỉ thấy các dáng hình lợt lạt ẩn khuất sau làn sương dày mờ mịt. Họ thì thầm:
+
+\- Chớ có vội sờn lòng chàng trai trẻ, thất bại ở đâu thì hãy đứng lên tại đó.
+
+\- Cho hỏi là ai thế ạ?
+
+Song dù không nhận được hồi âm nhưng tôi biết đó chính xác là một lời khuyên bổ ích. Tự hỏi họ là ai?
+
+Có những câu chuyện truyền kỳ về các tấm gương vượt khó của thời đại luôn để lại những ấn tượng khó phai ở lòng người. Họ gánh chịu nhiều bất hạnh nhưng bất hạnh không triệt tiêu được họ. Số kiếp lận đận mang đến cho họ muôn vàn hiểm nguy nhưng họ không sờn lòng. Họ chẳng bao giờ khóc lóc mà chỉ phấn đấu vươn lên.
+
+Những bóng mờ tôi gặp được trong giấc chiêm bao có chăng là những con người đó, họ đang nhắc nhở ý chí của tôi.
+
+Vậy nên tôi sẽ cố gắng nhiều hơn nữa. Tôi sẽ kiếm được thật là nhiều tiền. Rồi tôi sẽ lấy một người vợ xinh đẹp, giàu có và xuất sắc. Rồi cô ấy sẽ yêu thương và cấp dưỡng cho tôi đến hết cuộc đời. Chắc chắn tôi sẽ yêu cô ấy nhiều lắm. Chắc chắn tôi sẽ không bao giờ phản bội cô ấy.
 
 
 ### Nhạc Quỳnh
@@ -881,13 +933,13 @@ Thật ra không hẳn là tôi thích, vì một vài bài hát của Quỳnh g
 Xuyên suốt bài Sau Lời Từ Khước đều là lời tâm tình của Mai, riêng phần điệp khúc thì có cả lời của Sâu và Mai.
 > **Trong lời bài hát**
 >
-> “Mình à, sao đôi ta lại chẳng xuất phát đi chung một chuyến ga đời?  
-> Đã lỡ viết trước câu chuyện yêu không vui.  
-> Thứ lỗi cho tôi không thể đợi lúc gặp người.  
+> “Mình à, sao đôi ta lại chẳng xuất phát đi chung một chuyến ga đời?
+> Đã lỡ viết trước câu chuyện yêu không vui.
+> Thứ lỗi cho tôi không thể đợi lúc gặp người.
 > Đành hẹn nơi khác nhé.”
-Đây có lẽ là của Sâu, người đã không thể đợi và có gia đình trước, nơi khác chắc là kiếp sau. 
+Đây có lẽ là của Sâu, người đã không thể đợi và có gia đình trước, nơi khác chắc là kiếp sau.
 Tiếp theo là lời của Mai an ủi Sâu rằng anh đã mang đến cho cô vô vàn hạnh phúc và quãng thời gian ở cạnh anh là kỷ niệm tuyệt đẹp trong cuộc đời đau khổ đầy vết xước của cô. Mai vẫn còn yêu Sâu rất nhiều, nên đến khi gặp lại cô vẫn dõi ánh mắt trông theo.
-Tiếc thay nghĩa cũ tình mòn, 
+Tiếc thay nghĩa cũ tình mòn,
 Dẫu lìa ngó ý, lòng còn tơ vương.
 Bỏ lỡ danh phận nghe cũng đắng cay thay, vì danh phận là thứ cuối cùng ai cũng muốn được người mình yêu trao cho, yêu nhau lắm rồi lại lỡ nhau danh phận, chỉ mong sao thời gian trôi đi mà được lắng yên, hi vọng sau này có tình cờ gặp mặt, Mai và Sâu sẽ đúng theo tinh thần của Xuân Thì: Đã có thể điềm nhiên nhìn vào dĩ vãng và chỉ thấy đau nhẹ tênh thôi.
 Điệp khúc của Sau Lời Từ Khước thì hay không bàn cãi rồi, kết quả chính là minh chứng, nhưng thứ khiến tôi có chút lăn tăn là lời bài hát. Thật ra, từ “chuyến ga” là từ vô nghĩa, trong từ điển tiếng Việt có “ga”, “nhà ga”, “chuyến tàu”, “chuyến đò”, “chuyến xe”, “chuyến bay”, … chứ không có từ “chuyến ga”. “Ga” dùng để chỉ một nơi cố định, không thể ghép với “chuyến” mang nghĩa là dịch chuyển được.
@@ -914,42 +966,40 @@ Biết là bao nhiêu chuyện nàng muốn nhắc nhưng lại không đủ th�
 Chàng cố gắng nói tạm biệt thật êm đềm, đi được vài bước chân nặng trĩu, chàng lại quay lại nhìn nàng thêm một lần nữa, lần này là một cái nhìn thật dài, thật sâu lắng, và ảm đạm. Rồi chàng quay người bước thật nhanh lên thuyền. Thuyền đã đi khuất bóng, nàng vẫn trông theo.
 > **Trong lời bài hát**
 >
-> Vì ta yêu nhau như cơn sóng vỗ  
-> Quẩn quanh bao năm không buông mặt hồ  
-> Thuyền anh đi xa bờ thì em vẫn dõi chờ  
-> Duyên mình dịu êm thơ rất thơ  
-> ...  
-> Dẫu trần gian bao la tới đâu nơi anh là nhà.  
-> Khi anh qua thung lũng  
-> Và bóng đêm ghì bàn chân  
-> Đời khiến anh chẳng còn nhiều luyến lưu, em mong lau mắt anh khô  
+> Vì ta yêu nhau như cơn sóng vỗ
+> Quẩn quanh bao năm không buông mặt hồ
+> Thuyền anh đi xa bờ thì em vẫn dõi chờ
+> Duyên mình dịu êm thơ rất thơ
+> ...
+> Dẫu trần gian bao la tới đâu nơi anh là nhà.
+> Khi anh qua thung lũng
+> Và bóng đêm ghì bàn chân
+> Đời khiến anh chẳng còn nhiều luyến lưu, em mong lau mắt anh khô
 Suốt ngần ấy năm đã đi qua với những cơn mưa giá lạnh và những trận cuồng phong. Bao lần biển nổi trận lôi đình, bao nhiêu lần các đoàn tàu đánh cá cứ cập bến rồi lại ra khơi mà tin tức về chàng vẫn bặt vô âm tính. Không một ai biết chàng đã đi đâu hay gặp phải những gì, còn sống hay là đã chết. Lòng nàng càng trở nên u ám và buồn bã như bầu trời mây đen vần vũ. Mỗi buổi chiều nàng lại bồng con trèo lên hòn núi nhìn ra cửa biển, ánh nắng nhạt của hoàng hôn và ông mặt trời như hòn lửa chầm chậm lặn giữa một vùng xanh đỏ cam vàng trộn lẫn vào nhau, cảnh sắc và nàng như đều có những nỗi khổ tâm riêng.
 > **Trong lời bài hát**
 >
-> Lạc bước giữa những đam mê tăm tối  
-> Liệu máu vẫn nóng nơi tim bồi hồi - (ý của câu này với mình sẽ có hai khả năng, là nàng tự vấn: Liệu tình yêu của chàng có còn đó ở hay không? Hoặc Liệu có chuyện gì không may xảy ra với chàng rồi không?)  
-> Người năm xưa đâu rồi  
-> Lạnh băng tiếng khóc cười  
-> Anh ở nơi xa xôi vô lối...  
+> Lạc bước giữa những đam mê tăm tối
+> Liệu máu vẫn nóng nơi tim bồi hồi - (ý của câu này với mình sẽ có hai khả năng, là nàng tự vấn: Liệu tình yêu của chàng có còn đó ở hay không? Hoặc Liệu có chuyện gì không may xảy ra với chàng rồi không?)
+> Người năm xưa đâu rồi
+> Lạnh băng tiếng khóc cười
+> Anh ở nơi xa xôi vô lối...
 Ánh mắt nàng vẫn đăm chiêu hướng về phía chân trời, một bóng thuyền lẻ loi cũng đủ làm nàng hi vọng. Trong giấc mơ, nàng được ông trời ban cho khả năng bay lượn như loài chim biển, nàng sẽ tìm được chàng dễ hơn hay chí ít là được nghe tin tức của chàng. Nhưng hiện thực lại tàn nhẫn hơn rất nhiều.
 > **Trong lời bài hát**
 >
-> Mặt đất níu giữ đôi chân chúng ta  
-> Thì bay lên trong cơn mơ kỳ lạ  
+> Mặt đất níu giữ đôi chân chúng ta
+> Thì bay lên trong cơn mơ kỳ lạ
 Đôi khi hoảng sợ với những suy nghĩ rằng chàng gặp nạn rồi phải bỏ mạng ngoài đại dương, những khi ấy trái tim nàng đột ngột xót xa, hạt châu sa nóng bỏng lăn trên đôi gò má. Rồi nàng lại ôm bé con của nàng mà khóc, mẹ khóc bé con cũng khóc theo, nước mắt của người này thấm ướt má người kia, cứ thế khóc cho đến khi nước mắt cạn khô. Ngày ngày nàng vẫn không quên trèo núi nhìn ra biển xem chàng về hay chưa và vết chân nàng đã hằn in rõ lên trên những phiến đá mòn.
 Song nàng luôn mong chàng nhớ lời nàng dặn, đó là dù có chuyện gì khó khăn xảy ra và dù chàng có làm sao đi nữa, nàng sẽ vẫn yêu và chờ chàng, sẽ lau mồ hôi trên trán, sẽ lau nước mắt cho khô, sẽ khâu lại chiếc áo rách vai hay sẽ thổi cho chàng một bữa cơm ấm áp. Nàng mong rằng dù có ở đâu, chàng hãy luôn sống vui vẻ chan hòa, nghĩ về nàng như là nhà và ngày nào đó trở về bên nàng.
 > **Trong lời bài hát**
 >
-> Ở đó anh vẫn là người yêu thương chan hoà  
-> Dẫu trần giang cho anh đắng cay nơi em là nhà.  
+> Ở đó anh vẫn là người yêu thương chan hoà
+> Dẫu trần giang cho anh đắng cay nơi em là nhà.
 Và cứ mỗi lúc chiều buông, người ta lại thấy một người thiếu phụ bồng con nhìn ra biển chờ chồng. Từng ngày rồi lại từng ngày, vào những ngày nắng gắt hay vào những ngày đông giá rét, kể cả những ngày bão bùng mưa gió, người ta vẫn thấy nàng ở đó với đôi mắt đăm đăm nhìn về hướng đường chân trời, tìm kiếm, trông chờ thứ gì đó vô cùng quan trọng, nhưng có lẽ sẽ không bao giờ gặp lại. Hình bóng của nàng đối với dân làng đã trở nên quen thuộc, họ kính phục và mến mộ bởi một con người chung thủy, mãi về sau họ nhận ra rằng hai mẹ con nàng đã hoá thành đá núi và tình yêu của nàng đã trở thành bất tử.
 Chàng không nói không rằng rời đi có phải quyết định đúng hay không?
 Nàng sẽ phản ứng ra sao nếu chàng nói cho nàng sự thật?
 Tình yêu của họ liệu có sai trái hay không? Liệu khi cơn bão đi qua chàng có trở về?
 > **Trong lời bài hát**
 >
-> Ta yêu sai hay đúng  
-> Còn thấy đau là còn thương  
-> Khi bão qua rồi biết đâu sẽ đi tới nơi của ngày đầu...  
-
-
+> Ta yêu sai hay đúng
+> Còn thấy đau là còn thương
+> Khi bão qua rồi biết đâu sẽ đi tới nơi của ngày đầu...
