@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 1
 excerpt: "[Dù chẳng được ai làm chứng hay ghi chép lại, chuyện kỳ lạ chung quanh vẫn diễn ra không ít. Chỉ được truyền tai qua lời kể của người đời, có khi lại chạm thấu tâm can]"
-sourceHash: e16eb0c336cc0301809129b3b8a0cd3e2e31e75799961b50eff1a4abc58e11ec
+sourceHash: 0234c8b0ce00bd1be988c694aaae7e6e55a82687163a183fb1ea75532d76a1a6
 ---
 
 [Dù chẳng được ai làm chứng hay ghi chép lại, chuyện kỳ lạ chung quanh vẫn diễn ra không ít. Chỉ được truyền tai qua lời kể của người đời, có khi lại chạm thấu tâm can]

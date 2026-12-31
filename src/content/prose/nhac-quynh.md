@@ -3,9 +3,9 @@ title: "Nhạc Quỳnh"
 proseSlug: nhac-quynh
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 4
+order: 12
 excerpt: "Nếu ai đó hỏi tại sao thích nhạc Quỳnh, tôi sẽ trả lời là vì thấy được những câu chuyện trong ca từ và nhạc cũng rất là hay nữa..."
-sourceHash: 0719ca98c16921be99924cb2783d3fb47c01a48bbafd4c19e752967000aee19e
+sourceHash: 8cc098d93f8d58be3b78426331718f1facbdb25ad9f1a1fa44de60474945903e
 ---
 
 Nếu ai đó hỏi tại sao thích nhạc Quỳnh, tôi sẽ trả lời là vì thấy được những câu chuyện trong ca từ và nhạc cũng rất là hay nữa...
@@ -20,16 +20,16 @@ Xuyên suốt bài Sau Lời Từ Khước đều là lời tâm tình của Mai
 
 > **Trong lời bài hát**
 >
-> “Mình à, sao đôi ta lại chẳng xuất phát đi chung một chuyến ga đời?  
-> Đã lỡ viết trước câu chuyện yêu không vui.  
-> Thứ lỗi cho tôi không thể đợi lúc gặp người.  
+> “Mình à, sao đôi ta lại chẳng xuất phát đi chung một chuyến ga đời?
+> Đã lỡ viết trước câu chuyện yêu không vui.
+> Thứ lỗi cho tôi không thể đợi lúc gặp người.
 > Đành hẹn nơi khác nhé.”
 
-Đây có lẽ là của Sâu, người đã không thể đợi và có gia đình trước, nơi khác chắc là kiếp sau. 
+Đây có lẽ là của Sâu, người đã không thể đợi và có gia đình trước, nơi khác chắc là kiếp sau.
 
 Tiếp theo là lời của Mai an ủi Sâu rằng anh đã mang đến cho cô vô vàn hạnh phúc và quãng thời gian ở cạnh anh là kỷ niệm tuyệt đẹp trong cuộc đời đau khổ đầy vết xước của cô. Mai vẫn còn yêu Sâu rất nhiều, nên đến khi gặp lại cô vẫn dõi ánh mắt trông theo.
 
-Tiếc thay nghĩa cũ tình mòn, 
+Tiếc thay nghĩa cũ tình mòn,
 
 Dẫu lìa ngó ý, lòng còn tơ vương.
 
@@ -75,32 +75,32 @@ Chàng cố gắng nói tạm biệt thật êm đềm, đi được vài bướ
 
 > **Trong lời bài hát**
 >
-> Vì ta yêu nhau như cơn sóng vỗ  
-> Quẩn quanh bao năm không buông mặt hồ  
-> Thuyền anh đi xa bờ thì em vẫn dõi chờ  
-> Duyên mình dịu êm thơ rất thơ  
-> ...  
-> Dẫu trần gian bao la tới đâu nơi anh là nhà.  
-> Khi anh qua thung lũng  
-> Và bóng đêm ghì bàn chân  
-> Đời khiến anh chẳng còn nhiều luyến lưu, em mong lau mắt anh khô  
+> Vì ta yêu nhau như cơn sóng vỗ
+> Quẩn quanh bao năm không buông mặt hồ
+> Thuyền anh đi xa bờ thì em vẫn dõi chờ
+> Duyên mình dịu êm thơ rất thơ
+> ...
+> Dẫu trần gian bao la tới đâu nơi anh là nhà.
+> Khi anh qua thung lũng
+> Và bóng đêm ghì bàn chân
+> Đời khiến anh chẳng còn nhiều luyến lưu, em mong lau mắt anh khô
 
 Suốt ngần ấy năm đã đi qua với những cơn mưa giá lạnh và những trận cuồng phong. Bao lần biển nổi trận lôi đình, bao nhiêu lần các đoàn tàu đánh cá cứ cập bến rồi lại ra khơi mà tin tức về chàng vẫn bặt vô âm tính. Không một ai biết chàng đã đi đâu hay gặp phải những gì, còn sống hay là đã chết. Lòng nàng càng trở nên u ám và buồn bã như bầu trời mây đen vần vũ. Mỗi buổi chiều nàng lại bồng con trèo lên hòn núi nhìn ra cửa biển, ánh nắng nhạt của hoàng hôn và ông mặt trời như hòn lửa chầm chậm lặn giữa một vùng xanh đỏ cam vàng trộn lẫn vào nhau, cảnh sắc và nàng như đều có những nỗi khổ tâm riêng.
 
 > **Trong lời bài hát**
 >
-> Lạc bước giữa những đam mê tăm tối  
-> Liệu máu vẫn nóng nơi tim bồi hồi - (ý của câu này với mình sẽ có hai khả năng, là nàng tự vấn: Liệu tình yêu của chàng có còn đó ở hay không? Hoặc Liệu có chuyện gì không may xảy ra với chàng rồi không?)  
-> Người năm xưa đâu rồi  
-> Lạnh băng tiếng khóc cười  
-> Anh ở nơi xa xôi vô lối...  
+> Lạc bước giữa những đam mê tăm tối
+> Liệu máu vẫn nóng nơi tim bồi hồi - (ý của câu này với mình sẽ có hai khả năng, là nàng tự vấn: Liệu tình yêu của chàng có còn đó ở hay không? Hoặc Liệu có chuyện gì không may xảy ra với chàng rồi không?)
+> Người năm xưa đâu rồi
+> Lạnh băng tiếng khóc cười
+> Anh ở nơi xa xôi vô lối...
 
 Ánh mắt nàng vẫn đăm chiêu hướng về phía chân trời, một bóng thuyền lẻ loi cũng đủ làm nàng hi vọng. Trong giấc mơ, nàng được ông trời ban cho khả năng bay lượn như loài chim biển, nàng sẽ tìm được chàng dễ hơn hay chí ít là được nghe tin tức của chàng. Nhưng hiện thực lại tàn nhẫn hơn rất nhiều.
 
 > **Trong lời bài hát**
 >
-> Mặt đất níu giữ đôi chân chúng ta  
-> Thì bay lên trong cơn mơ kỳ lạ  
+> Mặt đất níu giữ đôi chân chúng ta
+> Thì bay lên trong cơn mơ kỳ lạ
 
 Đôi khi hoảng sợ với những suy nghĩ rằng chàng gặp nạn rồi phải bỏ mạng ngoài đại dương, những khi ấy trái tim nàng đột ngột xót xa, hạt châu sa nóng bỏng lăn trên đôi gò má. Rồi nàng lại ôm bé con của nàng mà khóc, mẹ khóc bé con cũng khóc theo, nước mắt của người này thấm ướt má người kia, cứ thế khóc cho đến khi nước mắt cạn khô. Ngày ngày nàng vẫn không quên trèo núi nhìn ra biển xem chàng về hay chưa và vết chân nàng đã hằn in rõ lên trên những phiến đá mòn.
 
@@ -108,8 +108,8 @@ Song nàng luôn mong chàng nhớ lời nàng dặn, đó là dù có chuyện 
 
 > **Trong lời bài hát**
 >
-> Ở đó anh vẫn là người yêu thương chan hoà  
-> Dẫu trần giang cho anh đắng cay nơi em là nhà.  
+> Ở đó anh vẫn là người yêu thương chan hoà
+> Dẫu trần giang cho anh đắng cay nơi em là nhà.
 
 Và cứ mỗi lúc chiều buông, người ta lại thấy một người thiếu phụ bồng con nhìn ra biển chờ chồng. Từng ngày rồi lại từng ngày, vào những ngày nắng gắt hay vào những ngày đông giá rét, kể cả những ngày bão bùng mưa gió, người ta vẫn thấy nàng ở đó với đôi mắt đăm đăm nhìn về hướng đường chân trời, tìm kiếm, trông chờ thứ gì đó vô cùng quan trọng, nhưng có lẽ sẽ không bao giờ gặp lại. Hình bóng của nàng đối với dân làng đã trở nên quen thuộc, họ kính phục và mến mộ bởi một con người chung thủy, mãi về sau họ nhận ra rằng hai mẹ con nàng đã hoá thành đá núi và tình yêu của nàng đã trở thành bất tử.
 
@@ -121,6 +121,6 @@ Tình yêu của họ liệu có sai trái hay không? Liệu khi cơn bão đi 
 
 > **Trong lời bài hát**
 >
-> Ta yêu sai hay đúng  
-> Còn thấy đau là còn thương  
+> Ta yêu sai hay đúng
+> Còn thấy đau là còn thương
 > Khi bão qua rồi biết đâu sẽ đi tới nơi của ngày đầu...

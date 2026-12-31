@@ -4,8 +4,8 @@ proseSlug: tan-man-sai-gon
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
-excerpt: "#### 1"
-sourceHash: 0633aa76105353054a6f1f589d35d9fb4ea4e1e56dfa4d418e72780242c762e5
+excerpt: "Đưa mắt nhìn quanh và thở dài; bên ngoài kia Sài Gòn vẫn nhộn nhịp như tổ ong, bên trong này lòng vẫn đang chất đầy các ngổn ngang phiền muộn. Dòng người thì gấp rút, tâm can thì r"
+sourceHash: bdb41ff022d562b8c910382db0ee55df5fcdee01e1af00f9b4f66c942c7bf1d0
 ---
 
 #### 1
@@ -66,11 +66,11 @@ Chú cũng nói thêm:
 
  - Dạ, tại sáng con mở vòi nhưng hết nước, chắc con quên khoá lại...
 
-Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường. 
+Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường.
 
 #### 4
 
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm. 
+Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
 
 Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
 
@@ -112,7 +112,7 @@ Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở n
 
 Đèn đỏ làm chững lại một đoàn xe chen chúc nối đuôi nhau.
 
-Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau. 
+Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau.
 
 Nhưng nếu lòng đang thanh thản thì sự vật cũng rất đỗi an nhàn: ví dụ như đông đúc và ồn ào sẽ trở thành nhộn nhịp và sôi động; chen chúc và ngột ngạt sẽ trở thành hối hả và gần gũi; đám đông sẽ trở thành cộng đồng; tiếng người ta mắng chửi nhau sẽ được xem như minh chứng cho sự tràn đầy sức sống; và những vỉa hè sẽ đóng vai các trạm dừng chân sau nhiều giờ làm việc đến mệt nhoài. Cũng tuyệt vậy!
 
@@ -190,23 +190,13 @@ Mặt trời dần dần chìm khuất, màu trắng ngả vàng của đám c�
 
 Sài Gòn vốn là vùng đất mà người ta đổ xô nhau đi tìm cơ hội, đối với tôi ban đầu không mang nhiều ý nghĩa. Song càng nhận ra nó được vây quanh bởi những khía cạnh phức tạp đến lạ kỳ, tôi càng cảm mến nó vô cùng.
 
-Tôi có một mối tình ở Sài Gòn, trước đây thôi, bây giờ tuy vẫn còn rất nồng nàn nhưng tên người từ lâu đã trở nên xa lạ. Tôi gọi đó là Một Mối Tình Không Tên. Một Mối Tình Không Tên ở Sài Gòn thì sẽ dành cho Sài Gòn. 
+Tôi có một mối tình ở Sài Gòn, trước đây thôi, bây giờ tuy vẫn còn rất nồng nàn nhưng tên người từ lâu đã trở nên xa lạ. Tôi gọi đó là Một Mối Tình Không Tên. Một Mối Tình Không Tên ở Sài Gòn thì sẽ dành cho Sài Gòn.
 
-Vậy nên, tôi đối với Diên Bình là tình yêu quê hương, còn đối với Sài Gòn, đó là một kiểu tình cảm thương nhớ lạ kỳ, mơ hồ nhưng mãnh liệt, vừa giống mà cũng vừa không giống tình yêu đôi lứa. 
+Vậy nên, tôi đối với Diên Bình là tình yêu quê hương, còn đối với Sài Gòn, đó là một kiểu tình cảm thương nhớ lạ kỳ, mơ hồ nhưng mãnh liệt, vừa giống mà cũng vừa không giống tình yêu đôi lứa.
 
 #### 10
 
-Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm.
-
-Không khí trong văn phòng có phần đổi khác so với hơn một tiếng trước đây, mơ hồ nhận thấy điều gì đó khó hiểu đã khiến bản thân tôi trở nên mệt mỏi cùng chán nản, và cảm giác hăng say khi làm việc cũng tan biến theo quang cảnh chiều tà. Điều gì đó khó hiểu mà tôi không rõ?
-
-Có lẽ chỉ là để tìm ra câu trả lời chính xác, tôi làm bộ miễn cưỡng đứng lên, gập máy tính xách tay, chào mọi người rồi đeo ba lô đi về mà chẳng ráng nán lại thêm một phút giây nào.
-
-Rẽ sang con đường chật chội và đông đúc, đèn đỏ hiện ra trước mắt nhưng tôi lại không cảm thấy phiền hà, vẫn cố gắng tỏ ra vẻ vui tươi cùng thanh lịch chỉ vì có một sự duyên dáng đang đứng kế bên. Khoảnh khắc này bất giác kéo theo hàng loạt ký ức quay về với những lần ngượng ngùng và bối rối khi được ngồi cạnh một bạn nữ xinh xắn trong ngày khai giảng. Tạm gác câu chuyện hồi ức sang bên, sẵn lúc giữa trời trăng già vằng vặc, tôi tiện khéo léo xin cho mình một mối lương duyên. Có lẽ giờ tan tầm không tệ như chúng ta thường nghĩ.
-
-Sài Gòn với tôi ban đầu chẳng có gì hấp dẫn, song khoảng thời gian sống cùng nhau khiến nhịp đập của con tim lần lần hòa vào chung nhịp sống rộn ràng, rồi một ngày tôi chợt nhận ra tôi đã yêu nàng. Chỉ giản dị thế thôi. 
-
-Vài lần nghĩ rằng tôi sống ở đây giống như phép lạ, phép lạ đó khiến cho tôi, một gã trai nghèo khổ được ở bên một nữ đại gia xinh đẹp và giàu có, kiêu hãnh nhất bật nhất miền Nam. Dù sao tôi vẫn mong chờ ước muốn đó trở thành sự thật hơn, thay vì chỉ là cách tôi hay nhân hóa Sài Gòn như thế.
+Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
 
 #### 11
 
@@ -228,7 +218,7 @@ Tôi trả lời với một nụ cười thật tươi và ánh mắt chứa đ
 
 #### 12
 
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm. 
+Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
 
 Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
 
@@ -260,62 +250,6 @@ Tôi cười, cô tự nhiên cũng bật cười, đó là một nụ cười t
 
 Thi thoảng tôi không biết mình có thực sự yêu Sài Gòn hay không nữa, bởi vì vốn liếng của tình yêu dành cho Sài Gòn đến từ tình yêu kia, và giờ tình yêu kia phai đi, tình yêu dành cho Sài Gòn cũng bị lung lay. Nhưng chắc là tôi yêu Sài Gòn thật.
 
-#### Lười đọc sách
-
-#### Hai số phận
-
-– Bạn thân mến của tôi ơi, không cần giải thích, tôi không nghe một lời nào đâu.
-
-Cuốn sách nói với tôi bằng giọng đầy quả quyết.
-
-– Nhưng...
-
-Tôi ngập ngừng thì bị cuốn sách ngắt lời:
-
-– Đừng biện minh. Xin được hỏi, bạn thường làm gì vào buổi tối sau giờ làm việc? Xem phim? Lướt mạng xã hội? Liệu bạn còn khát khao muốn biết điều gì tiếp theo diễn ra trong câu chuyện của tôi không? Về Abel, về William, và về mâu thuẫn giữa hai người đàn ông đó? Tôi dám cam đoan rằng nó sẽ vô cùng thú vị.
-
-– Có, tôi muốn biết.
-
-– Tuyệt, hãy chứng minh bằng hành động. Hãy đọc tôi khoảng ba mươi phút trong giờ ăn trưa nếu hôm đó bạn bỏ bữa, và dành ra một tiếng đồng hồ vào mỗi tối. Nếu có thể dành hai tiếng thì càng tốt...
-
-Cuốn sách đột ngột ngừng nói và nhìn tôi, có lẽ đã trông thấy biểu hiện gì đó trên khuôn mặt:
-
-– Có vấn đề gì không bạn của tôi?
-
-– Vâng, tôi sẽ cố gắng.
-
-– Rất tốt.
-
-Giọng cuốn sách dịu lại nhưng thâm độc:
-
-– Chúng ta sẽ bắt đầu từ ngày mai, cho đến khi tôi được lật cẩn thận đến trang cuối cùng. Tôi sẽ hãnh diện thật nhiều vì người sở hữu tôi là một người chăm đọc — thay vì là người để tôi đóng bụi hàng tháng trời mà chẳng buồn dở nổi một trang. Nhớ lấy, đọc tử tế và đừng để tôi thất vọng.
-
-#### Đồi gió hú
-
-Cuốn sách trầm ngâm nhìn tôi một lúc lâu rồi sau đó hỏi tôi bằng một giọng nói thật là êm dịu nhưng chứa đầy nọc độc:
-
-- Vậy là anh không muốn biết diễn biến tiếp theo như thế nào?
-
-- Tôi đã xem một bộ phim cùng tên rồi.
-
-- Phim? Đó chỉ là một sản phẩm không đầy đủ và không mạch lạc. Anh mua sách về để rồi lại xem phim sao? Thật đáng tiếc.
-
-Tôi há miệng, thoáng chút hơi bối rối và xấu hổ:
-
-- Sẽ là một cái kết có hậu chứ?
-
-Cuốn sách trả lời:
-
-- Với bộ phim kia thì không, nhưng với tôi thì đúng vậy.
-
-#### Hồng lâu mộng
-
-Trong bộ óc không chứa quá nhiều toan tính, vài đoạn trích ngẫu nhiên mà tôi đọc thấy hay hay, cũng đủ làm tôi hào hứng rồi lại vung tiền mua sách. Đó là một điều hoàn toàn trái ngược với số dư tài khoản, một tật xấu đáng lẽ không nên tồn tại ở một người có ít tiền.
-
-Tôi không bao giờ nhớ rõ mình đã đọc đoạn trích đó ở đâu. Song tôi đã mua sách. Ba tháng trôi qua, giờ thì tôi có tất cả 120 hồi, chỉ hoàn thành được 25 hồi. Có điều, tôi hổ thẹn vì lười đọc, lại không thấy hối hận khi mua sách, mà chỉ thấy:
-
-"Đôi lông mày điểm màu khói lạt, dường như cau mà lại không cau; đôi con mắt chứa chan tình tứ, dường như vui mà lại không vui. Má hơi lũm, có vẻ âu sầu; người hơi mệt, trông càng tha thướt. Lệ rớm rưng rưng, hơi ra nhè nhẹ. Vẻ thư nhàn, hoa rọi mặt hồ; dáng đi đứng, liễu nghiêng trước gió. Tim đọ Tỉ Can hơn một khiếu, bệnh so Tây Tử trội vài phân."
-
 #### Tản mạn 1
 
 Trong những tháng năm ngồi trên ghế trường tiểu học, tôi cảm nắng một bạn nữ cùng lớp. Chỉ là một câu chuyện rất đỗi bình thường về sự rung cảm đầu đời của một đứa trẻ thơ nhưng sau đó có một vấn đề xuất hiện và nó khiến tôi lo lắng. Nàng lớn hơn tôi sáu tháng tuổi. Vấn đề đó làm cho tôi lo lắng bởi vì:
@@ -344,7 +278,7 @@ Tự nhiên tôi cảm thấy mình như vừa được giải thoát khỏi xi�
 
 - Lại đây với tớ nào!
 
-Ôm gọn chiếc bánh mì vào trong lồng ngực và đinh ninh rằng sẽ có một bữa ngon lành thì tôi giật mình thức giấc. Bụng vẫn còn đói meo. 
+Ôm gọn chiếc bánh mì vào trong lồng ngực và đinh ninh rằng sẽ có một bữa ngon lành thì tôi giật mình thức giấc. Bụng vẫn còn đói meo.
 
 Tôi lại ngủ, cố gắng tiếp tục giấc mơ, nhưng chẳng còn bánh mì nào nữa.
 
@@ -360,17 +294,7 @@ Song không thích mưa cũng không đồng nghĩa với việc tôi ghét nó.
 
 #### Tản mạn 4
 
-Trên chiếc xe trung chuyển ra bến xe miền Đông mới, có hai người đàn ông tuổi trung niên không quen biết đang nói chuyện rôm rả với nhau, kỳ lạ thay, câu chuyện của họ lại khiến mình rất chú tâm, cả vui lây. Nhận ra các khoảnh khắc vui vẻ bình thường như thế vẫn nhan nhản diễn ra, mỗi lúc, mỗi ngày.
-
-Dạo gần đây trên khuôn mặt mình, trong ánh mắt và giọng nói, trông rành rành hai chữ "lo âu". Là vì năng lực mình vẫn còn chưa đủ, không sao quán xuyến được những việc phải làm, buồn bã chuyện chia tay nơi quen thuộc, lại sợ sệt những thách thức ở môi trường mới đang chờ phía trước. Mình sợ sẽ phải khiến bản thân và nhiều người thất vọng. Ước chi là mình giỏi giang hơn.
-
-Mình viết những dòng cho tâm trạng cả tháng nay, và còn là khi gặp con bug mà sau hai ngày trời đằng đẵng fix mãi chưa xong, rồi chợt thấy tương lai đang diễn ra đúng với những gì mà chương trình dự báo thời tiết từng đề cập. Sắp tới nhiều mây mù, có mưa và dông gió...
-
-Không biết tại sao cuộc trò chuyện giữa hai người đàn ông kia đem lại cho mình chút cảm giác an tâm, bỗng không cũng giúp mình có thêm khí thế để tự trấn an. Rồi sẽ ổn cả. 
-
-Tính toán vĩ đại của định mệnh sẽ luôn sắp xếp mọi chuyện diễn ra theo chiều hướng có lợi cho chúng ta nhất. Còn nếu không tốt đẹp và thuận lợi? Thì đó chính là điều tốt đẹp và thuận lợi nhất có thể. 
-
-Đành thử cố hết sức vậy thôi.
+Bài này đã được xếp riêng thành [Rồi sẽ ổn cả](../roi-se-on-ca/).
 
 #### Tản mạn 5
 
@@ -404,6 +328,6 @@ Tôi nhìn vợ mình với ánh mắt van lơn, giọng khẩn thiết mong c�
 
 "Anh xin lỗi, xin hãy tha thứ cho anh."
 
-Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhã và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra. 
+Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhã và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra.
 
 Đấy là lý do tôi không uống bia, tôi cũng vì bảo vệ cho tương lai của mình thôi.

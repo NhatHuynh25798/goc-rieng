@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 2
 excerpt: "Dù tôi không phải là người có chuyên môn, nhiều lần cố gắng viết cũng chẳng nên văn, nhưng đây là bài thứ hai tôi không màng đến bản thân nông cạn, muốn dùng ngòi bút để giới thiệu"
-sourceHash: 3bdd75eefd73ebc4d39ddcd87943efb0011e19f159df3b45b9d1071232dd3412
+sourceHash: a06748db33d321efeecf9c50c94250959d396afb902da06a4d85b01684b22178
 ---
 
 Dù tôi không phải là người có chuyên môn, nhiều lần cố gắng viết cũng chẳng nên văn, nhưng đây là bài thứ hai tôi không màng đến bản thân nông cạn, muốn dùng ngòi bút để giới thiệu một kênh YouTube. Xem như là gợi ý cho mọi người mở nghe giải trí khi rảnh rỗi, khi đang làm việc, hay khi chuẩn bị vào giấc đều được cả.
