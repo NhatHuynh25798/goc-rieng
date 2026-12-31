@@ -519,28 +519,29 @@ Ngàn năm hương lửa vẫn chưa thôi.
 
 #### Bạn cùng trường
 
-Tôi có cô bạn cùng trường,
-Nhỏ hơn nên cứ bình thường gọi Em.
-Hễ đi đâu đó cùng Em,
-Trời đều mưa xuống nên xem khác thường,
-Tôi xuất thân chỗ ruộng nương,
-Còn Em quê chốn miệt vườn miền Tây,
-Ruộng nương - sông nước miền Tây,
-Hợp nhau lắm mới mưa vầy cũng nên.
-Mấy hôm nắng gắt, nắng bền,
-Tôi mong Em ở cạnh bên lúc này,
-Để trời vần vũ gió mây,
-Để cho mưa mãi, để cây vươn mầm.
-Hôm nay mưa đổ ầm ầm,
-Thì tôi chỉ biết âm thầm nhớ Em.
-Ngày nào cũng được bên Em,
-Người Sài Gòn cũng đã quen ngập đường.
+Tôi có cô bạn cùng trường,\
+Nhỏ hơn nên cứ bình thường gọi Em.\
+Hễ đi đâu đó cùng Em,\
+Trời đều mưa xuống nên xem khác thường,\
+Tôi xuất thân chỗ ruộng nương,\
+Còn Em quê chốn miệt vườn miền Tây,\
+Ruộng nương - sông nước miền Tây,\
+Hợp nhau lắm mới mưa vầy cũng nên.\
+Mấy hôm nắng gắt, nắng bền,\
+Tôi mong Em ở cạnh bên lúc này,\
+Để trời vần vũ gió mây,\
+Để cho mưa mãi, để cây vươn mầm.\
+Hôm nay mưa đổ ầm ầm,\
+Thì tôi chỉ biết âm thầm nhớ Em.\
+Ngày nào cũng được bên Em,\
+Người Sài Gòn cũng đã quen ngập đường.\
 
 #### Quan tâm
-Cớ sao còn thức giờ này?
-Liệu em còn vướng chi đây nỗi lòng?
-Điều chi còn nghĩ chưa thông?
-Buồn chi hãy cứ giãi dòng với anh.
+
+Cớ sao còn thức giờ này?\
+Liệu em còn vướng chi đây nỗi lòng?\
+Điều chi còn nghĩ chưa thông?\
+Buồn chi hãy cứ giãi dòng với anh.\
 
 #### Trễ làm 1
 Trong đây còn giấc mơ màng,
