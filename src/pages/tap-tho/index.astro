@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import {getCollection} from 'astro:content';import {collections} from '../../site.config';const poems=await getCollection('poems');const base=import.meta.env.BASE_URL;
+---
+<Base title="Tập thơ — Một vài câu thơ"><section class="wrap page-intro"><span class="eyebrow">Giá sách</span><h1>Tập thơ</h1><p>Mỗi tập là một miền nhỏ, xếp theo ý và sắc thái của những bài thơ.</p></section><section class="wrap chapter"><div class="book-grid">{collections.map(c=><a class="book" href={`${base}tap-tho/${c.id}/`} style={`--cover:${c.color}`}><div class="book-cover"><span>MỘT VÀI CÂU THƠ</span><strong>{c.title}</strong><span>HUỲNH TRỌNG NHẬT</span></div><h3>{c.title}</h3><p>{poems.filter(p=>p.data.collection===c.id).length} bài · {c.description}</p></a>)}</div></section></Base>
