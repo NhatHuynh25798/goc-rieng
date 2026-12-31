@@ -4,13 +4,13 @@ proseSlug: tan-man-sai-gon
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
-excerpt: "Bài này đã được tách riêng thành [Đăng ký thành viên](../dang-ky-thanh-vien/)."
-sourceHash: e3640b43c5847f54fad5fd20083b3d025b27fc1a4bc944a984c79f3e27aa593c
+excerpt: "Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/)."
+sourceHash: 017f3a19365962d34462fd76cb9017189ce3182ebfd96e247d3d1d48e845876c
 ---
 
 #### 1
 
-Bài này đã được tách riêng thành [Đăng ký thành viên](../dang-ky-thanh-vien/).
+Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/).
 
 #### 2
 
@@ -24,11 +24,11 @@ Nhân tiện...
 
 #### 3
 
-Bài này đã được tách riêng thành [Hóa đơn tiền nước](../hoa-don-tien-nuoc/).
+Bài này đã được tách riêng thành [Quên](../quen/).
 
 #### 4
 
-Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
+Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 
 #### 5
 
@@ -42,7 +42,7 @@ Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở n
 
 #### 6
 
-Bài này đã được tách riêng thành [Vẫy nhầm lúc tan tầm](../vay-nham-luc-tan-tam/).
+Bài này đã được tách riêng thành [Tan tầm](../tan-tam/).
 
 #### 7
 
@@ -80,7 +80,7 @@ Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - 
 
 #### 9
 
-Bài này đã được tách riêng thành [Một mối tình không tên ở Sài Gòn](../mot-moi-tinh-khong-ten-o-sai-gon/).
+Bài này đã được tách riêng thành [Một mối tình không tên](../mot-moi-tinh-khong-ten/).
 
 #### 10
 
@@ -92,7 +92,7 @@ Bài này đã được tách riêng thành [Trú mưa mùa Trung thu](../tru-mu
 
 #### 12
 
-Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
+Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 
 #### Kết
 
