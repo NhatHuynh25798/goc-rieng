@@ -62,7 +62,7 @@ for (const [index, entry] of entries.entries()) {
       throw new Error(`Từ chối ghi đè chỉnh sửa thủ công: ${file}`);
     }
   }
-  const excerpt = entry.body.split('\n').find((line) => line.trim())?.trim() || '';
+  const excerpt = entry.body.split('\n').find((line) => line.trim() && !/^#{1,6}\s/.test(line.trim()))?.trim() || '';
   const content = `---\ntitle: ${JSON.stringify(entry.title)}\nproseSlug: ${slug}\nauthor: Huỳnh Trọng Nhật\ncollection: van-xuoi\norder: ${index + 1}\nexcerpt: ${JSON.stringify(excerpt.slice(0, 180))}\nsourceHash: ${digest}\n---\n\n${entry.body}\n`;
   fs.writeFileSync(file, content);
 }
