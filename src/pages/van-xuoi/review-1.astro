@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+const article=(await getEntry('prose',"review-1"))!;
+const all=(await getCollection('prose')).sort((a,b)=>a.data.order-b.data.order);
+const idx=all.findIndex(p=>p.id==="review-1"),prev=all[idx-1],next=all[idx+1],base=import.meta.env.BASE_URL;
+const {Content}=await render(article);
+---
+<Base title={`${article.data.title} — Văn xuôi`} description={article.data.excerpt}>
+<Fragment slot="head"><meta property="og:title" content={article.data.title}/><meta property="og:description" content={article.data.excerpt}/><meta property="og:type" content="article"/><script type="application/ld+json" is:inline set:html={JSON.stringify({'@context':'https://schema.org','@type':'Article','headline':article.data.title,'author':{'@type':'Person','name':article.data.author},'inLanguage':'vi','articleBody':article.body})}/></Fragment>
+<article class="poem-page prose-page"><div class="breadcrumb"><a href={base}>Trang chủ</a>　/　<a href={`${base}van-xuoi/`}>Văn xuôi</a></div><span class="poem-kicker">Văn xuôi</span><h1>{article.data.title}</h1><div class="poem-tools"><button id="copy-prose">Sao chép</button><button id="share-prose">Chia sẻ</button><button id="smaller">A−</button><button id="larger">A+</button><button id="focus">Tập trung</button></div><div class="prose-content" id="prose-text"><Content/></div><div class="signature">Huỳnh Trọng Nhật</div>
+<nav class="neighbors">{prev?<a href={`${base}van-xuoi/${prev.data.proseSlug}/`}>← {prev.data.title}</a>:<span/>}{next&&<a href={`${base}van-xuoi/${next.data.proseSlug}/`}>{next.data.title} →</a>}</nav></article>
+<script is:inline define:vars={{title:article.data.title,author:article.data.author}}>
+const body=document.querySelector('#prose-text');document.querySelector('#copy-prose').onclick=async()=>{await navigator.clipboard.writeText(title+'\n\n'+body.innerText+'\n\n— '+author+'\n'+location.href);document.querySelector('#copy-prose').textContent='Đã chép'};document.querySelector('#share-prose').onclick=()=>navigator.share?navigator.share({title,url:location.href}):navigator.clipboard.writeText(location.href);const savedSize=localStorage.getItem('poetry-font-size');if(savedSize)body.style.fontSize=savedSize+'px';const resize=delta=>{const n=Math.max(14,Math.min(30,parseFloat(getComputedStyle(body).fontSize)+delta));body.style.fontSize=n+'px';localStorage.setItem('poetry-font-size',n)};document.querySelector('#larger').onclick=()=>resize(1);document.querySelector('#smaller').onclick=()=>resize(-1);document.querySelector('#focus').onclick=()=>document.body.classList.toggle('reading-focus');document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('reading-focus')});
+</script></Base>

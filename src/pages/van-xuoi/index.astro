@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import {getCollection} from 'astro:content';
+const articles=(await getCollection('prose')).sort((a,b)=>a.data.order-b.data.order);const base=import.meta.env.BASE_URL;
+---
+<Base title="Văn xuôi — Một vài câu thơ"><section class="wrap page-intro"><span class="eyebrow">Tản mạn và ghi chép</span><h1>Văn xuôi</h1><p>{articles.length} bài viết từ tuyển tập của Huỳnh Trọng Nhật.</p></section><section class="wrap chapter"><div class="poem-list">{articles.map(p=><a class="poem-row" href={`${base}van-xuoi/${p.data.proseSlug}/`}><div><h3>{p.data.title}</h3><small>Huỳnh Trọng Nhật</small></div><span>↗</span><p class="excerpt">{p.data.excerpt}</p></a>)}</div></section></Base>
