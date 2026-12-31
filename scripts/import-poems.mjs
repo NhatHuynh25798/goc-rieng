@@ -51,7 +51,7 @@ const collectionFor = (title, boatCollection) => boatCollection
   : /^(Rảnh|Tết)/i.test(title) ? 'mot-chut-thong-dong' : 'chuyen-doi-chuyen-minh';
 const genreFor = (body) => {
   const counts = body.split('\n').map((line) => line.trim()).filter(Boolean)
-    .map((line) => line.replace(/^[-–—]\s*/, '').trim().split(/\s+/).filter((word) => /[\p{L}\p{N}]/u.test(word)).length);
+    .map((line) => line.replace(/^[-–—]\s*/, '').replace(/<br\s*\/?>/gi, '').trim().split(/\s+/).filter((word) => /[\p{L}\p{N}]/u.test(word)).length);
   if (counts.length === 4 && counts.every((count) => count === 7)) return 'Thất ngôn tứ tuyệt';
   if (counts.length >= 4 && counts.length % 2 === 0 && counts.every((count, index) => count === (index % 2 === 0 ? 6 : 8))) return 'Lục bát';
   return 'Thơ tự do';
