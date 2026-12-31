@@ -500,48 +500,51 @@ Sao có người đang tỉnh đang say?
 
 
 ### Tôi muốn
-Tôi muốn em trở lại Sài thành,
-Để tôi được gặp em thật nhanh,
-Cho phố xá đượm màu tươi mới,
+Tôi muốn em trở lại Sài thành,<br />
+Để tôi được gặp em thật nhanh,<br />
+Cho phố xá đượm màu tươi mới,<br />
 Nắng vàng thêm, hoa lá biếc xanh.
-Tôi muốn em đừng giữ bên tai,
-Những lời ai hứa hẹn dông dài,
-Chuyện trầu cau tin tôi là đủ,
+
+Tôi muốn em đừng giữ bên tai,<br />
+Những lời ai hứa hẹn dông dài,<br />
+Chuyện trầu cau tin tôi là đủ,<br />
 Kiệu vàng tôi xin gửi sớm mai.
-Tôi muốn cùng em trước đất trời,
-Cỏ cây, muôn thú lẫn biển khơi,
-Dưới ánh trăng già vành vạnh sáng,
+
+Tôi muốn cùng em trước đất trời,<br />
+Cỏ cây, muôn thú lẫn biển khơi,<br />
+Dưới ánh trăng già vành vạnh sáng,<br />
 Son sắt đinh ninh nguyện một lời.
-Tôi muốn em về sống cùng tôi,
-Tới khi da dẻ trổ đồi mồi,
-Đến lúc răng long đầu bạc trắng, 
+
+Tôi muốn em về sống cùng tôi,<br />
+Tới khi da dẻ trổ đồi mồi,<br />
+Đến lúc răng long đầu bạc trắng,<br />
 Ngàn năm hương lửa vẫn chưa thôi.
 
 #### Bạn cùng trường
 
-Tôi có cô bạn cùng trường,\
-Nhỏ hơn nên cứ bình thường gọi Em.\
-Hễ đi đâu đó cùng Em,\
-Trời đều mưa xuống nên xem khác thường,\
-Tôi xuất thân chỗ ruộng nương,\
-Còn Em quê chốn miệt vườn miền Tây,\
-Ruộng nương - sông nước miền Tây,\
-Hợp nhau lắm mới mưa vầy cũng nên.\
-Mấy hôm nắng gắt, nắng bền,\
-Tôi mong Em ở cạnh bên lúc này,\
-Để trời vần vũ gió mây,\
-Để cho mưa mãi, để cây vươn mầm.\
-Hôm nay mưa đổ ầm ầm,\
-Thì tôi chỉ biết âm thầm nhớ Em.\
-Ngày nào cũng được bên Em,\
-Người Sài Gòn cũng đã quen ngập đường.\
+Tôi có cô bạn cùng trường,<br />
+Nhỏ hơn nên cứ bình thường gọi Em.<br />
+Hễ đi đâu đó cùng Em,<br />
+Trời đều mưa xuống nên xem khác thường,<br />
+Tôi xuất thân chỗ ruộng nương,<br />
+Còn Em quê chốn miệt vườn miền Tây,<br />
+Ruộng nương - sông nước miền Tây,<br />
+Hợp nhau lắm mới mưa vầy cũng nên.<br />
+Mấy hôm nắng gắt, nắng bền,<br />
+Tôi mong Em ở cạnh bên lúc này,<br />
+Để trời vần vũ gió mây,<br />
+Để cho mưa mãi, để cây vươn mầm.<br />
+Hôm nay mưa đổ ầm ầm,<br />
+Thì tôi chỉ biết âm thầm nhớ Em.<br />
+Ngày nào cũng được bên Em,<br />
+Người Sài Gòn cũng đã quen ngập đường.<br />
 
 #### Quan tâm
 
-Cớ sao còn thức giờ này?\
-Liệu em còn vướng chi đây nỗi lòng?\
-Điều chi còn nghĩ chưa thông?\
-Buồn chi hãy cứ giãi dòng với anh.\
+Cớ sao còn thức giờ này?<br />
+Liệu em còn vướng chi đây nỗi lòng?<br />
+Điều chi còn nghĩ chưa thông?<br />
+Buồn chi hãy cứ giãi dòng với anh.<br />
 
 #### Trễ làm 1
 Trong đây còn giấc mơ màng,
@@ -607,6 +610,12 @@ Vẫn còn rất rất nhiều câu chuyện tuyệt vời khác… nhưng tạm
 Mỗi câu chuyện trên kênh phản ánh một cuộc đời khác nhau, bài học kinh nghiệm, tình huống và hoàn cảnh khác nhau, song cốt yếu đều có thể lấy để suy xét, noi gương; đều khuyên người ta "bỏ giả, lấy thật", đều ít nhiều thể hiện thái độ yêu chính nghĩa, ghét phi nghĩa, đề cao điều thiện, tránh xa cái ác, thượng tôn pháp luật, trân trọng tâm linh. Nhìn chung hướng đến những gì tốt đẹp hơn, hoàn thiện hơn trong đời sống tinh thần. Nên rất đáng để nghe và để ngẫm vậy.
 Chẳng ngoa đâu khi ngu tôi nói kênh này đã vượt qua định nghĩa của một kênh kể chuyện tâm linh thông thường.
 
+> **Kênh được giới thiệu**
+>
+> **MYSU – Thy Thanh Phạm** kể những câu chuyện tâm linh, nhân quả và tình người bằng giọng kể gần gũi.
+>
+> [Khám phá kênh trên YouTube ↗](https://www.youtube.com/@MYSUThyThanhPham)
+
 ### Review 2
 Dù tôi không phải là người có chuyên môn, nhiều lần cố gắng viết cũng chẳng nên văn, nhưng đây là bài thứ hai tôi không màng đến bản thân nông cạn, muốn dùng ngòi bút để giới thiệu một kênh YouTube. Xem như là gợi ý cho mọi người mở nghe giải trí khi rảnh rỗi, khi đang làm việc, hay khi chuẩn bị vào giấc đều được cả.
 Giọng của người kể chuyện tự nhiên và gần gũi, hào sảng và thoải mái, người viết cho là dễ chịu. Lại từ các dòng nội dung chắp vá mà biết cách sắp xếp tình tiết sao cho hấp dẫn; diễn tả phong cảnh, nhân vật sinh động và đầy đặn. Có lúc nhập vai, có lúc xúc động, có lúc chêm vài lời nhận định chân thành… dường như kể rất say mê, cũng dường như trở thành một người ta quen biết đã lâu, đang hàn huyên tâm sự, thuật lại cho ta nghe nhiều chuyện diễn ra với họ trong đời. Đó là kiểu người tâm lý và nhạy bén, tế nhị và đồng cảm, trân trọng từng câu chuyện được gửi gắm vậy.
@@ -619,6 +628,12 @@ Một là, truyện kinh dị xưa nay dễ quanh quẩn trong một vài lối 
 Hai là, nếu dành chút thời gian nghe thử, sẽ thấy bên trong thú vị chứa đầy, tùy theo từng người mà sẽ có ý kiến khác nhau: có người thấy nhân văn ý nghĩa, có người thấy nhảm nhí hoang đường, cũng có người thấy lạ lùng quái đản, hay cũng có người thấy sáng tạo độc đáo… Song dù tiếp nhận thế nào, vẫn khiến người ta tranh cãi và bàn luận mua vui. Sao có thể gọi là phí thời gian?
 Cuối cùng, mặc dù chỉ là nhiều mẩu chuyện vụn vặt của người khác, song tất cả đều chẳng khác gì một tấm gương phản chiếu những chân dung muôn vẻ ở nhân gian, lại còn ít nhiều lay động tâm hồn, khiến người ta tự hướng đến những điều tốt đẹp hơn, hoàn thiện hơn trong đời sống tinh thần. Liệu chẳng phải đáng để mà nghe thử?
 Chỉ là một kênh kể chuyện tâm linh giữa vô vàn các kênh kể chuyện tâm linh, tôi vẫn cho rằng trước sau khó tìm được kênh nào như vậy.
+
+> **Nghe tiếp trên kênh**
+>
+> Các tập 1000, 1371 và 1558 được nhắc trong bài được kể trên kênh **MYSU – Thy Thanh Phạm**.
+>
+> [Mở kênh MYSU trên YouTube ↗](https://www.youtube.com/@MYSUThyThanhPham)
 
 ### Tản mạn Sài Gòn
 
