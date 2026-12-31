@@ -3,7 +3,7 @@ title: "Lười đọc sách — Đồi gió hú"
 proseSlug: luoi-doc-sach-doi-gio-hu
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 4
+order: 10
 excerpt: "Cuốn sách trầm ngâm nhìn tôi một lúc lâu rồi sau đó hỏi tôi bằng một giọng nói thật là êm dịu nhưng chứa đầy nọc độc:"
 sourceHash: 19d0f0330582c31e314cddd1da33026d4dd9c7350f8b91c2138e36f10d7b4544
 ---

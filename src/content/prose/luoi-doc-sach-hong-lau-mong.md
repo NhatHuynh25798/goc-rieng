@@ -3,7 +3,7 @@ title: "Lười đọc sách — Hồng lâu mộng"
 proseSlug: luoi-doc-sach-hong-lau-mong
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 6
+order: 12
 excerpt: "Trong bộ óc không chứa quá nhiều toan tính, vài đoạn trích ngẫu nhiên mà tôi đọc thấy hay hay, cũng đủ làm tôi hào hứng rồi lại vung tiền mua sách. Đó là một điều hoàn toàn trái ng"
 sourceHash: 09e7e93db529e07e6fbf5008fca03d8e366a2f2431c096de842fdf9e035e9dd1
 ---

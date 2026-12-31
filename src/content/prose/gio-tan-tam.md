@@ -3,7 +3,7 @@ title: "Giờ tan tầm"
 proseSlug: gio-tan-tam
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 9
+order: 15
 excerpt: "Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm."
 sourceHash: 0f20957a9c9907e6ca80c4124fa55b282b6a36a68e4b9752790e3da782be9786
 ---

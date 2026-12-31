@@ -3,7 +3,7 @@ title: "Đứng lên tại đó"
 proseSlug: dung-len-tai-do
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 11
+order: 17
 excerpt: "Tôi sẽ xem sai sót hôm nay là kinh nghiệm quý báu cho những ngày sắp tới ở tương lai."
 sourceHash: 0ff2d7553a3d21608a14af61eefa3616cb7d68e6939d70843064822de54eea64
 ---

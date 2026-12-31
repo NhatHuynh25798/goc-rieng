@@ -4,37 +4,13 @@ proseSlug: tan-man-sai-gon
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
-excerpt: "Đưa mắt nhìn quanh và thở dài; bên ngoài kia Sài Gòn vẫn nhộn nhịp như tổ ong, bên trong này lòng vẫn đang chất đầy các ngổn ngang phiền muộn. Dòng người thì gấp rút, tâm can thì r"
-sourceHash: bdb41ff022d562b8c910382db0ee55df5fcdee01e1af00f9b4f66c942c7bf1d0
+excerpt: "Bài này đã được tách riêng thành [Đăng ký thành viên](../dang-ky-thanh-vien/)."
+sourceHash: e3640b43c5847f54fad5fd20083b3d025b27fc1a4bc944a984c79f3e27aa593c
 ---
 
 #### 1
 
-Đưa mắt nhìn quanh và thở dài; bên ngoài kia Sài Gòn vẫn nhộn nhịp như tổ ong, bên trong này lòng vẫn đang chất đầy các ngổn ngang phiền muộn. Dòng người thì gấp rút, tâm can thì rối cuồng. Nhiều cảm xúc đan xen nhau khiến tôi chới với và nghẹt thở, song lại không khiến tôi cảm thấy ghét bỏ gì.
-
-Vài điều trung khúc đâu dễ dàng đem kể cho người khác nghe, nhưng có lúc, những cảnh ngộ khó khăn lại biến thành những câu chuyện tốt lành khi tìm được nơi an ủi. Biết đâu khi tìm được tình yêu, tôi sẽ không còn ở tình trạng rối rắm như thế này nữa. Biết đâu đấy! Tuy nhiên, trước hết cần phải khởi động một mối lương duyên...
-
-- Anh gì ơi!
-
-- Hả?
-
-Giật mình khi nghe tiếng gọi, tôi nhận ra một cô gái đang nhìn mình với sự tò mò và khó hiểu. Vội vàng lấy lại điệu bộ, tôi bình tĩnh trả lời:
-
-- À, có gì không?
-
-- Dạ, anh ơi, cho em xin số điện thoại được không ạ?
-
-- Hả?
-
-Bị thình lình chen ngang, tôi chẳng thể nào nhớ nổi mình đã suy nghĩ đến đâu; như có một cơn lốc vừa thổi qua đây và cuốn hết đi phần tâm tư ban nãy. Song, cứ tạm thời lãng quên chuyện đó đi. Có lẽ bây giờ tôi nên phác thảo một kịch bản thuận lợi cho tương lai và đính kèm theo nó một chút hy vọng tốt lành.
-
-- À, được.
-
-Tôi đọc xong số điện thoại, cô nàng cười tủm tỉm, hai má cô ửng hồng, niềm vui hiện rõ lên trên khuôn mặt:
-
-- Cảm ơn anh đăng ký làm thành viên bên em. Lần sau mua hàng, anh chỉ cần đọc số điện thoại là được tích điểm nha.
-
-- Ừ!
+Bài này đã được tách riêng thành [Đăng ký thành viên](../dang-ky-thanh-vien/).
 
 #### 2
 
@@ -48,55 +24,11 @@ Nhân tiện...
 
 #### 3
 
-Sự đông đúc và náo nhiệt của Sài Gòn thi thoảng khiến tôi muốn ngừng thở. Song tôi vẫn yêu nàng. Mặc dù kẹt xe mỗi ngày là một việc hết sức phiền hà.
-
-Có điều, một chàng trai người miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc, có nghĩa là những lần ùn tắc giao thông chưa bao giờ khiến chàng cảm thấy nản chí, chán chường. Ngược lại, sự xinh đẹp của thành phố thường được chàng xem như là một niềm động viên an ủi, nuôi dưỡng ý chí vươn lên... Viết là vậy chứ tôi chả thích thú gì.
-
-Mãi mới về đến được phòng, tôi gặp chú chủ trọ đầu tiên, chú bắt đầu bằng một lời thăm hỏi hết sức nồng nàn:
-
- - Nhực! Con giỏi lắm, giờ mới đi làm về hả con?
-
- - Dạ. Nay con làm về trễ.
-
-Sự tử tế của chú làm cho tôi thấy phấn khởi lên nhiều. Chỉ cần biết xung quanh mình vẫn còn nhiều người lo lắng, quan tâm và giúp đỡ, cũng đủ để đánh tan đi cái cảm giác mệt mỏi của ngày dài, đó chính là truyền thống tốt đẹp của người Việt, là cái tình nghĩa của hàng xóm láng giềng, do đó, có lẽ luôn luôn phải nhắc bản thân học cách trân trọng, biết ơn...
-
-Chú cũng nói thêm:
-
- - Sáng đi làm có vội lắm không con, sao mà con không khoá nước? Chú phải khoá lại ngoài này. Nước chảy nhiều lắm đó con.
-
- - Dạ, tại sáng con mở vòi nhưng hết nước, chắc con quên khoá lại...
-
-Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường.
+Bài này đã được tách riêng thành [Hóa đơn tiền nước](../hoa-don-tien-nuoc/).
 
 #### 4
 
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
-
-Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
-
-Đó là một quán phở nhỏ được dựng lên tạm bợ từ một chiếc xe đẩy thô sơ, nhưng trông vẫn thừa sức để che chắn thực khách khỏi mưa khỏi gió. Bây giờ quán vẫn chưa đông. Người đứng bán là một phụ nữ trung niên nom đã bước qua tuổi ngũ tuần, dáng hình đầy đặn, gò má hồng hào, chân tóc đã ngả màu. Tôi lại gần quầy gọi:
-
-- Cô cho con một tô phở bò.
-
-- Mày ăn ở đây hay mang về.
-
-- Dạ, ăn ở đây.
-
-- Ừm, lại đó ngồi đi.
-
-- À, cô ơi, nhớ đừng bỏ hành - Cô thoáng nhìn tôi rồi gật gật đầu.
-
-Lát sau cô bưng tô phở lại bàn tôi ngồi rồi nói:
-
-- Mày nhìn coi tô phở có nhạt nhẽo chưa? Lớn rồi ăn hành đi chớ.
-
-Đúng thật là như vậy, nước dùng trong, sợi phở trắng, thịt và chả đều có màu tái nhợt.
-
-- Dạ đó giờ con không có ăn hành.
-
-- Mày ăn giống như trẻ nhỏ.
-
-Tôi cười, cô tự nhiên cũng bật cười, đó là một nụ cười thoải mái, không hiểu vì sao nhưng tôi cảm thấy hài lòng. Mưa bên ngoài đã tạnh, không khí càng về đêm càng thêm êm ả, và xung quanh chiếc xe đẩy bỗng trở nên ấm áp khác thường. Tôi hóm hỉnh hỏi cô giá phở có trẻ nhỏ không, cô ngưng cười trả lời không.
+Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
 
 #### 5
 
@@ -110,17 +42,7 @@ Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở n
 
 #### 6
 
-Đèn đỏ làm chững lại một đoàn xe chen chúc nối đuôi nhau.
-
-Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau.
-
-Nhưng nếu lòng đang thanh thản thì sự vật cũng rất đỗi an nhàn: ví dụ như đông đúc và ồn ào sẽ trở thành nhộn nhịp và sôi động; chen chúc và ngột ngạt sẽ trở thành hối hả và gần gũi; đám đông sẽ trở thành cộng đồng; tiếng người ta mắng chửi nhau sẽ được xem như minh chứng cho sự tràn đầy sức sống; và những vỉa hè sẽ đóng vai các trạm dừng chân sau nhiều giờ làm việc đến mệt nhoài. Cũng tuyệt vậy!
-
-Nhìn sang trái thấy toàn người lạ. Nhìn sau lưng thấy hai người đẹp. Nhìn sang phải, thấy một quán bi-a... Cách một khoảng sân dài, bên trong quán có chàng thanh niên đang vẫy vẫy tay chào. Chưa kịp hiểu tại sao, song tôi đã bất giác vẫy tay chào lại. Nghe đằng sau hai cô gái cười khúc khích, tôi quay lại cười với hai cô rồi nhìn về phía chàng thanh niên kia lần nữa.
-
-Lúc này đèn vừa chuyển sang xanh, tôi lái xe chậm rãi rồi rẽ phải; hai cô nàng thì đi thẳng, thoáng chốc đã không còn thấy. Tôi trong lòng thầm nghĩ:
-
-“Quê thế nhỉ! May mà mình đeo khẩu trang, chắc là hai khứa kia không thấy mặt mình. Cha nội hồi nãy đang lau kính chứ có phải vẫy tay đâu!”
+Bài này đã được tách riêng thành [Vẫy nhầm lúc tan tầm](../vay-nham-luc-tan-tam/).
 
 #### 7
 
@@ -158,41 +80,7 @@ Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - 
 
 #### 9
 
-Tôi đối với Diên Bình là tình yêu quê hương. Yêu nhiều lắm, nhiều như tình yêu của một người con Thổ Thần dành cho nơi mình được sinh ra. Mỗi lần về nhà giống như tôi sẽ mạnh hơn gấp bội, những thiếu sót và lo âu không còn được xem là trở ngại cho con đường tiến thủ.
-
-Còn đối với Sài Gòn là một câu chuyện đơn giản hơn nhiều...
-
-Có cơn gió heo may vừa thốc qua làn tóc đen dài làm nó tung bay; người con gái quay sang tôi với ánh nhìn nghiêm nghị đầy mê hoặc. Đôi mắt nàng bừng sáng sau lớp kính dưới ánh nắng chiều. Trong khoảnh khắc, tôi nghĩ mình đã nhầm lẫn nàng với hiện thân của những điều mầu nhiệm và diễm lệ. Quyến rũ và lộng lẫy đến mức tôi muốn mình không bao giờ được phép quên đi giây phút lẫn cảnh tượng này.
-
-- Anh biết không, em thích Sài Gòn.
-
-Giọng nàng xuyên thủng lớp ảo mộng mơ màng để lọt vào tai tôi, và lời nàng nói làm tôi cảm thấy ngạc nhiên.
-
-- Có chuyện gì vậy?
-
-Nàng lắc đầu, miệng cười mỉm chi:
-
-- Không, em chỉ nói là em thích Sài Gòn.
-
-Tôi hạ giọng gần như thì thầm:
-
-- Tại sao?
-
-- Em không biết, thích thì thích thế thôi… - Nàng ngừng một nhịp giữa chừng rồi tiếp - Vì có một người cũng đang ở Sài Gòn.
-
-Rồi nàng cùng lúc quay nhanh về hướng vùng trời sắc đỏ tía trộn lẫn vào nhau, dường như tránh để không chạm phải ánh mắt, còn tôi chỉ kịp nhìn thấy hoàng hôn đã làm cho đôi má ửng hồng.
-
-Cử chỉ của nàng xuyên thẳng tim tôi hơn bất cứ lời nào nàng nói, một dòng cảm xúc dữ dội bắt đầu luân chuyển bên trong cơ thể, nhưng không phải là mối âu lo về danh tính của ai kia, mà đó là một niềm vui mừng đắc thắng. Chẳng cần phân tích hay mất thời gian tìm ra ẩn ý cho chuyện trăng tỏ sao mờ, tôi trả lời ngay:
-
-- Anh cũng thích Sài Gòn nhiều lắm.
-
-Mặt trời dần dần chìm khuất, màu trắng ngả vàng của đám cỏ lau mọc san sát nhau lúc này đã chuyển thành màu xám đen hiu hắt, và mái tóc nàng đã thôi không còn phất phơ trước gió.
-
-Sài Gòn vốn là vùng đất mà người ta đổ xô nhau đi tìm cơ hội, đối với tôi ban đầu không mang nhiều ý nghĩa. Song càng nhận ra nó được vây quanh bởi những khía cạnh phức tạp đến lạ kỳ, tôi càng cảm mến nó vô cùng.
-
-Tôi có một mối tình ở Sài Gòn, trước đây thôi, bây giờ tuy vẫn còn rất nồng nàn nhưng tên người từ lâu đã trở nên xa lạ. Tôi gọi đó là Một Mối Tình Không Tên. Một Mối Tình Không Tên ở Sài Gòn thì sẽ dành cho Sài Gòn.
-
-Vậy nên, tôi đối với Diên Bình là tình yêu quê hương, còn đối với Sài Gòn, đó là một kiểu tình cảm thương nhớ lạ kỳ, mơ hồ nhưng mãnh liệt, vừa giống mà cũng vừa không giống tình yêu đôi lứa.
+Bài này đã được tách riêng thành [Một mối tình không tên ở Sài Gòn](../mot-moi-tinh-khong-ten-o-sai-gon/).
 
 #### 10
 
@@ -200,51 +88,11 @@ Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
 
 #### 11
 
-Mùa thu đến với Sài Gòn sớm hơn bất cứ nơi nào khác bởi vì rất nhiều hàng bánh nhộn nhịp và sôi động đã xuất hiện từ hơn một tháng trước rồi. Vô vàn các gian hàng dài sặc sỡ, ngập tràn tính truyền thống, trang trí lộng lẫy và có mái che phong cách, không khí lễ hội cũng do đó mà phấn khởi bao trùm lên toàn thành phố, men dọc theo đại lộ Phạm Văn Đồng lộng gió, len lỏi vào trong khắp muôn ngàn con hẻm nhỏ, dạo bước xung quanh những tòa cao ốc chọc trời.
-
-Dần đến Tết Trung Thu, thành phố dần chia thành hai phe rõ rệt. Một bên là đậu xanh và một bên là thập cẩm. Những người thích ăn cả vẫn còn lừng khừng ở giữa trong lúc một hội khác đang bắt đầu truyền giáo cái triết lý mang tên bánh dẻo. Nhưng giữa tình trạng chia rẽ đó, sự hiện diện của trứng muối chính là lối đi chung của người Sài Gòn hiện tại.
-
-Chiều nay, tôi chạy xe trên con đường quen thuộc khi phía chân trời đang bắt đầu ngã tối. Nhìn quanh, các quầy bánh trung thu trở nên đông đúc. Ghé vào một quầy ít người hơn, bên trong có một người đàn ông mặc áo sáng màu tiến lại hỏi tôi:
-
-- Mua bánh hả em?
-
-- Dạ không, em trú mưa thôi.
-
-- Ờ.
-
-- Cảm ơn anh.
-
-Tôi trả lời với một nụ cười thật tươi và ánh mắt chứa đầy sự biết ơn.
+Bài này đã được tách riêng thành [Trú mưa mùa Trung thu](../tru-mua-mua-trung-thu/).
 
 #### 12
 
-Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
-
-Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
-
-Đó là một quán phở nhỏ được dựng lên tạm bợ từ một chiếc xe đẩy thô sơ, nhưng trông vẫn thừa sức để che chắn thực khách khỏi mưa khỏi gió. Bây giờ quán vẫn chưa đông. Người đứng bán là một phụ nữ trung niên nom đã bước qua tuổi ngũ tuần, dáng hình đầy đặn, gò má hồng hào, chân tóc đã ngả màu. Tôi lại gần quầy gọi:
-
-- Cô cho con một tô phở bò.
-
-- Mày ăn ở đây hay mang về.
-
-- Dạ, ăn ở đây.
-
-- Ừm, lại đó ngồi đi.
-
-- À, cô ơi, nhớ đừng bỏ hành - Cô thoáng nhìn tôi rồi gật gật đầu.
-
-Lát sau cô bưng tô phở lại bàn tôi ngồi rồi nói:
-
-- Mày nhìn coi tô phở có nhạt nhẽo chưa? Lớn rồi ăn hành đi chớ.
-
-Đúng thật là như vậy, nước dùng trong, sợi phở trắng, thịt và chả đều có màu tái nhợt.
-
-- Dạ đó giờ con không có ăn hành.
-
-- Mày ăn giống như trẻ nhỏ.
-
-Tôi cười, cô tự nhiên cũng bật cười, đó là một nụ cười thoải mái, không hiểu vì sao nhưng tôi cảm thấy hài lòng. Mưa bên ngoài đã tạnh, không khí càng về đêm càng thêm êm ả, và xung quanh chiếc xe đẩy bỗng trở nên ấm áp khác thường. Tôi hóm hỉnh hỏi cô giá phở có trẻ nhỏ không, cô ngưng cười trả lời không.
+Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
 
 #### Kết
 

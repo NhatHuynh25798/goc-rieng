@@ -3,7 +3,7 @@ title: "Một chuyến vui chơi"
 proseSlug: mot-chuyen-vui-choi
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 10
+order: 16
 excerpt: "Đêm xuống làm thành phố trở nên tĩnh lặng, và sự mệt mỏi đã phết lên khung trời một nét mơ hồ. Giữa lung linh ánh sáng quây quanh như một giấc chiêm bao, tôi thả hồn bay về nơi làn"
 sourceHash: 1ca055704bd0301143d32c9a459f0614d2c833e4fbba32d71bd3587864b04b14
 ---

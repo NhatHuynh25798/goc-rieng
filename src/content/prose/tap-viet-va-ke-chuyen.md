@@ -3,7 +3,7 @@ title: "Tập viết và kể chuyện"
 proseSlug: tap-viet-va-ke-chuyen
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 7
+order: 13
 excerpt: "Tôi xem việc viết những thứ ngớ ngẩn và nhạt nhẽo trên trang cá nhân của mình như một cách để tập tành viết lách. Tôi muốn ghi lại những câu chuyện mình gặp phải hàng ngày và nếu t"
 sourceHash: 6fa97e2a4212dcfa410a075ae58846716d25833656f81292c7ca195127bd6ea3
 ---

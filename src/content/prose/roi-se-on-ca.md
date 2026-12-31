@@ -3,7 +3,7 @@ title: "Rồi sẽ ổn cả"
 proseSlug: roi-se-on-ca
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 8
+order: 14
 excerpt: "Trên chiếc xe trung chuyển ra bến xe miền Đông mới, có hai người đàn ông tuổi trung niên không quen biết đang nói chuyện rôm rả với nhau, kỳ lạ thay, câu chuyện của họ lại khiến mì"
 sourceHash: 3ba84b0337038ffb9b42b827f4a64d279c5e32c7fb71bdcea7235c8aea8d05e4
 ---

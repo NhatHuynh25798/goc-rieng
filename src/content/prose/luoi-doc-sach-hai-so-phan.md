@@ -3,7 +3,7 @@ title: "Lười đọc sách — Hai số phận"
 proseSlug: luoi-doc-sach-hai-so-phan
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 5
+order: 11
 excerpt: "– Bạn thân mến của tôi ơi, không cần giải thích, tôi không nghe một lời nào đâu."
 sourceHash: 8e416be9acc7533378172bef800f1879038582fa8725c269765a73f5efbc06c1
 ---
