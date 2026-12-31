@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 1
 excerpt: "[Dù chẳng được ai làm chứng hay ghi chép lại, chuyện kỳ lạ chung quanh vẫn diễn ra không ít. Chỉ được truyền tai qua lời kể của người đời, có khi lại chạm thấu tâm can]"
-sourceHash: 2efcfc56cef699a4b6772970a4575ef5954db334c889e620720e257880f3714d
+sourceHash: e16eb0c336cc0301809129b3b8a0cd3e2e31e75799961b50eff1a4abc58e11ec
 ---
 
 [Dù chẳng được ai làm chứng hay ghi chép lại, chuyện kỳ lạ chung quanh vẫn diễn ra không ít. Chỉ được truyền tai qua lời kể của người đời, có khi lại chạm thấu tâm can]
@@ -29,3 +29,9 @@ Vẫn còn rất rất nhiều câu chuyện tuyệt vời khác… nhưng tạm
 Mỗi câu chuyện trên kênh phản ánh một cuộc đời khác nhau, bài học kinh nghiệm, tình huống và hoàn cảnh khác nhau, song cốt yếu đều có thể lấy để suy xét, noi gương; đều khuyên người ta "bỏ giả, lấy thật", đều ít nhiều thể hiện thái độ yêu chính nghĩa, ghét phi nghĩa, đề cao điều thiện, tránh xa cái ác, thượng tôn pháp luật, trân trọng tâm linh. Nhìn chung hướng đến những gì tốt đẹp hơn, hoàn thiện hơn trong đời sống tinh thần. Nên rất đáng để nghe và để ngẫm vậy.
 
 Chẳng ngoa đâu khi ngu tôi nói kênh này đã vượt qua định nghĩa của một kênh kể chuyện tâm linh thông thường.
+
+> **Kênh được giới thiệu**
+>
+> **MYSU – Thy Thanh Phạm** kể những câu chuyện tâm linh, nhân quả và tình người bằng giọng kể gần gũi.
+>
+> [Khám phá kênh trên YouTube ↗](https://www.youtube.com/@MYSUThyThanhPham)

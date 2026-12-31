@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 2
 excerpt: "Dù tôi không phải là người có chuyên môn, nhiều lần cố gắng viết cũng chẳng nên văn, nhưng đây là bài thứ hai tôi không màng đến bản thân nông cạn, muốn dùng ngòi bút để giới thiệu"
-sourceHash: aed895c1d1f0a28642387d91568c654f497c39ff458bc6995d7491bff88e0342
+sourceHash: 3bdd75eefd73ebc4d39ddcd87943efb0011e19f159df3b45b9d1071232dd3412
 ---
 
 Dù tôi không phải là người có chuyên môn, nhiều lần cố gắng viết cũng chẳng nên văn, nhưng đây là bài thứ hai tôi không màng đến bản thân nông cạn, muốn dùng ngòi bút để giới thiệu một kênh YouTube. Xem như là gợi ý cho mọi người mở nghe giải trí khi rảnh rỗi, khi đang làm việc, hay khi chuẩn bị vào giấc đều được cả.
@@ -29,3 +29,9 @@ Hai là, nếu dành chút thời gian nghe thử, sẽ thấy bên trong thú v
 Cuối cùng, mặc dù chỉ là nhiều mẩu chuyện vụn vặt của người khác, song tất cả đều chẳng khác gì một tấm gương phản chiếu những chân dung muôn vẻ ở nhân gian, lại còn ít nhiều lay động tâm hồn, khiến người ta tự hướng đến những điều tốt đẹp hơn, hoàn thiện hơn trong đời sống tinh thần. Liệu chẳng phải đáng để mà nghe thử?
 
 Chỉ là một kênh kể chuyện tâm linh giữa vô vàn các kênh kể chuyện tâm linh, tôi vẫn cho rằng trước sau khó tìm được kênh nào như vậy.
+
+> **Nghe tiếp trên kênh**
+>
+> Các tập 1000, 1371 và 1558 được nhắc trong bài được kể trên kênh **MYSU – Thy Thanh Phạm**.
+>
+> [Mở kênh MYSU trên YouTube ↗](https://www.youtube.com/@MYSUThyThanhPham)
