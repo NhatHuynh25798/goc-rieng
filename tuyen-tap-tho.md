@@ -638,7 +638,7 @@ Chỉ là một kênh kể chuyện tâm linh giữa vô vàn các kênh kể ch
 ### Tản mạn Sài Gòn
 
 #### 1
-Bài này đã được tách riêng thành [Đăng ký thành viên](../dang-ky-thanh-vien/).
+Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/).
 #### 2
 Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi, vì tôi xem Sài Gòn như vợ của mình, mà vợ của tôi thì luôn đẹp. Tôi và Sài Gòn, chúng tôi đang trong một cuộc hôn nhân.
 Sài Gòn chính là người vợ trong tản mạn Yêu Người Ngóng Núi của nhà văn Nguyễn Ngọc Tư, còn tôi giống với người chồng, khác cái là tôi thì rất yêu Sài Gòn còn anh ta không hẳn. Từ thứ Hai cho đến khi thứ Sáu, người vợ tảo tần, luôn lo toan từng chút một, hết lòng phục vụ chồng con để rồi thỉnh thoảng lại bị chính người chồng đó chê bai mình già xấu và chán ngắt. Đến mỗi cuối tuần, người chồng đó (là tôi) lại nảy sinh tơ tưởng đến những cô gái khác: "Sài Gòn bây giờ chán quá, chẳng có gì chơi, phải chi lúc này đang ở Đà Lạt hay Nha Trang thì hay biết mấy". Rồi sau đó tôi chạy trốn khỏi Sài Gòn để trăng hoa. Nhưng dẫu sao đó chỉ là mớ cảm xúc nhất thời, có ở đâu thì ở, đến hai ba hôm là lại nhớ và kiểu gì thì tôi cũng tìm cách để được trở về với Sài Gòn thôi. Vì tôi yêu Sài Gòn đến thế cơ mà, yêu nhiều lắm.
@@ -646,9 +646,9 @@ Nhân tiện...
 Đối với tôi Nha Trang giống như một cô gái đẹp hiền hòa, dịu dàng nhưng kín đáo và xa lạ, Nha Trang rất khó gần, bởi vậy tôi rất muốn được làm thân. Còn với Đà Lạt, tôi nghĩ Đà Lạt là một cô nữ sinh mới lớn, thông minh, tinh nghịch và hay mơ mộng với những câu chuyện tình yêu lãng mạn. Tôi cảm giác Đà Lạt "mới lớn" là có lý do, vì Đà Lạt chỉ mới có đèn đỏ chỉ vài năm về trước (đùa thôi).
 
 #### 3
-Bài này đã được tách riêng thành [Hóa đơn tiền nước](../hoa-don-tien-nuoc/).
+Bài này đã được tách riêng thành [Quên](../quen/).
 #### 4
-Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
+Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 #### 5
 Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, rồi cũng có lúc cười tươi như trẻ con, đôi khi thì giãi bày tâm sự.
 "Nhiều lần muốn bỏ hết tất cả rồi trở về nhà, về với không khí thanh tĩnh và êm dịu của đồng quê. Sài Gòn quá náo nhiệt và ồn ào với những đám đông hối hả trên hè phố, quá nhiều khói bụi, quá nóng nực và chật chội; còn tương lai thì lại rất mơ hồ, mà trên đời thì chẳng có gì bực bội và đáng lo hơn mấy chuyện mơ hồ...
@@ -656,7 +656,7 @@ Nhưng đến cuối cùng, vì đã lỡ đem lòng thương mến Sài Gòn v�
 Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở nên mát dịu, vào lúc đấy Sài Gòn hóa thành một nàng thiếu nữ xinh đẹp với dáng đi mềm mại và khéo léo như một con báo hoa mai kiêu hãnh, lộng lẫy, yêu kiều, chẳng ngượng ngùng hay câu nệ, và nhịp sống chính là nhịp đong đưa của hoa tai bao giờ cũng khiến con tim này say đắm.
 
 #### 6
-Bài này đã được tách riêng thành [Vẫy nhầm lúc tan tầm](../vay-nham-luc-tan-tam/).
+Bài này đã được tách riêng thành [Tan tầm](../tan-tam/).
 #### 7
 Chẳng biết làm sao mà hai tuần nay, tôi không phải bực tức vì đi làm về bị kẹt xe hay phải dừng đèn đỏ nhiều lần liên tục. Đôi khi, tôi còn thấy dễ chịu. Giống như xen giữa sự nhộn nhịp và vội vàng, tôi có ít giây để cảm thấy được nghỉ ngơi trong khi mọi người đều đang phải tạm chững lại vì đèn đỏ.
 Nắng chiều nhẹ nhàng chiếu nghiêng và hơi ấm đến từ dòng người đông đúc; cảm giác tựa như giữa những con người xa lạ ở đây bỗng chốc nảy sinh một mối thân tình sâu đậm – hơn cả mối tình của mấy kẻ yêu đương suốt ngày cứ khăng khít bên nhau. Tiếng xì xào, tiếng cười ồm ồm, tiếng còi xe, tiếng xe máy nổ… hàng tá những âm thanh vui vẻ và quen thuộc có lúc trầm, lúc bổng như âm nhạc. Rõ ràng là đôi khi bị kẹt xe cũng đâu phải chuyện tệ hại gì.
@@ -677,13 +677,13 @@ Trên đường về phiền muộn, cơn mưa này nghiễm nhiên trở thành
 Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - một chàng trai miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc - suốt ngần ấy năm trải qua bao nhiêu thử thách và gian khổ, cơ thể có lẽ đã đạt được nhiều hơn số tuổi thực tế mà tôi đang có.
 
 #### 9
-Bài này đã được tách riêng thành [Một mối tình không tên ở Sài Gòn](../mot-moi-tinh-khong-ten-o-sai-gon/).
+Bài này đã được tách riêng thành [Một mối tình không tên](../mot-moi-tinh-khong-ten/).
 #### 10
 Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
 #### 11
 Bài này đã được tách riêng thành [Trú mưa mùa Trung thu](../tru-mua-mua-trung-thu/).
 #### 12
-Bài này đã được tách riêng thành [Một tô phở ngày mưa](../mot-to-pho-ngay-mua/).
+Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 #### Kết
 Thi thoảng tôi không biết mình có thực sự yêu Sài Gòn hay không nữa, bởi vì vốn liếng của tình yêu dành cho Sài Gòn đến từ tình yêu kia, và giờ tình yêu kia phai đi, tình yêu dành cho Sài Gòn cũng bị lung lay. Nhưng chắc là tôi yêu Sài Gòn thật.
 
@@ -740,7 +740,7 @@ Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông 
 
 
 
-### Đăng ký thành viên
+### Ngổn ngang
 Đưa mắt nhìn quanh và thở dài; bên ngoài kia Sài Gòn vẫn nhộn nhịp như tổ ong, bên trong này lòng vẫn đang chất đầy các ngổn ngang phiền muộn. Dòng người thì gấp rút, tâm can thì rối cuồng. Nhiều cảm xúc đan xen nhau khiến tôi chới với và nghẹt thở, song lại không khiến tôi cảm thấy ghét bỏ gì.
 Vài điều trung khúc đâu dễ dàng đem kể cho người khác nghe, nhưng có lúc, những cảnh ngộ khó khăn lại biến thành những câu chuyện tốt lành khi tìm được nơi an ủi. Biết đâu khi tìm được tình yêu, tôi sẽ không còn ở tình trạng rối rắm như thế này nữa. Biết đâu đấy! Tuy nhiên, trước hết cần phải khởi động một mối lương duyên...
 - Anh gì ơi!
@@ -755,7 +755,7 @@ Tôi đọc xong số điện thoại, cô nàng cười tủm tỉm, hai má c�
 - Cảm ơn anh đăng ký làm thành viên bên em. Lần sau mua hàng, anh chỉ cần đọc số điện thoại là được tích điểm nha.
 - Ừ!
 
-### Hóa đơn tiền nước
+### Quên
 Sự đông đúc và náo nhiệt của Sài Gòn thi thoảng khiến tôi muốn ngừng thở. Song tôi vẫn yêu nàng. Mặc dù kẹt xe mỗi ngày là một việc hết sức phiền hà.
 Có điều, một chàng trai người miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc, có nghĩa là những lần ùn tắc giao thông chưa bao giờ khiến chàng cảm thấy nản chí, chán chường. Ngược lại, sự xinh đẹp của thành phố thường được chàng xem như là một niềm động viên an ủi, nuôi dưỡng ý chí vươn lên... Viết là vậy chứ tôi chả thích thú gì.
 Mãi mới về đến được phòng, tôi gặp chú chủ trọ đầu tiên, chú bắt đầu bằng một lời thăm hỏi hết sức nồng nàn:
@@ -767,7 +767,7 @@ Chú cũng nói thêm:
  - Dạ, tại sáng con mở vòi nhưng hết nước, chắc con quên khoá lại...
 Bỗng chốc thẫn thờ, giọng tôi nhỏ dần rồi im bặt, mắt tôi như nhìn trước một tháng ở tương lai, khi mà hóa đơn tiền nước lúc đó có lẽ sẽ đột ngột bất thường.
 
-### Một tô phở ngày mưa
+### Chuyện một chiều mưa
 Những cơn mưa chiều ở Sài Gòn thường bất chợt và thật là khó đoán, cả với các chuyên gia kinh nghiệm.
 Mưa không đủ nặng hạt để khiến người đi đường phải dừng xe lại mà mặc áo mưa, cũng không phải là xớt qua như diều hâu để rồi gió làm khô nhanh quần áo, mưa vừa đủ để khiến lòng người trở nên bực dọc. Những chiều mưa dừng đèn đỏ, nhìn sang thấy áo ướt vai, tự hỏi không biết kiếp phong trần khi nào mới kết thúc đây, nếu lúc này có xe bốn bánh đi thì đã khác rồi. Song để khỏi bận tâm, tôi gạt hết các suy nghĩ vu vơ, tấp xe vào một quán phở ven đường để giải quyết cho xong cơn đói, cũng là để chờ cho mưa tạnh nữa.
 Đó là một quán phở nhỏ được dựng lên tạm bợ từ một chiếc xe đẩy thô sơ, nhưng trông vẫn thừa sức để che chắn thực khách khỏi mưa khỏi gió. Bây giờ quán vẫn chưa đông. Người đứng bán là một phụ nữ trung niên nom đã bước qua tuổi ngũ tuần, dáng hình đầy đặn, gò má hồng hào, chân tóc đã ngả màu. Tôi lại gần quầy gọi:
@@ -783,7 +783,7 @@ Lát sau cô bưng tô phở lại bàn tôi ngồi rồi nói:
 - Mày ăn giống như trẻ nhỏ.
 Tôi cười, cô tự nhiên cũng bật cười, đó là một nụ cười thoải mái, không hiểu vì sao nhưng tôi cảm thấy hài lòng. Mưa bên ngoài đã tạnh, không khí càng về đêm càng thêm êm ả, và xung quanh chiếc xe đẩy bỗng trở nên ấm áp khác thường. Tôi hóm hỉnh hỏi cô giá phở có trẻ nhỏ không, cô ngưng cười trả lời không.
 
-### Vẫy nhầm lúc tan tầm
+### Tan tầm
 Đèn đỏ làm chững lại một đoàn xe chen chúc nối đuôi nhau.
 Không giống với dòng người ban sáng, lúc tan tầm người ta ung dung và đủng đỉnh hơn nhiều. Đối với tôi, tắc đường không phải lần nào cũng đáng ghét – nhất là khi nhìn vào gương chiếu hậu thấy hai bạn nữ xinh xắn phía sau.
 Nhưng nếu lòng đang thanh thản thì sự vật cũng rất đỗi an nhàn: ví dụ như đông đúc và ồn ào sẽ trở thành nhộn nhịp và sôi động; chen chúc và ngột ngạt sẽ trở thành hối hả và gần gũi; đám đông sẽ trở thành cộng đồng; tiếng người ta mắng chửi nhau sẽ được xem như minh chứng cho sự tràn đầy sức sống; và những vỉa hè sẽ đóng vai các trạm dừng chân sau nhiều giờ làm việc đến mệt nhoài. Cũng tuyệt vậy!
@@ -791,7 +791,7 @@ Nhìn sang trái thấy toàn người lạ. Nhìn sau lưng thấy hai người
 Lúc này đèn vừa chuyển sang xanh, tôi lái xe chậm rãi rồi rẽ phải; hai cô nàng thì đi thẳng, thoáng chốc đã không còn thấy. Tôi trong lòng thầm nghĩ:
 “Quê thế nhỉ! May mà mình đeo khẩu trang, chắc là hai khứa kia không thấy mặt mình. Cha nội hồi nãy đang lau kính chứ có phải vẫy tay đâu!”
 
-### Một mối tình không tên ở Sài Gòn
+### Một mối tình không tên
 Tôi đối với Diên Bình là tình yêu quê hương. Yêu nhiều lắm, nhiều như tình yêu của một người con Thổ Thần dành cho nơi mình được sinh ra. Mỗi lần về nhà giống như tôi sẽ mạnh hơn gấp bội, những thiếu sót và lo âu không còn được xem là trở ngại cho con đường tiến thủ.
 Còn đối với Sài Gòn là một câu chuyện đơn giản hơn nhiều...
 Có cơn gió heo may vừa thốc qua làn tóc đen dài làm nó tung bay; người con gái quay sang tôi với ánh nhìn nghiêm nghị đầy mê hoặc. Đôi mắt nàng bừng sáng sau lớp kính dưới ánh nắng chiều. Trong khoảnh khắc, tôi nghĩ mình đã nhầm lẫn nàng với hiện thân của những điều mầu nhiệm và diễm lệ. Quyến rũ và lộng lẫy đến mức tôi muốn mình không bao giờ được phép quên đi giây phút lẫn cảnh tượng này.
