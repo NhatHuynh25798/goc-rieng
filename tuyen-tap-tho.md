@@ -637,26 +637,18 @@ Chỉ là một kênh kể chuyện tâm linh giữa vô vàn các kênh kể ch
 
 ### Tản mạn Sài Gòn
 
-#### 1
-Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/).
 #### 2
 Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi, vì tôi xem Sài Gòn như vợ của mình, mà vợ của tôi thì luôn đẹp. Tôi và Sài Gòn, chúng tôi đang trong một cuộc hôn nhân.
 Sài Gòn chính là người vợ trong tản mạn Yêu Người Ngóng Núi của nhà văn Nguyễn Ngọc Tư, còn tôi giống với người chồng, khác cái là tôi thì rất yêu Sài Gòn còn anh ta không hẳn. Từ thứ Hai cho đến khi thứ Sáu, người vợ tảo tần, luôn lo toan từng chút một, hết lòng phục vụ chồng con để rồi thỉnh thoảng lại bị chính người chồng đó chê bai mình già xấu và chán ngắt. Đến mỗi cuối tuần, người chồng đó (là tôi) lại nảy sinh tơ tưởng đến những cô gái khác: "Sài Gòn bây giờ chán quá, chẳng có gì chơi, phải chi lúc này đang ở Đà Lạt hay Nha Trang thì hay biết mấy". Rồi sau đó tôi chạy trốn khỏi Sài Gòn để trăng hoa. Nhưng dẫu sao đó chỉ là mớ cảm xúc nhất thời, có ở đâu thì ở, đến hai ba hôm là lại nhớ và kiểu gì thì tôi cũng tìm cách để được trở về với Sài Gòn thôi. Vì tôi yêu Sài Gòn đến thế cơ mà, yêu nhiều lắm.
 Nhân tiện...
 Đối với tôi Nha Trang giống như một cô gái đẹp hiền hòa, dịu dàng nhưng kín đáo và xa lạ, Nha Trang rất khó gần, bởi vậy tôi rất muốn được làm thân. Còn với Đà Lạt, tôi nghĩ Đà Lạt là một cô nữ sinh mới lớn, thông minh, tinh nghịch và hay mơ mộng với những câu chuyện tình yêu lãng mạn. Tôi cảm giác Đà Lạt "mới lớn" là có lý do, vì Đà Lạt chỉ mới có đèn đỏ chỉ vài năm về trước (đùa thôi).
 
-#### 3
-Bài này đã được tách riêng thành [Quên](../quen/).
-#### 4
-Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 #### 5
 Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, rồi cũng có lúc cười tươi như trẻ con, đôi khi thì giãi bày tâm sự.
 "Nhiều lần muốn bỏ hết tất cả rồi trở về nhà, về với không khí thanh tĩnh và êm dịu của đồng quê. Sài Gòn quá náo nhiệt và ồn ào với những đám đông hối hả trên hè phố, quá nhiều khói bụi, quá nóng nực và chật chội; còn tương lai thì lại rất mơ hồ, mà trên đời thì chẳng có gì bực bội và đáng lo hơn mấy chuyện mơ hồ...
 Nhưng đến cuối cùng, vì đã lỡ đem lòng thương mến Sài Gòn và trông thấy những con người ở đây đang cố gắng hết sức để làm tốt công việc của mình, thế là bản thân tự động viên sẽ cố gắng thêm một chút nữa, một chút nữa thì cũng có chết đâu, dù sao cũng đã đi được đến đây rồi. Nếu không giỏi giang thì cũng chẳng làm sao cả, không biết thì mình hỏi, chưa biết thì mình học, học xong rồi mình biết chứ có cái gì đâu mà lo. Bởi vì người ta có nói rằng, tinh thần liêm khiết và sự sốt sắng cũng đủ để bù đắp cho sự chậm chạp và chiến thắng được sự rụt rè, chỉ cần từng bước một mà tiến lên thôi."
 Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở nên mát dịu, vào lúc đấy Sài Gòn hóa thành một nàng thiếu nữ xinh đẹp với dáng đi mềm mại và khéo léo như một con báo hoa mai kiêu hãnh, lộng lẫy, yêu kiều, chẳng ngượng ngùng hay câu nệ, và nhịp sống chính là nhịp đong đưa của hoa tai bao giờ cũng khiến con tim này say đắm.
 
-#### 6
-Bài này đã được tách riêng thành [Tan tầm](../tan-tam/).
 #### 7
 Chẳng biết làm sao mà hai tuần nay, tôi không phải bực tức vì đi làm về bị kẹt xe hay phải dừng đèn đỏ nhiều lần liên tục. Đôi khi, tôi còn thấy dễ chịu. Giống như xen giữa sự nhộn nhịp và vội vàng, tôi có ít giây để cảm thấy được nghỉ ngơi trong khi mọi người đều đang phải tạm chững lại vì đèn đỏ.
 Nắng chiều nhẹ nhàng chiếu nghiêng và hơi ấm đến từ dòng người đông đúc; cảm giác tựa như giữa những con người xa lạ ở đây bỗng chốc nảy sinh một mối thân tình sâu đậm – hơn cả mối tình của mấy kẻ yêu đương suốt ngày cứ khăng khít bên nhau. Tiếng xì xào, tiếng cười ồm ồm, tiếng còi xe, tiếng xe máy nổ… hàng tá những âm thanh vui vẻ và quen thuộc có lúc trầm, lúc bổng như âm nhạc. Rõ ràng là đôi khi bị kẹt xe cũng đâu phải chuyện tệ hại gì.
@@ -676,14 +668,8 @@ Trên đường về phiền muộn, cơn mưa này nghiễm nhiên trở thành
 Đến khi nào còn nghèo, tôi dĩ nhiên vẫn còn phải chịu đựng mấy cảnh thế này. Nhưng cứ đợi cho tới khi giàu có và muốn làm gì cũng được, đợi cho tới khi tôi có được nhiều tiền... nghĩ tới đó, trái tim tôi dường ấm áp.
 Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - một chàng trai miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc - suốt ngần ấy năm trải qua bao nhiêu thử thách và gian khổ, cơ thể có lẽ đã đạt được nhiều hơn số tuổi thực tế mà tôi đang có.
 
-#### 9
-Bài này đã được tách riêng thành [Một mối tình không tên](../mot-moi-tinh-khong-ten/).
 #### 10
 Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
-#### 11
-Bài này đã được tách riêng thành [Trú mưa mùa Trung thu](../tru-mua-mua-trung-thu/).
-#### 12
-Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 #### Kết
 Thi thoảng tôi không biết mình có thực sự yêu Sài Gòn hay không nữa, bởi vì vốn liếng của tình yêu dành cho Sài Gòn đến từ tình yêu kia, và giờ tình yêu kia phai đi, tình yêu dành cho Sài Gòn cũng bị lung lay. Nhưng chắc là tôi yêu Sài Gòn thật.
 
