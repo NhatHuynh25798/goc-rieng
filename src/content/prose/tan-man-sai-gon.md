@@ -5,10 +5,10 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
 excerpt: "Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi,"
-sourceHash: 48807ecd220af64dee85e83cd42c733b995537e5de79f2c262a458c6f5aad917
+sourceHash: 2bcadcff4bbb6421afd42189f67299de8155c36f9267e41820e1b448fead226a
 ---
 
-#### 2
+#### 1
 
 Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi, vì tôi xem Sài Gòn như vợ của mình, mà vợ của tôi thì luôn đẹp. Tôi và Sài Gòn, chúng tôi đang trong một cuộc hôn nhân.
 
@@ -18,7 +18,7 @@ Nhân tiện...
 
 Đối với tôi Nha Trang giống như một cô gái đẹp hiền hòa, dịu dàng nhưng kín đáo và xa lạ, Nha Trang rất khó gần, bởi vậy tôi rất muốn được làm thân. Còn với Đà Lạt, tôi nghĩ Đà Lạt là một cô nữ sinh mới lớn, thông minh, tinh nghịch và hay mơ mộng với những câu chuyện tình yêu lãng mạn. Tôi cảm giác Đà Lạt "mới lớn" là có lý do, vì Đà Lạt chỉ mới có đèn đỏ chỉ vài năm về trước (đùa thôi).
 
-#### 5
+#### 2
 
 Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, rồi cũng có lúc cười tươi như trẻ con, đôi khi thì giãi bày tâm sự.
 
@@ -28,7 +28,7 @@ Nhưng đến cuối cùng, vì đã lỡ đem lòng thương mến Sài Gòn v�
 
 Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở nên mát dịu, vào lúc đấy Sài Gòn hóa thành một nàng thiếu nữ xinh đẹp với dáng đi mềm mại và khéo léo như một con báo hoa mai kiêu hãnh, lộng lẫy, yêu kiều, chẳng ngượng ngùng hay câu nệ, và nhịp sống chính là nhịp đong đưa của hoa tai bao giờ cũng khiến con tim này say đắm.
 
-#### 7
+#### 3
 
 Chẳng biết làm sao mà hai tuần nay, tôi không phải bực tức vì đi làm về bị kẹt xe hay phải dừng đèn đỏ nhiều lần liên tục. Đôi khi, tôi còn thấy dễ chịu. Giống như xen giữa sự nhộn nhịp và vội vàng, tôi có ít giây để cảm thấy được nghỉ ngơi trong khi mọi người đều đang phải tạm chững lại vì đèn đỏ.
 
@@ -48,7 +48,7 @@ Chị kia ra vẻ rất ngạc nhiên. Chị đeo khẩu trang, nhưng đôi m�
 
 Mặt trời dần dần chìm khuất, những dải màu xanh nhạt tắt lịm và các tòa nhà cắt thành từng khối vuông vức lên nền trời. Không khí cũng trở nên mát mẻ. Tôi đã có một ngày không vui vẻ hôm nay, nhưng cậu nhóc kia cũng chẳng vui gì hơn tôi đâu nhỉ?
 
-#### 8
+#### 4
 
 Mấy đám mây chiều nay nhìn chẳng ra hình thù gì cả. Chán thay, mây mà lại chỉ giống mây.
 
@@ -61,10 +61,6 @@ Trên đường về phiền muộn, cơn mưa này nghiễm nhiên trở thành
 Đến khi nào còn nghèo, tôi dĩ nhiên vẫn còn phải chịu đựng mấy cảnh thế này. Nhưng cứ đợi cho tới khi giàu có và muốn làm gì cũng được, đợi cho tới khi tôi có được nhiều tiền... nghĩ tới đó, trái tim tôi dường ấm áp.
 
 Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - một chàng trai miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc - suốt ngần ấy năm trải qua bao nhiêu thử thách và gian khổ, cơ thể có lẽ đã đạt được nhiều hơn số tuổi thực tế mà tôi đang có.
-
-#### 10
-
-Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
 
 #### Kết
 
@@ -113,10 +109,6 @@ Sài Gòn lộng lẫy khi lấp lánh dưới ánh nắng vàng, rực rỡ khi
 Song không thích mưa cũng không đồng nghĩa với việc tôi ghét nó. Lúc trời mưa tôi có cớ cho việc thảnh thơi và chẳng phải làm gì suốt cả ngày, để có dư thời gian mãi miết với mấy điều khó nói, để có những phút suy tư và điềm nhiên nhìn vào dĩ vãng, để đôi khi thấy có chút xót xa. Dù sao thì lúc mưa ăn bánh xèo rất ngon.
 
 #### Tản mạn 4
-
-Bài này đã được xếp riêng thành [Rồi sẽ ổn cả](../roi-se-on-ca/).
-
-#### Tản mạn 5
 
 Nhiều người thắc mắc tại sao tôi không uống bia, cả trong những bữa tiệc tùng? Đương nhiên là tôi có lý do.
 
