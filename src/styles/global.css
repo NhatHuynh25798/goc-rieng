@@ -7,3 +7,7 @@
 .prose-content blockquote{margin:24px 0;padding:18px 24px;background:var(--surface);border-left:3px solid var(--accent);font-size:.92em;line-height:1.75}.prose-content blockquote p{margin:0}.prose-content blockquote p+p{margin-top:.35em}.prose-content blockquote p:first-child strong{font:600 10px 'Be Vietnam Pro',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .poem-row[hidden]{display:none}
 .prose-content blockquote a[href*="youtube.com/@MYSUThyThanhPham"]{display:inline-block;padding:8px 12px;margin-top:8px;border:1px solid var(--accent);color:var(--accent);font:600 11px 'Be Vietnam Pro',sans-serif;letter-spacing:.02em}
+
+.landscape img{display:block;width:100%;height:100%;object-fit:cover}
+
+.article-illustration{margin:24px 0;overflow:hidden;border:1px solid var(--border)}.article-illustration img{display:block;width:100%;max-height:420px;object-fit:cover}
