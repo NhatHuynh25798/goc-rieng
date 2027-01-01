@@ -1107,7 +1107,7 @@ Bản tóm tắt này chưa đủ để chứng minh Big Fish là bộ phim th�
 
 ### Giờ tan tầm
 
-Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm.
+Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dải đen ngòm.
 
 Không khí trong văn phòng có phần đổi khác so với hơn một tiếng trước đây, mơ hồ nhận thấy điều gì đó khó hiểu đã khiến bản thân tôi trở nên mệt mỏi cùng chán nản, và cảm giác hăng say khi làm việc cũng tan biến theo quang cảnh chiều tà. Điều gì đó khó hiểu mà tôi không rõ?
 
