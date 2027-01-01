@@ -155,17 +155,17 @@ Làm gương hậu bối Tần Khang kế thừa.
 
 ### 11. Dầu
 
-Mở lọ con con ở túi sau,
-Gió hương liền quyện lại với nhau,
-Bạc hà, khuynh diệp, tràm, chanh, quế...
-Ngỡ giữa mênh mông phép nhiệm mầu.
-Bên người gia chủ khi đau mỏi,
-Cạnh khách đường xa lúc say tàu,
-Gái, trai, già, trẻ ai cũng thích,
-Thoa cả ngày dài lẫn đêm thâu.
-Hương đừng theo gió bay đi đâu,
-Xin nán lại đây một lúc lâu,
-Vì hương gợi chút niềm thương nhớ,
+Mở lọ con con ở túi sau,<br />
+Gió hương liền quyện lại với nhau,<br />
+Bạc hà, khuynh diệp, tràm, chanh, quế...<br />
+Ngỡ giữa mênh mông phép nhiệm mầu.<br />
+Bên người gia chủ khi đau mỏi,<br />
+Cạnh khách đường xa lúc say tàu,<br />
+Gái, trai, già, trẻ ai cũng thích,<br />
+Thoa cả ngày dài lẫn đêm thâu.<br />
+Hương đừng theo gió bay đi đâu,<br />
+Xin nán lại đây một lúc lâu,<br />
+Vì hương gợi chút niềm thương nhớ,<br />
 Thoáng thấy bên hiên nội nhai trầu.
 
 ### 12. Tiền Duyên
