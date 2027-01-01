@@ -379,6 +379,18 @@ Bàn đêm rồi lại bàn ngày chưa xong.
 Cuối cùng kết lại đôi dòng,
 Khi nào nắng ấm, trời trong mới làm.
 
+### A80
+
+Rừng cờ sao rộn rã,<br />
+Non nước Việt Nam ta,<br />
+Tám mươi năm rạng rỡ,<br />
+Mỗi bước càng tiến xa.
+
+Triệu người từ muôn ngả,<br />
+Chung khúc khải hoàn ca,<br />
+Nối tay đại đoàn kết,<br />
+Tình yêu mãi đậm đà.
+
 ## II. Chùm thơ con đò công sở, đặt đơn nhóm trên Grab
 
 ### 23.
