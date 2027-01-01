@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
 excerpt: "Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi,"
-sourceHash: a46563afe810c4fb3f8a218394defe102d879b17c38a8d91372b84949f05f96e
+sourceHash: 4f1ea5bf9af27ba53c078484f0a2f346669c9b6b67266179a5003d24584e82d5
 ---
 
 #### 1
@@ -61,10 +61,6 @@ Trên đường về phiền muộn, cơn mưa này nghiễm nhiên trở thành
 Đến khi nào còn nghèo, tôi dĩ nhiên vẫn còn phải chịu đựng mấy cảnh thế này. Nhưng cứ đợi cho tới khi giàu có và muốn làm gì cũng được, đợi cho tới khi tôi có được nhiều tiền... nghĩ tới đó, trái tim tôi dường ấm áp.
 
 Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - một chàng trai miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc - suốt ngần ấy năm trải qua bao nhiêu thử thách và gian khổ, cơ thể có lẽ đã đạt được nhiều hơn số tuổi thực tế mà tôi đang có.
-
-#### Kết
-
-Thi thoảng tôi không biết mình có thực sự yêu Sài Gòn hay không nữa, bởi vì vốn liếng của tình yêu dành cho Sài Gòn đến từ tình yêu kia, và giờ tình yêu kia phai đi, tình yêu dành cho Sài Gòn cũng bị lung lay. Nhưng chắc là tôi yêu Sài Gòn thật.
 
 #### Tản mạn 1
 
