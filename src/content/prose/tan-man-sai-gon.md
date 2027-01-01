@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
 excerpt: "Hai mươi chín năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời."
-sourceHash: f3ed4a4ee1a14ed419e9c7402d5b26f9388542e1689f086590533d46b55b864a
+sourceHash: 787142c1cfc0b58bba23bd54d097afdd8ee92694ef892a5a1d2672c58d4a8cbb
 ---
 
 #### 1
@@ -14,7 +14,7 @@ Hai mươi chín năm trước, tôi chào đời với cái tên do người ba
 
 Tôi sinh trưởng ở xã Diên Bình, huyện Diên Khánh, tỉnh Khánh Hòa. Đó là nơi có đường cong uốn lượn như rồng phượng của dãy núi Chín Khúc bao quanh và hàng triệu đường cày được vẽ thẳng tắp trên những cánh đồng ngập nước để chuẩn bị cho vụ mùa sắp tới. Dưới cái nắng miền Trung nhiệt cuồng và sung mãn, đất bùn ấm áp và óng ánh như đang lắng đợi một mầm lúa được gieo xuống, để đáp trả cho những giọt mồ hôi đã đổ hay công chăm bón, nó đem lại những hạt châu sa trắng ngần, tinh khiết và bụ bẫm, ngây ngất mùi hương sữa non trong niềm vui sướng tột cùng của những người làm ruộng.
 
-Mặc dù lớn lên giữa cuộc sống dễ dàng trong vòng tay bao bọc kỹ lưỡng của gia đình, nhưng không vì thế mà trở nên lười nhát hay mềm yếu, tôi có đầy đủ sự nghị lực, chất phác và cốt cách của một người con miền Trung đã quá quen với cuộc sống lăn lộn ngoài trời hay là chuyện đồng án, chẳng hề may mảy bận trí với những lời đồn đoán hay đàm tiếu tầm thường. Khi còn nhỏ, tôi luôn bị châm chọc vì quá gầy gò và thấp bé, nhưng tôi hiểu rằng chiều cao khiêm tốn dù gì cũng là món quà mà ba mẹ đã dành tặng và nó sẽ chẳng bao giờ được xem là lý do làm trở ngại cho con đường tiến thủ. Tôi đã chẳng hề phí thời gian để tiếc rẻ cho cái tầm vóc thấp bé đó. Và cũng bởi người xưa đã dạy rằng những con người thấp bé cần luôn đủ sự quả cảm và giỏi giang để sống giữa những người cao lớn, tôi đã quyết định phải trở thành một người như thế.
+Mặc dù lớn lên giữa cuộc sống dễ dàng trong vòng tay bao bọc kỹ lưỡng của gia đình, nhưng không vì thế mà trở nên lười nhát hay mềm yếu, tôi có đầy đủ sự nghị lực, chất phác và cốt cách của một người con miền Trung đã quá quen với cuộc sống lăn lộn ngoài trời hay là chuyện đồng áng, chẳng hề mảy may bận trí với những lời đồn đoán hay đàm tiếu tầm thường. Khi còn nhỏ, tôi luôn bị châm chọc vì quá gầy gò và thấp bé, nhưng tôi hiểu rằng chiều cao khiêm tốn dù gì cũng là món quà mà ba mẹ đã dành tặng và nó sẽ chẳng bao giờ được xem là lý do làm trở ngại cho con đường tiến thủ. Tôi đã chẳng hề phí thời gian để tiếc rẻ cho cái tầm vóc thấp bé đó. Và cũng bởi người xưa đã dạy rằng những con người thấp bé cần luôn đủ sự quả cảm và giỏi giang để sống giữa những người cao lớn, tôi đã quyết định phải trở thành một người như thế.
 
 Quyết định vào Sài Gòn để học tập năm mười tám tuổi, mặc dù sự hiểu biết hạn hẹp và yếu kém về ngoại ngữ là một thiếu sót to lớn, nhưng tôi vẫn luôn nỗ lực mỗi ngày để cải thiện. Nhiều điều mới mẻ hiển hiện ở xứ sở này giúp tôi được khai phá và được mở mang như cá, rồi những lần đầu tiên trong đời tôi nối tiếp nhau xuất hiện, các sự kiện lạ kỳ liên tục diễn ra. Gặp được những người bạn tốt, gặp được những người thầy giỏi, vì thế mà chẳng mấy chốc, tôi đã trở nên yêu quý thành phố này và đôi khi tự xem mình như là một người Sài Gòn chính hiệu.
 
@@ -66,7 +66,7 @@ Mặt trời dần dần chìm khuất, những dải màu xanh nhạt tắt l�
 
 Mấy đám mây chiều nay nhìn chẳng ra hình thù gì cả. Chán thay, mây mà lại chỉ giống mây.
 
-Tự hỏi tại sao gần đây tôi trở nên cáu gắt và cục súc đến thế. Tất cả những phong thái nhã nhặn, nhẹ nhàng mà tôi đã cố gắng uốn nắn mình bấy lâu tự nhiên tan biến đi đâu. Nhất là khi đèn vừa chuyển sang đỏ còn trời thì bắt đầu nặng hạt. Mưa vẽ chi chít chấm tròn lên hai mắt kính và từng hơi thở càng lúc càng che khuất tầm nhìn. Tôi sụp mắt mắng bừa:
+Tự hỏi tại sao gần đây tôi trở nên cáu gắt và cục súc đến thế. Tất cả những phong thái nhã nhặn, nhẹ nhàng mà tôi đã cố gắng uốn nắn mình bấy lâu tự nhiên tan biến đi đâu. Nhất là khi đèn vừa chuyển sang đỏ còn trời thì bắt đầu nặng hạt. Mưa vẽ chi chít chấm tròn lên hai mắt kính và từng hơi thở càng lúc càng che khuất tầm nhìn. Tôi cụp mắt mắng bừa:
 
 - Mưa cái đếch gì lãng xẹt!
 
@@ -98,7 +98,7 @@ Tôi biết rằng họ có nhìn tôi khi bước ngang qua, nhưng dường nh
 
 Tôi hốt hoảng nhìn quanh. Hai hàng cây bên đường cao vút và vây bọc như hai bức vách nhà lao. Cành vươn dài ra, giống như đang giăng tay chộp bắt. Bối rối và sợ hãi như một đứa con lạc mẹ, tôi quyết định dùng hết sức bình sinh để chạy. Chạy thật nhanh. Chạy như một tên điên, lần theo con đường lao về phía trước.
 
-Tôi chắn chắn đây là một giấc mơ, vì vậy sẽ có cách nào đó để thoát ra. Nhưng lúc này sự mệt mỏi đã thấm sâu vào tận trong xương tủy, nỗi sợ hãi làm chân tôi muốn rụng rời, và cơn đói làm tôi như muốn ngất lịm đi. Sắp sửa bị nuốt trọn bởi bất lực và tuyệt vọng, từ phía xa xăm, tôi nghe thấy một chất giọng êm ái dịu dàng quyện theo một mùi hương nồng nàn, dễ chịu.
+Tôi chắc chắn đây là một giấc mơ, vì vậy sẽ có cách nào đó để thoát ra. Nhưng lúc này sự mệt mỏi đã thấm sâu vào tận trong xương tủy, nỗi sợ hãi làm chân tôi muốn rụng rời, và cơn đói làm tôi như muốn ngất lịm đi. Sắp sửa bị nuốt trọn bởi bất lực và tuyệt vọng, từ phía xa xăm, tôi nghe thấy một chất giọng êm ái dịu dàng quyện theo một mùi hương nồng nàn, dễ chịu.
 
 Tự nhiên tôi cảm thấy mình như vừa được giải thoát khỏi xiềng xích gông cùm, toàn thân tràn trề sinh lực, không còn chú ý tới sương mù hay bóng tối, bất kể chúng có vây quanh và dày đặc đến đâu. Tôi đã biết nơi nào là bến đỗ bình yên giúp tôi vượt qua nghịch cảnh, và con đường về nhà đang rộng mở vô cùng. Chạy thật nhanh với trái tim đang nhảy nhót rộn ràng, trước mắt tôi là một ổ bánh mì thơm ngon cùng đôi cánh tay dang. Nó nói với tôi:
 
@@ -116,7 +116,7 @@ Sáng sớm, sự buốt giá đã va vào cơ thể khi tôi vừa tung tấm c
 
 Sài Gòn lộng lẫy khi lấp lánh dưới ánh nắng vàng, rực rỡ khi hoàng hôn buông xuống, bình lặng và dịu êm trong màn bạc của trăng rằm... Nhất định không bao giờ là khi mưa xuống, nhất định không phải là dưới mưa. Nhất định thế. Tới đây lại bất giác nhớ về những ngày đi làm bị mưa xối cho ướt như chuột lội, càng nghĩ, tôi càng mất đi thiện cảm.
 
-Song không thích mưa cũng không đồng nghĩa với việc tôi ghét nó. Lúc trời mưa tôi có cớ cho việc thảnh thơi và chẳng phải làm gì suốt cả ngày, để có dư thời gian mãi miết với mấy điều khó nói, để có những phút suy tư và điềm nhiên nhìn vào dĩ vãng, để đôi khi thấy có chút xót xa. Dù sao thì lúc mưa ăn bánh xèo rất ngon.
+Song không thích mưa cũng không đồng nghĩa với việc tôi ghét nó. Lúc trời mưa tôi có cớ cho việc thảnh thơi và chẳng phải làm gì suốt cả ngày, để có dư thời gian mải miết với mấy điều khó nói, để có những phút suy tư và điềm nhiên nhìn vào dĩ vãng, để đôi khi thấy có chút xót xa. Dù sao thì lúc mưa ăn bánh xèo rất ngon.
 
 #### Tản mạn 4
 
@@ -150,7 +150,7 @@ Tôi nhìn vợ mình với ánh mắt van lơn, giọng khẩn thiết mong c�
 
 "Anh xin lỗi, xin hãy tha thứ cho anh."
 
-Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhã và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra.
+Vợ của tôi không phải ghen, cô ấy sẽ chẳng bao giờ ghen tuông bởi những điều vớ vẩn, nhưng tôi biết cô ấy bực mình và thất vọng vì những hành động cợt nhả và thiếu đứng đắn của tôi đối với cô ấy khi say xỉn, thật chẳng ra làm sao cả. Đến đây thì có lẽ thôi không nên tưởng tượng nữa. Nếu những viễn cảnh xấu xí này có khả năng xảy ra, tôi sẽ không để nó xảy ra.
 
 Đấy là lý do tôi không uống bia, tôi cũng vì bảo vệ cho tương lai của mình thôi.
 
@@ -166,7 +166,7 @@ Thế còn công việc thì sao? Bây giờ vẫn còn thật lâu cho đến k
 
 Tôi sẽ xem sai sót hôm nay là kinh nghiệm quý báu cho những ngày sắp tới ở tương lai.
 
-Thỉnh thoảng tôi mơ thấy mình gặp gỡ vài người nhưng lại không nhìn được rõ ràng nhân dạng, chỉ thấy các dáng hình lợt lạt ẩn khuất sau làn sương dày mờ mịt. Họ thì thầm:
+Thỉnh thoảng tôi mơ thấy mình gặp gỡ vài người nhưng lại không nhìn được rõ ràng nhân dạng, chỉ thấy các dáng hình nhợt nhạt ẩn khuất sau làn sương dày mờ mịt. Họ thì thầm:
 
 \- Chớ có vội sờn lòng chàng trai trẻ, thất bại ở đâu thì hãy đứng lên tại đó.
 
@@ -198,7 +198,7 @@ Tính toán vĩ đại của định mệnh sẽ luôn sắp xếp mọi chuyệ
 
 Sáng sớm khi vừa thức giấc và tâm trí vẫn còn một nửa là mê, tôi đã tự hỏi bản thân rằng sẽ phải làm gì tiếp theo cho năm nay nhưng rồi lại thấy hơi bối rối và chán nản khi không biết sẽ phải làm gì hết. Trước giờ tôi phấn đấu với ba sợi dây mục đích trói buộc cuộc đời mình: gia đình, tình yêu và sự nghiệp; hiện thời cả ba đều vẫn rất xa xăm, mơ hồ. Năm nay tôi sẽ bước vào tuổi hai mươi lăm, mặc dù vẫn chưa có gì cho nên, trong khi bạn bè đã làm được những chuyện động trời và phần nào điều đó gây cho tôi nhiều áp lực. Sống một mình ở Sài Gòn thật sự rất khó khăn, tất cả mọi thứ về tôi đều không khiến tôi cảm thấy an tâm.
 
-Ánh nắng ban mai đã tươi sáng ở bên ngoài kia và sương bắt đầu long lanh trên đầu ngọn cỏ, thỉnh thoảng có vài tiếng chim ca hót. Nhưng trong lòng tôi thì chỉ có một điều mong mỏi, là làm sao thoát khỏi tình trạng rối rắm này để được yên lòng mà ngủ tiếp, để không phải ưu tư cho ngày mai, cho tháng tới, hay cho năm tới nữa. Tâm trí tôi vẫn hoạt động đều đều và một ý nghĩ đáng để hổ thẹn nhưng hợp lý đã thành hình, hợp lý đến nổi tôi đã tự hỏi sao bản thân lại không chịu nghĩ đến nó sớm hơn.
+Ánh nắng ban mai đã tươi sáng ở bên ngoài kia và sương bắt đầu long lanh trên đầu ngọn cỏ, thỉnh thoảng có vài tiếng chim ca hót. Nhưng trong lòng tôi thì chỉ có một điều mong mỏi, là làm sao thoát khỏi tình trạng rối rắm này để được yên lòng mà ngủ tiếp, để không phải ưu tư cho ngày mai, cho tháng tới, hay cho năm tới nữa. Tâm trí tôi vẫn hoạt động đều đều và một ý nghĩ đáng để hổ thẹn nhưng hợp lý đã thành hình, hợp lý đến nỗi tôi đã tự hỏi sao bản thân lại không chịu nghĩ đến nó sớm hơn.
 
 "Trong năm nay mình sẽ lấy vợ thật giàu."
 
