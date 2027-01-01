@@ -4,13 +4,9 @@ proseSlug: tan-man-sai-gon
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
-excerpt: "Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/)."
-sourceHash: 017f3a19365962d34462fd76cb9017189ce3182ebfd96e247d3d1d48e845876c
+excerpt: "Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi,"
+sourceHash: 48807ecd220af64dee85e83cd42c733b995537e5de79f2c262a458c6f5aad917
 ---
-
-#### 1
-
-Bài này đã được tách riêng thành [Ngổn ngang](../ngon-ngang/).
 
 #### 2
 
@@ -22,14 +18,6 @@ Nhân tiện...
 
 Đối với tôi Nha Trang giống như một cô gái đẹp hiền hòa, dịu dàng nhưng kín đáo và xa lạ, Nha Trang rất khó gần, bởi vậy tôi rất muốn được làm thân. Còn với Đà Lạt, tôi nghĩ Đà Lạt là một cô nữ sinh mới lớn, thông minh, tinh nghịch và hay mơ mộng với những câu chuyện tình yêu lãng mạn. Tôi cảm giác Đà Lạt "mới lớn" là có lý do, vì Đà Lạt chỉ mới có đèn đỏ chỉ vài năm về trước (đùa thôi).
 
-#### 3
-
-Bài này đã được tách riêng thành [Quên](../quen/).
-
-#### 4
-
-Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
-
 #### 5
 
 Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, rồi cũng có lúc cười tươi như trẻ con, đôi khi thì giãi bày tâm sự.
@@ -39,10 +27,6 @@ Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, 
 Nhưng đến cuối cùng, vì đã lỡ đem lòng thương mến Sài Gòn và trông thấy những con người ở đây đang cố gắng hết sức để làm tốt công việc của mình, thế là bản thân tự động viên sẽ cố gắng thêm một chút nữa, một chút nữa thì cũng có chết đâu, dù sao cũng đã đi được đến đây rồi. Nếu không giỏi giang thì cũng chẳng làm sao cả, không biết thì mình hỏi, chưa biết thì mình học, học xong rồi mình biết chứ có cái gì đâu mà lo. Bởi vì người ta có nói rằng, tinh thần liêm khiết và sự sốt sắng cũng đủ để bù đắp cho sự chậm chạp và chiến thắng được sự rụt rè, chỉ cần từng bước một mà tiến lên thôi."
 
 Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở nên mát dịu, vào lúc đấy Sài Gòn hóa thành một nàng thiếu nữ xinh đẹp với dáng đi mềm mại và khéo léo như một con báo hoa mai kiêu hãnh, lộng lẫy, yêu kiều, chẳng ngượng ngùng hay câu nệ, và nhịp sống chính là nhịp đong đưa của hoa tai bao giờ cũng khiến con tim này say đắm.
-
-#### 6
-
-Bài này đã được tách riêng thành [Tan tầm](../tan-tam/).
 
 #### 7
 
@@ -78,21 +62,9 @@ Trên đường về phiền muộn, cơn mưa này nghiễm nhiên trở thành
 
 Dù sao đó là câu chuyện của tương lai. Còn hiện tại thì tôi - một chàng trai miền Trung đã chịu khó sắp xếp hành lý để rời quê nhà và đến thành phố này làm việc - suốt ngần ấy năm trải qua bao nhiêu thử thách và gian khổ, cơ thể có lẽ đã đạt được nhiều hơn số tuổi thực tế mà tôi đang có.
 
-#### 9
-
-Bài này đã được tách riêng thành [Một mối tình không tên](../mot-moi-tinh-khong-ten/).
-
 #### 10
 
 Bài này đã được xếp riêng thành [Giờ tan tầm](../gio-tan-tam/).
-
-#### 11
-
-Bài này đã được tách riêng thành [Trú mưa mùa Trung thu](../tru-mua-mua-trung-thu/).
-
-#### 12
-
-Bài này đã được tách riêng thành [Chuyện một chiều mưa](../chuyen-mot-chieu-mua/).
 
 #### Kết
 
