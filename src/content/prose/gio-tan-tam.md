@@ -4,11 +4,11 @@ proseSlug: gio-tan-tam
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 14
-excerpt: "Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm."
-sourceHash: 0f20957a9c9907e6ca80c4124fa55b282b6a36a68e4b9752790e3da782be9786
+excerpt: "Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dải đen ngòm."
+sourceHash: ea558b33b5704640648bc50efe82f5461cf5b733937dcc3859834ed243b2152b
 ---
 
-Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dãi đen ngòm.
+Mặt trời đã xuống thấp trên dãy phố, và bên kia đường con kênh đã biến thành một dải đen ngòm.
 
 Không khí trong văn phòng có phần đổi khác so với hơn một tiếng trước đây, mơ hồ nhận thấy điều gì đó khó hiểu đã khiến bản thân tôi trở nên mệt mỏi cùng chán nản, và cảm giác hăng say khi làm việc cũng tan biến theo quang cảnh chiều tà. Điều gì đó khó hiểu mà tôi không rõ?
 
