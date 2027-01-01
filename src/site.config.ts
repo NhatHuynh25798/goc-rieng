@@ -1,4 +1,4 @@
-export const site = { title:'Một vài câu thơ', tagline:'Chỉ một chút riêng', author:'Huỳnh Trọng Nhật', occupation:'Backend Developer', description:'Một tuyển tập thơ cá nhân của Huỳnh Trọng Nhật.', baseUrl:'https://example.github.io' };
+export const site = { title:'Một vài câu thơ', tagline:'Chỉ một chút riêng', author:'Huỳnh Trọng Nhật', occupation:'Backend Developer', description:'Tuyển tập thơ và văn xuôi của Huỳnh Trọng Nhật, với những vần thơ lục bát, tản mạn Sài Gòn và câu chuyện đời thường.', baseUrl:'https://nhathuynh25798.github.io/goc-rieng/' };
 export const collections = [
  {id:'noi-rieng',title:'Nỗi riêng',description:'Thơ trữ tình, tình cảm và những điều tự vấn.',color:'#9b6958',order:1},
  {id:'chuyen-ben-do',title:'Chuyện bến đò',description:'Một chuyện tình qua những chuyến đò: từ gặp gỡ, mong đợi đến xa cách.',color:'#687b76',order:2},
