@@ -4,13 +4,13 @@ proseSlug: tan-man-sai-gon
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
-excerpt: "Hai mươi bảy năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời."
-sourceHash: 2052bf57125ba1c52fcdcfe7fbe7cd4a86572fe137e82bb28ed715774be8d962
+excerpt: "Hai mươi chín năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời."
+sourceHash: 58a0e16eeaedccbb75dbffe2fe0d081b70317d44a9935c056adef9a87bce097a
 ---
 
 #### 1
 
-Hai mươi bảy năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời.
+Hai mươi chín năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời.
 
 Tôi sinh trưởng ở xã Diên Bình, huyện Diên Khánh, tỉnh Khánh Hòa. Đó là nơi có đường cong uốn lượn như rồng phượng của dãy núi Chín Khúc bao quanh và hàng triệu đường cày được vẽ thẳng tắp trên những cánh đồng ngập nước để chuẩn bị cho vụ mùa sắp tới. Dưới cái nắng miền Trung nhiệt cuồng và sung mãn, đất bùn ấm áp và óng ánh như đang lắng đợi một mầm lúa được gieo xuống, để đáp trả cho những giọt mồ hôi đã đổ hay công chăm bón, nó đem lại những hạt châu sa trắng ngần, tinh khiết và bụ bẫm, ngây ngất mùi hương sữa non trong niềm vui sướng tột cùng của những người làm ruộng.
 
