@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 15
 excerpt: "Nếu ai đó hỏi tại sao thích nhạc Quỳnh, tôi sẽ trả lời là vì thấy được những câu chuyện trong ca từ và nhạc cũng rất là hay nữa..."
-sourceHash: 8cc098d93f8d58be3b78426331718f1facbdb25ad9f1a1fa44de60474945903e
+sourceHash: 82afe4cf7eb8a397412b1f5bf006623e8a5a58c8414752d01ac148cff90df591
 ---
 
 Nếu ai đó hỏi tại sao thích nhạc Quỳnh, tôi sẽ trả lời là vì thấy được những câu chuyện trong ca từ và nhạc cũng rất là hay nữa...
@@ -109,7 +109,7 @@ Song nàng luôn mong chàng nhớ lời nàng dặn, đó là dù có chuyện 
 > **Trong lời bài hát**
 >
 > Ở đó anh vẫn là người yêu thương chan hoà
-> Dẫu trần giang cho anh đắng cay nơi em là nhà.
+> Dẫu trần gian cho anh đắng cay nơi em là nhà.
 
 Và cứ mỗi lúc chiều buông, người ta lại thấy một người thiếu phụ bồng con nhìn ra biển chờ chồng. Từng ngày rồi lại từng ngày, vào những ngày nắng gắt hay vào những ngày đông giá rét, kể cả những ngày bão bùng mưa gió, người ta vẫn thấy nàng ở đó với đôi mắt đăm đăm nhìn về hướng đường chân trời, tìm kiếm, trông chờ thứ gì đó vô cùng quan trọng, nhưng có lẽ sẽ không bao giờ gặp lại. Hình bóng của nàng đối với dân làng đã trở nên quen thuộc, họ kính phục và mến mộ bởi một con người chung thủy, mãi về sau họ nhận ra rằng hai mẹ con nàng đã hoá thành đá núi và tình yêu của nàng đã trở thành bất tử.
 
