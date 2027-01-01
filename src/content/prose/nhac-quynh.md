@@ -3,7 +3,7 @@ title: "Nhạc Quỳnh"
 proseSlug: nhac-quynh
 author: Huỳnh Trọng Nhật
 collection: van-xuoi
-order: 18
+order: 15
 excerpt: "Nếu ai đó hỏi tại sao thích nhạc Quỳnh, tôi sẽ trả lời là vì thấy được những câu chuyện trong ca từ và nhạc cũng rất là hay nữa..."
 sourceHash: 8cc098d93f8d58be3b78426331718f1facbdb25ad9f1a1fa44de60474945903e
 ---
