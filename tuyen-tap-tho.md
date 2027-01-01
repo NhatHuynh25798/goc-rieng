@@ -609,19 +609,6 @@ Buồn lòng kết quả, lệ tuôn rơi.
 
 ## Văn xuôi
 
-### Tôi
-
-Hai mươi bảy năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời.
-
-Tôi sinh trưởng ở xã Diên Bình, huyện Diên Khánh, tỉnh Khánh Hòa. Đó là nơi có đường cong uốn lượn như rồng phượng của dãy núi Chín Khúc bao quanh và hàng triệu đường cày được vẽ thẳng tắp trên những cánh đồng ngập nước để chuẩn bị cho vụ mùa sắp tới. Dưới cái nắng miền Trung nhiệt cuồng và sung mãn, đất bùn ấm áp và óng ánh như đang lắng đợi một mầm lúa được gieo xuống, để đáp trả cho những giọt mồ hôi đã đổ hay công chăm bón, nó đem lại những hạt châu sa trắng ngần, tinh khiết và bụ bẫm, ngây ngất mùi hương sữa non trong niềm vui sướng tột cùng của những người làm ruộng.
-
-Mặc dù lớn lên giữa cuộc sống dễ dàng trong vòng tay bao bọc kỹ lưỡng của gia đình, nhưng không vì thế mà trở nên lười nhát hay mềm yếu, tôi có đầy đủ sự nghị lực, chất phác và cốt cách của một người con miền Trung đã quá quen với cuộc sống lăn lộn ngoài trời hay là chuyện đồng án, chẳng hề may mảy bận trí với những lời đồn đoán hay đàm tiếu tầm thường. Khi còn nhỏ, tôi luôn bị châm chọc vì quá gầy gò và thấp bé, nhưng tôi hiểu rằng chiều cao khiêm tốn dù gì cũng là món quà mà ba mẹ đã dành tặng và nó sẽ chẳng bao giờ được xem là lý do làm trở ngại cho con đường tiến thủ. Tôi đã chẳng hề phí thời gian để tiếc rẻ cho cái tầm vóc thấp bé đó. Và cũng bởi người xưa đã dạy rằng những con người thấp bé cần luôn đủ sự quả cảm và giỏi giang để sống giữa những người cao lớn, tôi đã quyết định phải trở thành một người như thế.
-
-Quyết định vào Sài Gòn để học tập năm mười tám tuổi, mặc dù sự hiểu biết hạn hẹp và yếu kém về ngoại ngữ là một thiếu sót to lớn, nhưng tôi vẫn luôn nỗ lực mỗi ngày để cải thiện. Nhiều điều mới mẻ hiển hiện ở xứ sở này giúp tôi được khai phá và được mở mang như cá, rồi những lần đầu tiên trong đời tôi nối tiếp nhau xuất hiện, các sự kiện lạ kỳ liên tục diễn ra. Gặp được những người bạn tốt, gặp được những người thầy giỏi, vì thế mà chẳng mấy chốc, tôi đã trở nên yêu quý thành phố này và đôi khi tự xem mình như là một người Sài Gòn chính hiệu.
-
-Vậy nên thi thoảng tôi viết vài tản mạn về Sài Gòn, xem như là thể hiện tình yêu với nàng. Còn về chuyện tình cảm, tôi độc thân. Vì tính cách của tôi kỳ quặc, nên đôi khi tôi nghĩ rằng nếu mà không khéo tôi sẽ chẳng bao giờ có nổi một tổ ấm, và sự kiện diễn ra trong những ngày ảm đạm đầu tháng năm năm ấy càng là minh chứng rõ hơn cho điều đó. Nhưng nó không khiến tôi phiền não, bởi người ta có câu: "Sống độc thân đôi khi cũng thật dễ dàng vì chẳng phải lo sợ khi nào tình yêu sẽ bỏ ta mà đi". Tôi luôn nghĩ đến câu nói này trong khi đang mãi nhìn mông<br />
-lung đến khoảng không.
-
 ### Review 1
 [Dù chẳng được ai làm chứng hay ghi chép lại, chuyện kỳ lạ chung quanh vẫn diễn ra không ít. Chỉ được truyền tai qua lời kể của người đời, có khi lại chạm thấu tâm can]
 Bởi vì nhiều lần nghe đọc truyện ma Nguyễn Ngọc Ngạn hay Người khăn trắng, kẻ ngu này chẳng nhận ra được cái hay nào từ đó mà chỉ thấy một cốt truyện tầm thường đi kèm với những hiệu ứng âm thanh rùng rợn, nghe xong rồi tắt, chẳng đọng lại điều chi. Chấp nhận rằng kênh giải trí cũng chỉ là giải trí, đâu đòi hỏi xa xôi.
@@ -663,18 +650,31 @@ Chỉ là một kênh kể chuyện tâm linh giữa vô vàn các kênh kể ch
 ### Tản mạn Sài Gòn
 
 #### 1
+
+Hai mươi bảy năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời.
+
+Tôi sinh trưởng ở xã Diên Bình, huyện Diên Khánh, tỉnh Khánh Hòa. Đó là nơi có đường cong uốn lượn như rồng phượng của dãy núi Chín Khúc bao quanh và hàng triệu đường cày được vẽ thẳng tắp trên những cánh đồng ngập nước để chuẩn bị cho vụ mùa sắp tới. Dưới cái nắng miền Trung nhiệt cuồng và sung mãn, đất bùn ấm áp và óng ánh như đang lắng đợi một mầm lúa được gieo xuống, để đáp trả cho những giọt mồ hôi đã đổ hay công chăm bón, nó đem lại những hạt châu sa trắng ngần, tinh khiết và bụ bẫm, ngây ngất mùi hương sữa non trong niềm vui sướng tột cùng của những người làm ruộng.
+
+Mặc dù lớn lên giữa cuộc sống dễ dàng trong vòng tay bao bọc kỹ lưỡng của gia đình, nhưng không vì thế mà trở nên lười nhát hay mềm yếu, tôi có đầy đủ sự nghị lực, chất phác và cốt cách của một người con miền Trung đã quá quen với cuộc sống lăn lộn ngoài trời hay là chuyện đồng án, chẳng hề may mảy bận trí với những lời đồn đoán hay đàm tiếu tầm thường. Khi còn nhỏ, tôi luôn bị châm chọc vì quá gầy gò và thấp bé, nhưng tôi hiểu rằng chiều cao khiêm tốn dù gì cũng là món quà mà ba mẹ đã dành tặng và nó sẽ chẳng bao giờ được xem là lý do làm trở ngại cho con đường tiến thủ. Tôi đã chẳng hề phí thời gian để tiếc rẻ cho cái tầm vóc thấp bé đó. Và cũng bởi người xưa đã dạy rằng những con người thấp bé cần luôn đủ sự quả cảm và giỏi giang để sống giữa những người cao lớn, tôi đã quyết định phải trở thành một người như thế.
+
+Quyết định vào Sài Gòn để học tập năm mười tám tuổi, mặc dù sự hiểu biết hạn hẹp và yếu kém về ngoại ngữ là một thiếu sót to lớn, nhưng tôi vẫn luôn nỗ lực mỗi ngày để cải thiện. Nhiều điều mới mẻ hiển hiện ở xứ sở này giúp tôi được khai phá và được mở mang như cá, rồi những lần đầu tiên trong đời tôi nối tiếp nhau xuất hiện, các sự kiện lạ kỳ liên tục diễn ra. Gặp được những người bạn tốt, gặp được những người thầy giỏi, vì thế mà chẳng mấy chốc, tôi đã trở nên yêu quý thành phố này và đôi khi tự xem mình như là một người Sài Gòn chính hiệu.
+
+Vậy nên thi thoảng tôi viết vài tản mạn về Sài Gòn, xem như là thể hiện tình yêu với nàng. Còn về chuyện tình cảm, tôi độc thân. Vì tính cách của tôi kỳ quặc, nên đôi khi tôi nghĩ rằng nếu mà không khéo tôi sẽ chẳng bao giờ có nổi một tổ ấm, và sự kiện diễn ra trong những ngày ảm đạm đầu tháng năm năm ấy càng là minh chứng rõ hơn cho điều đó. Nhưng nó không khiến tôi phiền não, bởi người ta có câu: "Sống độc thân đôi khi cũng thật dễ dàng vì chẳng phải lo sợ khi nào tình yêu sẽ bỏ ta mà đi". Tôi luôn nghĩ đến câu nói này trong khi đang mãi nhìn mông<br />
+lung đến khoảng không.
+
+#### 2
 Sáng dậy sớm đi làm cho đến khi chiều muộn mới về không phải là câu chuyện thích thú gì. Nhưng Sài Gòn chill và đẹp nên có thể xem như phần an ủi. Đương nhiên Sài Gòn phải đẹp rồi, vì tôi xem Sài Gòn như vợ của mình, mà vợ của tôi thì luôn đẹp. Tôi và Sài Gòn, chúng tôi đang trong một cuộc hôn nhân.
 Sài Gòn chính là người vợ trong tản mạn Yêu Người Ngóng Núi của nhà văn Nguyễn Ngọc Tư, còn tôi giống với người chồng, khác cái là tôi thì rất yêu Sài Gòn còn anh ta không hẳn. Từ thứ Hai cho đến khi thứ Sáu, người vợ tảo tần, luôn lo toan từng chút một, hết lòng phục vụ chồng con để rồi thỉnh thoảng lại bị chính người chồng đó chê bai mình già xấu và chán ngắt. Đến mỗi cuối tuần, người chồng đó (là tôi) lại nảy sinh tơ tưởng đến những cô gái khác: "Sài Gòn bây giờ chán quá, chẳng có gì chơi, phải chi lúc này đang ở Đà Lạt hay Nha Trang thì hay biết mấy". Rồi sau đó tôi chạy trốn khỏi Sài Gòn để trăng hoa. Nhưng dẫu sao đó chỉ là mớ cảm xúc nhất thời, có ở đâu thì ở, đến hai ba hôm là lại nhớ và kiểu gì thì tôi cũng tìm cách để được trở về với Sài Gòn thôi. Vì tôi yêu Sài Gòn đến thế cơ mà, yêu nhiều lắm.
 Nhân tiện...
 Đối với tôi Nha Trang giống như một cô gái đẹp hiền hòa, dịu dàng nhưng kín đáo và xa lạ, Nha Trang rất khó gần, bởi vậy tôi rất muốn được làm thân. Còn với Đà Lạt, tôi nghĩ Đà Lạt là một cô nữ sinh mới lớn, thông minh, tinh nghịch và hay mơ mộng với những câu chuyện tình yêu lãng mạn. Tôi cảm giác Đà Lạt "mới lớn" là có lý do, vì Đà Lạt chỉ mới có đèn đỏ chỉ vài năm về trước (đùa thôi).
 
-#### 2
+#### 3
 Con người đáng yêu đó thỉnh thoảng lại thở dài phiền muộn, rồi cũng có lúc cười tươi như trẻ con, đôi khi thì giãi bày tâm sự.
 "Nhiều lần muốn bỏ hết tất cả rồi trở về nhà, về với không khí thanh tĩnh và êm dịu của đồng quê. Sài Gòn quá náo nhiệt và ồn ào với những đám đông hối hả trên hè phố, quá nhiều khói bụi, quá nóng nực và chật chội; còn tương lai thì lại rất mơ hồ, mà trên đời thì chẳng có gì bực bội và đáng lo hơn mấy chuyện mơ hồ...
 Nhưng đến cuối cùng, vì đã lỡ đem lòng thương mến Sài Gòn và trông thấy những con người ở đây đang cố gắng hết sức để làm tốt công việc của mình, thế là bản thân tự động viên sẽ cố gắng thêm một chút nữa, một chút nữa thì cũng có chết đâu, dù sao cũng đã đi được đến đây rồi. Nếu không giỏi giang thì cũng chẳng làm sao cả, không biết thì mình hỏi, chưa biết thì mình học, học xong rồi mình biết chứ có cái gì đâu mà lo. Bởi vì người ta có nói rằng, tinh thần liêm khiết và sự sốt sắng cũng đủ để bù đắp cho sự chậm chạp và chiến thắng được sự rụt rè, chỉ cần từng bước một mà tiến lên thôi."
 Chiều nay, những cơn mưa cuối mùa nhẹ nhàng làm không gian trở nên mát dịu, vào lúc đấy Sài Gòn hóa thành một nàng thiếu nữ xinh đẹp với dáng đi mềm mại và khéo léo như một con báo hoa mai kiêu hãnh, lộng lẫy, yêu kiều, chẳng ngượng ngùng hay câu nệ, và nhịp sống chính là nhịp đong đưa của hoa tai bao giờ cũng khiến con tim này say đắm.
 
-#### 3
+#### 4
 Chẳng biết làm sao mà hai tuần nay, tôi không phải bực tức vì đi làm về bị kẹt xe hay phải dừng đèn đỏ nhiều lần liên tục. Đôi khi, tôi còn thấy dễ chịu. Giống như xen giữa sự nhộn nhịp và vội vàng, tôi có ít giây để cảm thấy được nghỉ ngơi trong khi mọi người đều đang phải tạm chững lại vì đèn đỏ.
 Nắng chiều nhẹ nhàng chiếu nghiêng và hơi ấm đến từ dòng người đông đúc; cảm giác tựa như giữa những con người xa lạ ở đây bỗng chốc nảy sinh một mối thân tình sâu đậm – hơn cả mối tình của mấy kẻ yêu đương suốt ngày cứ khăng khít bên nhau. Tiếng xì xào, tiếng cười ồm ồm, tiếng còi xe, tiếng xe máy nổ… hàng tá những âm thanh vui vẻ và quen thuộc có lúc trầm, lúc bổng như âm nhạc. Rõ ràng là đôi khi bị kẹt xe cũng đâu phải chuyện tệ hại gì.
 Tôi loáng thoáng nghe hai chị kế bên nói chuyện với nhau:
@@ -685,7 +685,7 @@ Chị kia ra vẻ rất ngạc nhiên. Chị đeo khẩu trang, nhưng đôi m�
 - Thế mà thằng nhóc nhà tui không nói năng gì cả?
 Mặt trời dần dần chìm khuất, những dải màu xanh nhạt tắt lịm và các tòa nhà cắt thành từng khối vuông vức lên nền trời. Không khí cũng trở nên mát mẻ. Tôi đã có một ngày không vui vẻ hôm nay, nhưng cậu nhóc kia cũng chẳng vui gì hơn tôi đâu nhỉ?
 
-#### 4
+#### 5
 Mấy đám mây chiều nay nhìn chẳng ra hình thù gì cả. Chán thay, mây mà lại chỉ giống mây.
 Tự hỏi tại sao gần đây tôi trở nên cáu gắt và cục súc đến thế. Tất cả những phong thái nhã nhặn, nhẹ nhàng mà tôi đã cố gắng uốn nắn mình bấy lâu tự nhiên tan biến đi đâu. Nhất là khi đèn vừa chuyển sang đỏ còn trời thì bắt đầu nặng hạt. Mưa vẽ chi chít chấm tròn lên hai mắt kính và từng hơi thở càng lúc càng che khuất tầm nhìn. Tôi sụp mắt mắng bừa:
 - Mưa cái đếch gì lãng xẹt!
