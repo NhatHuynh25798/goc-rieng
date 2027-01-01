@@ -5,7 +5,7 @@ author: Huỳnh Trọng Nhật
 collection: van-xuoi
 order: 3
 excerpt: "Hai mươi chín năm trước, tôi chào đời với cái tên do người ba thân thương của mình đã đặt cho là Huỳnh Trọng Nhật và sẽ theo tôi đi đến hết cuộc đời."
-sourceHash: 58a0e16eeaedccbb75dbffe2fe0d081b70317d44a9935c056adef9a87bce097a
+sourceHash: f3ed4a4ee1a14ed419e9c7402d5b26f9388542e1689f086590533d46b55b864a
 ---
 
 #### 1
@@ -193,3 +193,13 @@ Không biết tại sao cuộc trò chuyện giữa hai người đàn ông kia 
 Tính toán vĩ đại của định mệnh sẽ luôn sắp xếp mọi chuyện diễn ra theo chiều hướng có lợi cho chúng ta nhất. Còn nếu không tốt đẹp và thuận lợi? Thì đó chính là điều tốt đẹp và thuận lợi nhất có thể.
 
 Đành thử cố hết sức vậy thôi.
+
+#### Tản mạn 8
+
+Sáng sớm khi vừa thức giấc và tâm trí vẫn còn một nửa là mê, tôi đã tự hỏi bản thân rằng sẽ phải làm gì tiếp theo cho năm nay nhưng rồi lại thấy hơi bối rối và chán nản khi không biết sẽ phải làm gì hết. Trước giờ tôi phấn đấu với ba sợi dây mục đích trói buộc cuộc đời mình: gia đình, tình yêu và sự nghiệp; hiện thời cả ba đều vẫn rất xa xăm, mơ hồ. Năm nay tôi sẽ bước vào tuổi hai mươi lăm, mặc dù vẫn chưa có gì cho nên, trong khi bạn bè đã làm được những chuyện động trời và phần nào điều đó gây cho tôi nhiều áp lực. Sống một mình ở Sài Gòn thật sự rất khó khăn, tất cả mọi thứ về tôi đều không khiến tôi cảm thấy an tâm.
+
+Ánh nắng ban mai đã tươi sáng ở bên ngoài kia và sương bắt đầu long lanh trên đầu ngọn cỏ, thỉnh thoảng có vài tiếng chim ca hót. Nhưng trong lòng tôi thì chỉ có một điều mong mỏi, là làm sao thoát khỏi tình trạng rối rắm này để được yên lòng mà ngủ tiếp, để không phải ưu tư cho ngày mai, cho tháng tới, hay cho năm tới nữa. Tâm trí tôi vẫn hoạt động đều đều và một ý nghĩ đáng để hổ thẹn nhưng hợp lý đã thành hình, hợp lý đến nổi tôi đã tự hỏi sao bản thân lại không chịu nghĩ đến nó sớm hơn.
+
+"Trong năm nay mình sẽ lấy vợ thật giàu."
+
+Ờ, ý nghĩ đó thật thần diệu và êm ả làm sao. Tôi sẽ không cần phải lo nghĩ đến chuyện tiền bạc nữa, gia đình sẽ no ấm và mấy bức tường thành của trở ngại sẽ bỗng chốc mà sụp đổ. Thật nhẹ nhõm, cứ quyết định thế đi. Giờ thì ngủ tiếp thôi.
